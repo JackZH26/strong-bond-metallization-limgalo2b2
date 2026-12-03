@@ -1,5 +1,7 @@
 # Coordinate-exact 3D crystal view
 
+**[Open the interactive model online](https://jackzh26.github.io/strong-bond-metallization-limgalo2b2/)**. The GitHub Pages version is a byte-identical copy of the offline HTML, including all view, rotation, coordination, labeling, theme and export controls. The repository README links to it because GitHub's README renderer does not run interactive scripts.
+
 Download `LiMgAlO2B2_S2.html` and open it in a browser. It is self-contained and works offline, with no external scripts, fonts, telemetry or network requests. The light background is the default. Dragging rotates the structure; scrolling or pinching changes the scale. Selecting an atom reveals its archived fractional coordinates, Wyckoff site and periodic neighbor distances. Controls toggle the one-cell / 2x2x1 view, AlO6 polyhedra, cell boundaries and atom labels. The publication view and the interactive view use the same renderer.
 
 ## Scientific conventions
@@ -18,8 +20,13 @@ Download `LiMgAlO2B2_S2.html` and open it in a browser. It is self-contained and
 python scripts/build_crystal_viewer_v11.py
 node scripts/render_crystal_v11.cjs
 python scripts/export_crystal_figure_v11.py
+python scripts/publish_crystal_site.py
 ```
 
 The first step requires ASE, NumPy and SciPy. The renderer uses only Node.js built-ins; it has no DOM dependencies. The final step requires CairoSVG and Cairo. Alternatively, open the HTML and use **Paper figure > Download paper SVG** to save the same `paper_figure.svg` before the final conversion step.
 
 `paper_figure.svg` is the selected publication snapshot. Its PDF retains vector shading and text; its PNG is exported at 450 dpi and 180 mm width. The main figure-generation script reuses this checked-in SVG so a routine figure run cannot silently restore the former scatter-point sketch. Sources and camera parameters are recorded in `figures/v11/manifest.json`.
+
+## GitHub Pages
+
+Pages publishes the `main` branch's `/docs` folder. After updating the viewer, run `python scripts/publish_crystal_site.py` and commit the updated `docs/index.html` with its source. The empty `docs/.nojekyll` file keeps the page a plain static HTML asset. No external runtime, iframe host or rendering service is needed. `preview.png` is a browser screenshot for the README; clicking it opens the live controls.

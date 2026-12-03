@@ -6,6 +6,16 @@ Mechanistic LLM and lightweight DFT co-design of polar aluminum-oxyboride superc
 
 This repository accompanies a theoretical materials-design study performed on an M4 Pro Mac mini. It combines Tao Xiang's strong-bond electron metallization principle with mechanism-constrained LLM proposals, reproducible Quantum ESPRESSO calculations, negative controls and bounded desktop computation. JZ Institute of Science is the author's research affiliation; its website is linked above.
 
+## Explore the crystal in 3D
+
+**[Open the interactive LiMgAlO₂B₂–S2 model →](https://jackzh26.github.io/strong-bond-metallization-limgalo2b2/)**
+
+[![Interactive crystal model preview: open the live model to rotate, inspect atoms and use all controls](visualizations/crystal_v11/preview.png)](https://jackzh26.github.io/strong-bond-metallization-limgalo2b2/)
+
+Click the preview to use the live model. All original controls are available: **Layered 3D view · Side view · B honeycomb · 2 × 2 × 1 · AlO6 polyhedra · Cell boundaries · Element labels · Rotate · Light / dark · Export SVG · Export PNG · Paper figure**. Drag to rotate, scroll or pinch to zoom, and select an atom to inspect its archived coordinates and neighbor distances.
+
+GitHub READMEs display a linked preview; the interactive controls run on this repository's GitHub Pages site. [Download the self-contained offline HTML](https://raw.githubusercontent.com/JackZH26/strong-bond-metallization-limgalo2b2/main/visualizations/crystal_v11/LiMgAlO2B2_S2.html) · [Geometry and rendering notes](visualizations/crystal_v11/README.md).
+
 ## Current manuscript: v1.1 review draft
 
 - [Main PDF](manuscript/manuscript_v11_scientific_reports.pdf): seven figures and one table.
@@ -13,7 +23,7 @@ This repository accompanies a theoretical materials-design study performed on an
 - [Editable LaTeX and build instructions](manuscript/latex/README_v11.md).
 - [Figure-by-figure audit against Hussain et al.](manuscript/FIGURE_AUDIT_v11.md).
 - [Vector figures, 450 dpi previews and source hashes](figures/v11/).
-- [Offline interactive 3D crystal model](visualizations/crystal_v11/LiMgAlO2B2_S2.html) — download the HTML and open it locally to rotate, inspect sites and export views. [Geometry and rendering notes](visualizations/crystal_v11/README.md).
+- [Interactive 3D crystal model](https://jackzh26.github.io/strong-bond-metallization-limgalo2b2/) — rotate, inspect sites and export views online; the offline HTML is also available above.
 
 ![Coordinate-exact layered crystal structure](figures/v11/Fig2_structure.png)
 ![Electronic bands and actual atomic-orbital projections](figures/v11/Fig3_electronic.png)
