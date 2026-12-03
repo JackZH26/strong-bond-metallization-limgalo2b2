@@ -1,0 +1,323 @@
+{
+  "timestamp_utc": "2026-12-02T02:16:01.835690+00:00",
+  "results": {
+    "LiMgAlO2B2": {
+      "alexandria_pbe": {
+        "status": "ok",
+        "count_in_chemical_space": 5,
+        "exact_formula_hits": [],
+        "sample_formulas": [
+          "AlB4Li4Mg3O12",
+          "AlB4Li5Mg2O12"
+        ]
+      },
+      "materials_project": {
+        "status": "ok",
+        "count_in_chemical_space": 0,
+        "exact_formula_hits": [],
+        "sample_formulas": []
+      },
+      "mc3d_pbe": {
+        "status": "ok",
+        "count_in_chemical_space": 0,
+        "exact_formula_hits": [],
+        "sample_formulas": []
+      },
+      "jarvis_dft": {
+        "status": "ok",
+        "count_in_chemical_space": 0,
+        "exact_formula_hits": [],
+        "sample_formulas": []
+      },
+      "nomad": {
+        "status": "error: HTTP Error 500: Internal Server Error"
+      }
+    },
+    "Li2AlO2B2": {
+      "alexandria_pbe": {
+        "status": "ok",
+        "count_in_chemical_space": 6,
+        "exact_formula_hits": [],
+        "sample_formulas": [
+          "AlB2Li3O6",
+          "AlB2LiO5",
+          "AlB5Li2O10",
+          "AlBLi2O4"
+        ]
+      },
+      "materials_project": {
+        "status": "ok",
+        "count_in_chemical_space": 6,
+        "exact_formula_hits": [],
+        "sample_formulas": [
+          "AlB2Li3O6",
+          "AlB2LiO5",
+          "AlB5Li2O10",
+          "AlBLi2O4"
+        ]
+      },
+      "mc3d_pbe": {
+        "status": "ok",
+        "count_in_chemical_space": 3,
+        "exact_formula_hits": [],
+        "sample_formulas": [
+          "AlB2Li3O6",
+          "AlB2LiO5"
+        ]
+      },
+      "jarvis_dft": {
+        "status": "ok",
+        "count_in_chemical_space": 0,
+        "exact_formula_hits": [],
+        "sample_formulas": []
+      },
+      "nomad": {
+        "status": "ok",
+        "count_in_chemical_space": 47,
+        "exact_formula_hits": [],
+        "sample_formulas": [
+          "AlB2Li3O6",
+          "AlB2LiO5",
+          "AlBLi2O4"
+        ]
+      }
+    },
+    "NaMgAlO2B2": {
+      "alexandria_pbe": {
+        "status": "ok",
+        "count_in_chemical_space": 3,
+        "exact_formula_hits": [],
+        "sample_formulas": [
+          "Al2B3MgNa3O9",
+          "AlB4Mg3Na4O12",
+          "AlB6Mg5Na6O18"
+        ]
+      },
+      "materials_project": {
+        "status": "ok",
+        "count_in_chemical_space": 0,
+        "exact_formula_hits": [],
+        "sample_formulas": []
+      },
+      "mc3d_pbe": {
+        "status": "ok",
+        "count_in_chemical_space": 0,
+        "exact_formula_hits": [],
+        "sample_formulas": []
+      },
+      "jarvis_dft": {
+        "status": "ok",
+        "count_in_chemical_space": 0,
+        "exact_formula_hits": [],
+        "sample_formulas": []
+      },
+      "nomad": {
+        "status": "error: HTTP Error 500: Internal Server Error"
+      }
+    },
+    "La2SrAlNi2O7F2": {
+      "alexandria_pbe": {
+        "status": "ok",
+        "count_in_chemical_space": 0,
+        "exact_formula_hits": [],
+        "sample_formulas": []
+      },
+      "materials_project": {
+        "status": "ok",
+        "count_in_chemical_space": 0,
+        "exact_formula_hits": [],
+        "sample_formulas": []
+      },
+      "mc3d_pbe": {
+        "status": "ok",
+        "count_in_chemical_space": 0,
+        "exact_formula_hits": [],
+        "sample_formulas": []
+      },
+      "jarvis_dft": {
+        "status": "ok",
+        "count_in_chemical_space": 0,
+        "exact_formula_hits": [],
+        "sample_formulas": []
+      },
+      "nomad": {
+        "status": "error: HTTP Error 500: Internal Server Error"
+      }
+    },
+    "pos_ctrl_MgB2": {
+      "alexandria_pbe": {
+        "status": "ok",
+        "count_in_chemical_space": 54,
+        "exact_formula_hits": [
+          {
+            "id": "agm001851461",
+            "formula": "B2Mg",
+            "nsites": 3
+          },
+          {
+            "id": "agm002077195",
+            "formula": "B2Mg",
+            "nsites": 3
+          },
+          {
+            "id": "agm002077220",
+            "formula": "B2Mg",
+            "nsites": 6
+          },
+          {
+            "id": "agm002077297",
+            "formula": "B2Mg",
+            "nsites": 6
+          },
+          {
+            "id": "agm002077320",
+            "formula": "B2Mg",
+            "nsites": 6
+          },
+          {
+            "id": "agm002077353",
+            "formula": "B2Mg",
+            "nsites": 6
+          },
+          {
+            "id": "agm002077364",
+            "formula": "B2Mg",
+            "nsites": 12
+          },
+          {
+            "id": "agm002077375",
+            "formula": "B2Mg",
+            "nsites": 12
+          }
+        ],
+        "sample_formulas": [
+          "B12Mg",
+          "B2Mg",
+          "BMg",
+          "BMg2"
+        ]
+      },
+      "materials_project": {
+        "status": "ok",
+        "count_in_chemical_space": 7,
+        "exact_formula_hits": [
+          {
+            "id": "mp-763",
+            "formula": "B2Mg",
+            "nsites": 3
+          }
+        ],
+        "sample_formulas": [
+          "B2Mg",
+          "B3Mg",
+          "B4Mg",
+          "B7Mg",
+          "BMg15",
+          "BMg3",
+          "BMg7"
+        ]
+      },
+      "mc3d_pbe": {
+        "status": "ok",
+        "count_in_chemical_space": 4,
+        "exact_formula_hits": [
+          {
+            "id": "983083ca-82e0-4a41-aeb7-50d6132b0926",
+            "formula": "B2Mg",
+            "nsites": 3
+          },
+          {
+            "id": "e3b6b6c3-47a8-4415-b608-b99845c273fc",
+            "formula": "B2Mg",
+            "nsites": 36
+          }
+        ],
+        "sample_formulas": [
+          "B2Mg",
+          "B4Mg",
+          "B7Mg"
+        ]
+      },
+      "jarvis_dft": {
+        "status": "ok",
+        "count_in_chemical_space": 1,
+        "exact_formula_hits": [],
+        "sample_formulas": [
+          "BMg"
+        ]
+      }
+    },
+    "pos_ctrl_La3Ni2O7": {
+      "alexandria_pbe": {
+        "status": "ok",
+        "count_in_chemical_space": 69,
+        "exact_formula_hits": [],
+        "sample_formulas": [
+          "La2Ni2O",
+          "La2NiO",
+          "La3Ni5O12",
+          "La3NiO",
+          "La4NiO7",
+          "LaNi2O",
+          "LaNi3O",
+          "LaNiO2",
+          "LaNiO3",
+          "LaNiO4"
+        ]
+      },
+      "materials_project": {
+        "status": "ok",
+        "count_in_chemical_space": 31,
+        "exact_formula_hits": [
+          {
+            "id": "mp-18926",
+            "formula": "La3Ni2O7",
+            "nsites": 24
+          }
+        ],
+        "sample_formulas": [
+          "La2Ni2O5",
+          "La2NiO4",
+          "La3Ni2O6",
+          "La3Ni2O7",
+          "La4Ni3O10",
+          "La4Ni3O8",
+          "La4NiO8",
+          "La8Ni4O17",
+          "LaNiO2",
+          "LaNiO3"
+        ]
+      },
+      "mc3d_pbe": {
+        "status": "ok",
+        "count_in_chemical_space": 10,
+        "exact_formula_hits": [
+          {
+            "id": "2af55592-c0ea-44e3-8721-f69df65dee5f",
+            "formula": "La3Ni2O7",
+            "nsites": 24
+          },
+          {
+            "id": "3d908d0a-a08f-4ba8-9134-f211376146f1",
+            "formula": "La3Ni2O7",
+            "nsites": 12
+          }
+        ],
+        "sample_formulas": [
+          "La2NiO4",
+          "La3Ni2O7",
+          "La4Ni3O10",
+          "La4Ni3O8",
+          "LaNiO2",
+          "LaNiO3"
+        ]
+      },
+      "jarvis_dft": {
+        "status": "ok",
+        "count_in_chemical_space": 0,
+        "exact_formula_hits": [],
+        "sample_formulas": []
+      }
+    }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schema_version": "mechanism-design-card/1.0",
+  "description": "Transferable structured design card for strong-bond-metallization-guided LLM-DFT closed-loop discovery.",
+  "candidate_id": "EXAMPLE-B-LiMgAlO2B2-P3m1-S2",
+  "strong_bond_parent_family": "Al-O (polar [AlO2]- rigid oxide spacer) + B-B (sp2 covalent honeycomb)",
+  "route_classification": "Route_B_Synergistic_Control",
+  "formula": "LiMgAlO2B2",
+  "space_group": "P3m1 (#156)",
+  "nat_primitive": 7,
+  "origin_lineage": "O1 saddle -> O3 stacked (-35 to -43 meV/at) -> dynmat.x ASR shear eigenvector downhill -> symmetry reconstruction P3m1-S2",
+  "prior_art_databases_checked": [
+    "Alexandria-PBE",
+    "Materials Project",
+    "Materials Cloud MC3D",
+    "JARVIS-DFT",
+    "NOMAD"
+  ],
+  "primary_physical_hypothesis": "Rigid polar [AlO2]- oxide block enforces oxygen locking (B-O > 3.1 A), optimal ~1 hole/B2 charge balance, and -2.0% chemical compression to enhance 2D B-B sigma-bond metallization and high-frequency E2g coupling.",
+  "strongest_competing_explanations": [
+    "Zone-boundary CDW/Peierls or interlayer shear phonon instability (A, M, L, H points)",
+    "Thermodynamic decomposition into competing quaternary/quinary oxides and borides (gamma-LiAlO2, LiB3, MgO, MgB4)",
+    "Magnetic/SDW localization or oxygen-vacancy self-compensation",
+    "Cation antisite disorder (Li/Mg or Li/Al mixing) destroying B2 honeycomb or metallicity",
+    "MgB2 impurity false positive in future experimental synthesis"
+  ],
+  "discriminative_controls_and_falsifiers": [
+    "Isostructural Al->Ga substitution (LiMgGaO2B2_S2) under identical XC/PP",
+    "Independent XC/PP replication (PBE-SSSP vs PBEsol-ONCVPSP with semi-core Mg)",
+    "Direct DFPT at Gamma, q2, K, M, A plus 3D 3x3x2 Brillouin-zone grid",
+    "Expanded 38-phase 0 GPa hull and 0-30 GPa high-pressure enthalpy comparison",
+    "2x2x1 O/Li vacancies, stripe-AFM, and 2x1x1 50/50 Li/Mg mixed supercell",
+    "Zero-overlap (001) XRD, polar C3v Raman/IR, and 6Li/7Li + 16O/18O isotope shifts"
+  ],
+  "compute_budget_tier": "Desktop_Mac_mini_M4_Pro_4MPI"
+}

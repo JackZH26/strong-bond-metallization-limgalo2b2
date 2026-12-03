@@ -1,0 +1,80 @@
+{
+  "frozen_utc": "2026-12-03T04:55:00+00:00",
+  "hardware": "Apple Mac mini (M4 Pro, 14-core CPU [10P+4E], 48 GiB unified memory, macOS)",
+  "total_runs": 765,
+  "total_wall_hours": 132.611,
+  "total_estimated_core_hours": 252.45,
+  "phase_comparison": {
+    "Phase_I_Pre_v6_R001_R379": {
+      "calendar_window": "2026-11-15 to 2026-11-29 (14 days)",
+      "model_and_harness_note": "GPT-Astra6 + early Codex single-core bounded harness + Strategy v1-v5",
+      "runs": 344,
+      "wall_hours": 92.65,
+      "core_hours": 92.651,
+      "zero_dft_round_ratio_R300_R379_pct": 71.3,
+      "tiers_achieved": {
+        "tier1": 0,
+        "tier2": 0,
+        "tier3": 0
+      }
+    },
+    "Phase_II_v6_R380_T387": {
+      "calendar_window": "2026-11-30 to 2026-12-03 (~3.5 days)",
+      "model_and_harness_note": "Gemini 4 Carbon / Gemini 4 Neon + Cindy remote-agent harness + Strategy v6 / engine_v6 (4-MPI k-pool)",
+      "runs": 421,
+      "pw_x_runs": 379,
+      "ph_x_runs": 42,
+      "wall_hours": 39.961,
+      "core_hours": 159.799,
+      "tiers_achieved": {
+        "tier1": 2,
+        "tier2": 1,
+        "tier3": 1
+      }
+    }
+  },
+  "by_stage": {
+    "Phase II-c: Plan63 (Tracks 1-5 panoramic screening)": {
+      "runs": 58,
+      "pw_x": 44,
+      "ph_x": 14,
+      "wall_hours": 6.53,
+      "core_hours": 26.119
+    },
+    "Phase I: R001-R379 (Pre-v6, GPT-Astra6 / early Codex)": {
+      "runs": 344,
+      "pw_x": 344,
+      "ph_x": 0,
+      "wall_hours": 92.65,
+      "core_hours": 92.651
+    },
+    "Phase II-a: R380-R382 (Al8O8CN Tier-1 & EPC falsification)": {
+      "runs": 55,
+      "pw_x": 54,
+      "ph_x": 1,
+      "wall_hours": 4.433,
+      "core_hours": 17.733
+    },
+    "Phase II-b: R383-R385 (20 Interfaces & R383 oxyboride)": {
+      "runs": 53,
+      "pw_x": 53,
+      "ph_x": 0,
+      "wall_hours": 5.711,
+      "core_hours": 22.844
+    },
+    "Phase II-d: T386 (O1->O3->P3m1-S2 Tier-2 & Track 3)": {
+      "runs": 81,
+      "pw_x": 65,
+      "ph_x": 16,
+      "wall_hours": 12.845,
+      "core_hours": 51.382
+    },
+    "Phase II-e: T387 (Tier-3 cross-XC, 3D q332 & falsification)": {
+      "runs": 174,
+      "pw_x": 163,
+      "ph_x": 11,
+      "wall_hours": 10.441,
+      "core_hours": 41.72
+    }
+  }
+}

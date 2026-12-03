@@ -1,0 +1,200 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560">
+<rect width="1200" height="560" fill="#FFFFFF"/>
+
+<text x="22.00" y="28.00" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="bold" fill="#000000" text-anchor="start">a</text>
+<text x="39.00" y="28.00" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" fill="#111827" text-anchor="start">Polar P3m1-S2 architecture (LiMgAlO2B2)</text>
+<rect x="40.00" y="52.00" width="325.00" height="452.00" rx="6" fill="#FAFBFD" stroke="#E5E7EB" stroke-width="1.0"/>
+<rect x="58.00" y="94.78" width="289.00" height="73.83" rx="4" fill="#EEF2FA" stroke="none" stroke-width="1" opacity="0.75"/>
+<rect x="58.00" y="400.17" width="289.00" height="67.12" rx="4" fill="#EEF2FA" stroke="none" stroke-width="1" opacity="0.75"/>
+<rect x="58.00" y="270.97" width="289.00" height="30.20" rx="4" fill="#FCECE9" stroke="none" stroke-width="1" opacity="0.75"/>
+<rect x="85.54" y="118.27" width="116.96" height="335.59" rx="0" fill="none" stroke="#4B5563" stroke-width="1.0" stroke-dasharray="4,3"/>
+<line x1="144.02" y1="120.05" x2="85.54" y2="151.82" stroke="#3C5488" stroke-width="2.1" opacity="0.75"/>
+<line x1="144.02" y1="120.05" x2="202.50" y2="151.82" stroke="#3C5488" stroke-width="2.1" opacity="0.75"/>
+<line x1="85.54" y1="286.14" x2="144.02" y2="286.90" stroke="#D9480F" stroke-width="2.6"/>
+<line x1="144.02" y1="286.90" x2="202.50" y2="286.14" stroke="#D9480F" stroke-width="2.6"/>
+<line x1="260.98" y1="120.05" x2="202.50" y2="151.82" stroke="#3C5488" stroke-width="2.1" opacity="0.75"/>
+<line x1="260.98" y1="120.05" x2="319.46" y2="151.82" stroke="#3C5488" stroke-width="2.1" opacity="0.75"/>
+<line x1="202.50" y1="286.14" x2="260.98" y2="286.90" stroke="#D9480F" stroke-width="2.6"/>
+<line x1="260.98" y1="286.90" x2="319.46" y2="286.14" stroke="#D9480F" stroke-width="2.6"/>
+<circle cx="144.02" cy="120.05" r="11.50" fill="#3C5488" stroke="#FFFFFF" stroke-width="1.3" opacity="1.0"/>
+<text x="144.02" y="123.25" font-family="Arial, Helvetica, sans-serif" font-size="7.8" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Al</text>
+<circle cx="85.54" cy="151.82" r="8.50" fill="#E64B35" stroke="#FFFFFF" stroke-width="1.3" opacity="1.0"/>
+<text x="85.54" y="155.02" font-family="Arial, Helvetica, sans-serif" font-size="7.8" font-weight="bold" fill="#FFFFFF" text-anchor="middle">O</text>
+<circle cx="85.54" cy="409.42" r="8.50" fill="#E64B35" stroke="#FFFFFF" stroke-width="1.3" opacity="1.0"/>
+<text x="85.54" y="412.62" font-family="Arial, Helvetica, sans-serif" font-size="7.8" font-weight="bold" fill="#FFFFFF" text-anchor="middle">O</text>
+<circle cx="85.54" cy="229.21" r="9.50" fill="#00A087" stroke="#FFFFFF" stroke-width="1.3" opacity="1.0"/>
+<text x="85.54" y="232.41" font-family="Arial, Helvetica, sans-serif" font-size="7.8" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Li</text>
+<circle cx="85.54" cy="286.14" r="8.50" fill="#D9480F" stroke="#FFFFFF" stroke-width="1.3" opacity="1.0"/>
+<text x="85.54" y="289.34" font-family="Arial, Helvetica, sans-serif" font-size="7.8" font-weight="bold" fill="#FFFFFF" text-anchor="middle">B</text>
+<circle cx="144.02" cy="286.90" r="8.50" fill="#D9480F" stroke="#FFFFFF" stroke-width="1.3" opacity="1.0"/>
+<text x="144.02" y="290.10" font-family="Arial, Helvetica, sans-serif" font-size="7.8" font-weight="bold" fill="#FFFFFF" text-anchor="middle">B</text>
+<circle cx="85.54" cy="350.80" r="11.00" fill="#E69F00" stroke="#FFFFFF" stroke-width="1.3" opacity="1.0"/>
+<text x="85.54" y="354.00" font-family="Arial, Helvetica, sans-serif" font-size="7.8" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Mg</text>
+<circle cx="260.98" cy="120.05" r="11.50" fill="#3C5488" stroke="#FFFFFF" stroke-width="1.3" opacity="1.0"/>
+<text x="260.98" y="123.25" font-family="Arial, Helvetica, sans-serif" font-size="7.8" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Al</text>
+<circle cx="202.50" cy="151.82" r="8.50" fill="#E64B35" stroke="#FFFFFF" stroke-width="1.3" opacity="1.0"/>
+<text x="202.50" y="155.02" font-family="Arial, Helvetica, sans-serif" font-size="7.8" font-weight="bold" fill="#FFFFFF" text-anchor="middle">O</text>
+<circle cx="202.50" cy="409.42" r="8.50" fill="#E64B35" stroke="#FFFFFF" stroke-width="1.3" opacity="1.0"/>
+<text x="202.50" y="412.62" font-family="Arial, Helvetica, sans-serif" font-size="7.8" font-weight="bold" fill="#FFFFFF" text-anchor="middle">O</text>
+<circle cx="202.50" cy="229.21" r="9.50" fill="#00A087" stroke="#FFFFFF" stroke-width="1.3" opacity="1.0"/>
+<text x="202.50" y="232.41" font-family="Arial, Helvetica, sans-serif" font-size="7.8" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Li</text>
+<circle cx="202.50" cy="286.14" r="8.50" fill="#D9480F" stroke="#FFFFFF" stroke-width="1.3" opacity="1.0"/>
+<text x="202.50" y="289.34" font-family="Arial, Helvetica, sans-serif" font-size="7.8" font-weight="bold" fill="#FFFFFF" text-anchor="middle">B</text>
+<circle cx="260.98" cy="286.90" r="8.50" fill="#D9480F" stroke="#FFFFFF" stroke-width="1.3" opacity="1.0"/>
+<text x="260.98" y="290.10" font-family="Arial, Helvetica, sans-serif" font-size="7.8" font-weight="bold" fill="#FFFFFF" text-anchor="middle">B</text>
+<circle cx="202.50" cy="350.80" r="11.00" fill="#E69F00" stroke="#FFFFFF" stroke-width="1.3" opacity="1.0"/>
+<text x="202.50" y="354.00" font-family="Arial, Helvetica, sans-serif" font-size="7.8" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Mg</text>
+<circle cx="319.46" cy="151.82" r="8.50" fill="#E64B35" stroke="#FFFFFF" stroke-width="1.3" opacity="1.0"/>
+<text x="319.46" y="155.02" font-family="Arial, Helvetica, sans-serif" font-size="7.8" font-weight="bold" fill="#FFFFFF" text-anchor="middle">O</text>
+<circle cx="319.46" cy="409.42" r="8.50" fill="#E64B35" stroke="#FFFFFF" stroke-width="1.3" opacity="1.0"/>
+<text x="319.46" y="412.62" font-family="Arial, Helvetica, sans-serif" font-size="7.8" font-weight="bold" fill="#FFFFFF" text-anchor="middle">O</text>
+<circle cx="319.46" cy="229.21" r="9.50" fill="#00A087" stroke="#FFFFFF" stroke-width="1.3" opacity="1.0"/>
+<text x="319.46" y="232.41" font-family="Arial, Helvetica, sans-serif" font-size="7.8" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Li</text>
+<circle cx="319.46" cy="286.14" r="8.50" fill="#D9480F" stroke="#FFFFFF" stroke-width="1.3" opacity="1.0"/>
+<text x="319.46" y="289.34" font-family="Arial, Helvetica, sans-serif" font-size="7.8" font-weight="bold" fill="#FFFFFF" text-anchor="middle">B</text>
+<circle cx="319.46" cy="350.80" r="11.00" fill="#E69F00" stroke="#FFFFFF" stroke-width="1.3" opacity="1.0"/>
+<text x="319.46" y="354.00" font-family="Arial, Helvetica, sans-serif" font-size="7.8" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Mg</text>
+<text x="343.00" y="90.78" font-family="Arial, Helvetica, sans-serif" font-size="8.8" font-weight="bold" fill="#3C5488" text-anchor="end">[AlO2]- rigid spacer</text>
+<text x="343.00" y="210.56" font-family="Arial, Helvetica, sans-serif" font-size="8.8" font-weight="bold" fill="#00A087" text-anchor="end">Li+ layer</text>
+<text x="343.00" y="268.07" font-family="Arial, Helvetica, sans-serif" font-size="8.8" font-weight="bold" fill="#B43403" text-anchor="end">B2 covalent honeycomb</text>
+<text x="343.00" y="331.37" font-family="Arial, Helvetica, sans-serif" font-size="8.8" font-weight="bold" fill="#B45309" text-anchor="end">Mg2+ layer</text>
+<text x="64.00" y="188.75" font-family="Arial, Helvetica, sans-serif" font-size="8.3" font-weight="normal" fill="#4B5563" text-anchor="start">B–O = 3.14 A (no oxidation)</text>
+<text x="64.00" y="381.71" font-family="Arial, Helvetica, sans-serif" font-size="8.3" font-weight="normal" fill="#4B5563" text-anchor="start">Al–O = 1.90 A | B–B = 1.72 A</text>
+<text x="202.50" y="494.00" font-family="Arial, Helvetica, sans-serif" font-size="8.5" font-weight="normal" fill="#4B5563" text-anchor="middle">PBE: a = 2.9831 A, c = 8.5408 A  |  PBEsol: 2.9666 / 8.4709 A</text>
+<text x="392.00" y="28.00" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="bold" fill="#000000" text-anchor="start">b</text>
+<text x="409.00" y="28.00" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" fill="#111827" text-anchor="start">2D sigma-hole cylinder (Gamma -&gt; A) &amp; DOS share</text>
+<line x1="448.00" y1="316.12" x2="758.00" y2="316.12" stroke="#E5E7EB" stroke-width="0.8"/>
+<text x="440.00" y="320.12" font-family="Arial, Helvetica, sans-serif" font-size="9.0" font-weight="normal" fill="#4B5563" text-anchor="end">-1.0</text>
+<line x1="448.00" y1="276.41" x2="758.00" y2="276.41" stroke="#E5E7EB" stroke-width="0.8"/>
+<text x="440.00" y="280.41" font-family="Arial, Helvetica, sans-serif" font-size="9.0" font-weight="normal" fill="#4B5563" text-anchor="end">-0.5</text>
+<line x1="448.00" y1="236.71" x2="758.00" y2="236.71" stroke="#1F2937" stroke-width="1.1" stroke-dasharray="4,3"/>
+<text x="440.00" y="240.71" font-family="Arial, Helvetica, sans-serif" font-size="9.0" font-weight="normal" fill="#4B5563" text-anchor="end">+0.0</text>
+<line x1="448.00" y1="197.00" x2="758.00" y2="197.00" stroke="#E5E7EB" stroke-width="0.8"/>
+<text x="440.00" y="201.00" font-family="Arial, Helvetica, sans-serif" font-size="9.0" font-weight="normal" fill="#4B5563" text-anchor="end">+0.5</text>
+<line x1="448.00" y1="157.29" x2="758.00" y2="157.29" stroke="#E5E7EB" stroke-width="0.8"/>
+<text x="440.00" y="161.29" font-family="Arial, Helvetica, sans-serif" font-size="9.0" font-weight="normal" fill="#4B5563" text-anchor="end">+1.0</text>
+<line x1="448.00" y1="117.59" x2="758.00" y2="117.59" stroke="#E5E7EB" stroke-width="0.8"/>
+<text x="440.00" y="121.59" font-family="Arial, Helvetica, sans-serif" font-size="9.0" font-weight="normal" fill="#4B5563" text-anchor="end">+1.5</text>
+<line x1="448.00" y1="77.88" x2="758.00" y2="77.88" stroke="#E5E7EB" stroke-width="0.8"/>
+<text x="440.00" y="81.88" font-family="Arial, Helvetica, sans-serif" font-size="9.0" font-weight="normal" fill="#4B5563" text-anchor="end">+2.0</text>
+<line x1="448.00" y1="62.00" x2="448.00" y2="332.00" stroke="#1F2937" stroke-width="1.1"/>
+<line x1="448.00" y1="332.00" x2="758.00" y2="332.00" stroke="#1F2937" stroke-width="1.1"/>
+<text x="408.00" y="197.00" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="normal" fill="#111827" text-anchor="middle" transform="rotate(-90 408.00 197.00)">E - E_F (eV)</text>
+<text x="448.00" y="348.00" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="bold" fill="#111827" text-anchor="start">Gamma (0,0,0)</text>
+<text x="758.00" y="348.00" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="bold" fill="#111827" text-anchor="end">A (0,0,1/2)</text>
+<polyline points="448.00,86.24 448.00,86.24 486.75,86.24 525.50,86.24 564.25,86.24 603.00,86.24 641.75,86.24 680.50,86.24 719.25,86.24 758.00,86.24 758.00,86.24" fill="none" stroke="#E64B35" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="448.00" cy="86.24" r="3.60" fill="#E64B35" stroke="#FFFFFF" stroke-width="0.9" opacity="1.0"/>
+<circle cx="448.00" cy="86.24" r="3.60" fill="#E64B35" stroke="#FFFFFF" stroke-width="0.9" opacity="1.0"/>
+<circle cx="486.75" cy="86.24" r="3.60" fill="#E64B35" stroke="#FFFFFF" stroke-width="0.9" opacity="1.0"/>
+<circle cx="525.50" cy="86.24" r="3.60" fill="#E64B35" stroke="#FFFFFF" stroke-width="0.9" opacity="1.0"/>
+<circle cx="564.25" cy="86.24" r="3.60" fill="#E64B35" stroke="#FFFFFF" stroke-width="0.9" opacity="1.0"/>
+<circle cx="603.00" cy="86.24" r="3.60" fill="#E64B35" stroke="#FFFFFF" stroke-width="0.9" opacity="1.0"/>
+<circle cx="641.75" cy="86.24" r="3.60" fill="#E64B35" stroke="#FFFFFF" stroke-width="0.9" opacity="1.0"/>
+<circle cx="680.50" cy="86.24" r="3.60" fill="#E64B35" stroke="#FFFFFF" stroke-width="0.9" opacity="1.0"/>
+<circle cx="719.25" cy="86.24" r="3.60" fill="#E64B35" stroke="#FFFFFF" stroke-width="0.9" opacity="1.0"/>
+<circle cx="758.00" cy="86.24" r="3.60" fill="#E64B35" stroke="#FFFFFF" stroke-width="0.9" opacity="1.0"/>
+<circle cx="758.00" cy="86.24" r="3.60" fill="#E64B35" stroke="#FFFFFF" stroke-width="0.9" opacity="1.0"/>
+<text x="754.00" y="79.24" font-family="Arial, Helvetica, sans-serif" font-size="8.6" font-weight="bold" fill="#E64B35" text-anchor="end">Li2-S2 sigma (+1.895 eV, kz=0.0001)</text>
+<polyline points="448.00,203.72 448.00,203.72 486.75,202.68 525.50,199.68 564.25,195.12 603.00,189.57 641.75,183.85 680.50,178.85 719.25,175.43 758.00,174.22 758.00,174.22" fill="none" stroke="#E69F00" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5,3"/>
+<circle cx="448.00" cy="203.72" r="3.60" fill="#E69F00" stroke="#FFFFFF" stroke-width="0.9" opacity="1.0"/>
+<circle cx="448.00" cy="203.72" r="3.60" fill="#E69F00" stroke="#FFFFFF" stroke-width="0.9" opacity="1.0"/>
+<circle cx="486.75" cy="202.68" r="3.60" fill="#E69F00" stroke="#FFFFFF" stroke-width="0.9" opacity="1.0"/>
+<circle cx="525.50" cy="199.68" r="3.60" fill="#E69F00" stroke="#FFFFFF" stroke-width="0.9" opacity="1.0"/>
+<circle cx="564.25" cy="195.12" r="3.60" fill="#E69F00" stroke="#FFFFFF" stroke-width="0.9" opacity="1.0"/>
+<circle cx="603.00" cy="189.57" r="3.60" fill="#E69F00" stroke="#FFFFFF" stroke-width="0.9" opacity="1.0"/>
+<circle cx="641.75" cy="183.85" r="3.60" fill="#E69F00" stroke="#FFFFFF" stroke-width="0.9" opacity="1.0"/>
+<circle cx="680.50" cy="178.85" r="3.60" fill="#E69F00" stroke="#FFFFFF" stroke-width="0.9" opacity="1.0"/>
+<circle cx="719.25" cy="175.43" r="3.60" fill="#E69F00" stroke="#FFFFFF" stroke-width="0.9" opacity="1.0"/>
+<circle cx="758.00" cy="174.22" r="3.60" fill="#E69F00" stroke="#FFFFFF" stroke-width="0.9" opacity="1.0"/>
+<circle cx="758.00" cy="174.22" r="3.60" fill="#E69F00" stroke="#FFFFFF" stroke-width="0.9" opacity="1.0"/>
+<text x="754.00" y="167.22" font-family="Arial, Helvetica, sans-serif" font-size="8.6" font-weight="bold" fill="#E69F00" text-anchor="end">ref MgB2 sigma (+0.42 -&gt; +0.79 eV)</text>
+<polyline points="448.00,203.68 603.00,203.69 758.00,203.70" fill="none" stroke="#00A087" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="448.00" cy="203.68" r="3.60" fill="#00A087" stroke="#FFFFFF" stroke-width="0.9" opacity="1.0"/>
+<circle cx="603.00" cy="203.69" r="3.60" fill="#00A087" stroke="#FFFFFF" stroke-width="0.9" opacity="1.0"/>
+<circle cx="758.00" cy="203.70" r="3.60" fill="#00A087" stroke="#FFFFFF" stroke-width="0.9" opacity="1.0"/>
+<text x="754.00" y="196.70" font-family="Arial, Helvetica, sans-serif" font-size="8.6" font-weight="bold" fill="#00A087" text-anchor="end">LiMg-S2 sigma (+0.416 eV, kz=0.0003)</text>
+<polyline points="448.00,267.52 603.00,241.49 758.00,207.49" fill="none" stroke="#4DBBD5" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="3,3"/>
+<circle cx="448.00" cy="267.52" r="3.60" fill="#4DBBD5" stroke="#FFFFFF" stroke-width="0.9" opacity="1.0"/>
+<circle cx="603.00" cy="241.49" r="3.60" fill="#4DBBD5" stroke="#FFFFFF" stroke-width="0.9" opacity="1.0"/>
+<circle cx="758.00" cy="207.49" r="3.60" fill="#4DBBD5" stroke="#FFFFFF" stroke-width="0.9" opacity="1.0"/>
+<text x="460.00" y="281.18" font-family="Arial, Helvetica, sans-serif" font-size="8.5" font-weight="bold" fill="#4DBBD5" text-anchor="start">LiMg-S2 pi (-0.39 -&gt; +0.37 eV)</text>
+<text x="448.00" y="378.00" font-family="Arial, Helvetica, sans-serif" font-size="9.8" font-weight="bold" fill="#111827" text-anchor="start">Fermi-surface DOS composition (f_sigma vs f_pi)</text>
+<text x="442.00" y="407.00" font-family="Arial, Helvetica, sans-serif" font-size="8.8" font-weight="normal" fill="#111827" text-anchor="end">MgB2 (lit. / PBE)</text>
+<rect x="448.00" y="394.00" width="129.00" height="19.00" rx="3" fill="#E69F00" stroke="none" stroke-width="1"/>
+<rect x="579.00" y="394.00" width="169.00" height="19.00" rx="3" fill="#E5E7EB" stroke="none" stroke-width="1"/>
+<text x="512.50" y="407.00" font-family="Arial, Helvetica, sans-serif" font-size="8.8" font-weight="bold" fill="#FFFFFF" text-anchor="middle">sigma 43.0%</text>
+<text x="662.50" y="407.00" font-family="Arial, Helvetica, sans-serif" font-size="8.2" font-weight="normal" fill="#4B5563" text-anchor="middle">pi 57.0%</text>
+<text x="442.00" y="439.00" font-family="Arial, Helvetica, sans-serif" font-size="8.8" font-weight="normal" fill="#111827" text-anchor="end">LiMg-S2 (PBE)</text>
+<rect x="448.00" y="426.00" width="251.67" height="19.00" rx="3" fill="#00A087" stroke="none" stroke-width="1"/>
+<rect x="701.67" y="426.00" width="46.33" height="19.00" rx="3" fill="#E5E7EB" stroke="none" stroke-width="1"/>
+<text x="573.84" y="439.00" font-family="Arial, Helvetica, sans-serif" font-size="8.8" font-weight="bold" fill="#FFFFFF" text-anchor="middle">sigma 83.9%</text>
+<text x="723.83" y="439.00" font-family="Arial, Helvetica, sans-serif" font-size="8.2" font-weight="normal" fill="#4B5563" text-anchor="middle">pi 16.1%</text>
+<text x="442.00" y="471.00" font-family="Arial, Helvetica, sans-serif" font-size="8.8" font-weight="normal" fill="#111827" text-anchor="end">LiMg-S2 (PBEsol)</text>
+<rect x="448.00" y="458.00" width="249.78" height="19.00" rx="3" fill="#3C5488" stroke="none" stroke-width="1"/>
+<rect x="699.78" y="458.00" width="48.22" height="19.00" rx="3" fill="#E5E7EB" stroke="none" stroke-width="1"/>
+<text x="572.89" y="471.00" font-family="Arial, Helvetica, sans-serif" font-size="8.8" font-weight="bold" fill="#FFFFFF" text-anchor="middle">sigma 83.3%</text>
+<text x="722.89" y="471.00" font-family="Arial, Helvetica, sans-serif" font-size="8.2" font-weight="normal" fill="#4B5563" text-anchor="middle">pi 16.7%</text>
+<text x="792.00" y="28.00" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="bold" fill="#000000" text-anchor="start">c</text>
+<text x="809.00" y="28.00" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" fill="#111827" text-anchor="start">Al-&gt;Ga causal boost &amp; frozen-E2g D_sigma</text>
+<text x="1007.00" y="56.00" font-family="Arial, Helvetica, sans-serif" font-size="9.4" font-weight="bold" fill="#4B5563" text-anchor="middle">Isostructural Al -&gt; Ga control: N(E_F) / B2 (states eV^-1 spin^-1)</text>
+<line x1="842.00" y1="248.00" x2="1172.00" y2="248.00" stroke="#E5E7EB" stroke-width="0.8"/>
+<text x="834.00" y="252.00" font-family="Arial, Helvetica, sans-serif" font-size="9.0" font-weight="normal" fill="#4B5563" text-anchor="end">0.0</text>
+<line x1="842.00" y1="215.50" x2="1172.00" y2="215.50" stroke="#E5E7EB" stroke-width="0.8"/>
+<text x="834.00" y="219.50" font-family="Arial, Helvetica, sans-serif" font-size="9.0" font-weight="normal" fill="#4B5563" text-anchor="end">0.1</text>
+<line x1="842.00" y1="183.00" x2="1172.00" y2="183.00" stroke="#E5E7EB" stroke-width="0.8"/>
+<text x="834.00" y="187.00" font-family="Arial, Helvetica, sans-serif" font-size="9.0" font-weight="normal" fill="#4B5563" text-anchor="end">0.2</text>
+<line x1="842.00" y1="150.50" x2="1172.00" y2="150.50" stroke="#E5E7EB" stroke-width="0.8"/>
+<text x="834.00" y="154.50" font-family="Arial, Helvetica, sans-serif" font-size="9.0" font-weight="normal" fill="#4B5563" text-anchor="end">0.3</text>
+<line x1="842.00" y1="118.00" x2="1172.00" y2="118.00" stroke="#E5E7EB" stroke-width="0.8"/>
+<text x="834.00" y="122.00" font-family="Arial, Helvetica, sans-serif" font-size="9.0" font-weight="normal" fill="#4B5563" text-anchor="end">0.4</text>
+<line x1="842.00" y1="85.50" x2="1172.00" y2="85.50" stroke="#E5E7EB" stroke-width="0.8"/>
+<text x="834.00" y="89.50" font-family="Arial, Helvetica, sans-serif" font-size="9.0" font-weight="normal" fill="#4B5563" text-anchor="end">0.5</text>
+<line x1="842.00" y1="66.00" x2="842.00" y2="248.00" stroke="#1F2937" stroke-width="1.1"/>
+<line x1="842.00" y1="248.00" x2="1172.00" y2="248.00" stroke="#1F2937" stroke-width="1.1"/>
+<rect x="887.00" y="102.86" width="42.00" height="145.14" rx="3" fill="#00A087" stroke="none" stroke-width="1"/>
+<rect x="937.00" y="173.06" width="42.00" height="74.94" rx="3" fill="#8491B4" stroke="none" stroke-width="1"/>
+<text x="908.00" y="97.86" font-family="Arial, Helvetica, sans-serif" font-size="8.6" font-weight="bold" fill="#00A087" text-anchor="middle">0.447</text>
+<text x="958.00" y="168.06" font-family="Arial, Helvetica, sans-serif" font-size="8.6" font-weight="normal" fill="#4B5563" text-anchor="middle">0.231</text>
+<rect x="901.00" y="70.00" width="64.00" height="18.00" rx="9" fill="#E6F5F2" stroke="#00A087" stroke-width="0.9"/>
+<text x="933.00" y="82.00" font-family="Arial, Helvetica, sans-serif" font-size="8.8" font-weight="bold" fill="#006D5B" text-anchor="middle">+93.7%</text>
+<text x="933.00" y="263.00" font-family="Arial, Helvetica, sans-serif" font-size="8.8" font-weight="bold" fill="#111827" text-anchor="middle">PBE-SSSP</text>
+<text x="933.00" y="275.00" font-family="Arial, Helvetica, sans-serif" font-size="8.8" font-weight="normal" fill="#111827" text-anchor="middle">(a: -2.0%)</text>
+<rect x="1042.00" y="96.32" width="42.00" height="151.68" rx="3" fill="#00A087" stroke="none" stroke-width="1"/>
+<rect x="1092.00" y="170.06" width="42.00" height="77.94" rx="3" fill="#8491B4" stroke="none" stroke-width="1"/>
+<text x="1063.00" y="91.32" font-family="Arial, Helvetica, sans-serif" font-size="8.6" font-weight="bold" fill="#00A087" text-anchor="middle">0.467</text>
+<text x="1113.00" y="165.06" font-family="Arial, Helvetica, sans-serif" font-size="8.6" font-weight="normal" fill="#4B5563" text-anchor="middle">0.240</text>
+<rect x="1056.00" y="70.00" width="64.00" height="18.00" rx="9" fill="#E6F5F2" stroke="#00A087" stroke-width="0.9"/>
+<text x="1088.00" y="82.00" font-family="Arial, Helvetica, sans-serif" font-size="8.8" font-weight="bold" fill="#006D5B" text-anchor="middle">+94.6%</text>
+<text x="1088.00" y="263.00" font-family="Arial, Helvetica, sans-serif" font-size="8.8" font-weight="bold" fill="#111827" text-anchor="middle">PBEsol-ONCV</text>
+<text x="1088.00" y="275.00" font-family="Arial, Helvetica, sans-serif" font-size="8.8" font-weight="normal" fill="#111827" text-anchor="middle">(a: -1.9%)</text>
+<rect x="1062.00" y="94.00" width="10.00" height="10.00" rx="2" fill="#00A087" stroke="none" stroke-width="1"/>
+<text x="1076.00" y="103.00" font-family="Arial, Helvetica, sans-serif" font-size="8.4" font-weight="normal" fill="#111827" text-anchor="start">LiMgAlO2B2</text>
+<rect x="1062.00" y="109.00" width="10.00" height="10.00" rx="2" fill="#8491B4" stroke="none" stroke-width="1"/>
+<text x="1076.00" y="118.00" font-family="Arial, Helvetica, sans-serif" font-size="8.4" font-weight="normal" fill="#111827" text-anchor="start">LiMgGaO2B2</text>
+<text x="1007.00" y="314.00" font-family="Arial, Helvetica, sans-serif" font-size="9.4" font-weight="bold" fill="#4B5563" text-anchor="middle">Fermi-surface / E2g deformation potential D (eV A^-1)</text>
+<line x1="927.00" y1="326.00" x2="927.00" y2="483.00" stroke="#E5E7EB" stroke-width="0.8"/>
+<text x="927.00" y="497.00" font-family="Arial, Helvetica, sans-serif" font-size="8.8" font-weight="normal" fill="#4B5563" text-anchor="middle">0</text>
+<line x1="978.11" y1="326.00" x2="978.11" y2="483.00" stroke="#E5E7EB" stroke-width="0.8"/>
+<text x="978.11" y="497.00" font-family="Arial, Helvetica, sans-serif" font-size="8.8" font-weight="normal" fill="#4B5563" text-anchor="middle">4</text>
+<line x1="1029.22" y1="326.00" x2="1029.22" y2="483.00" stroke="#E5E7EB" stroke-width="0.8"/>
+<text x="1029.22" y="497.00" font-family="Arial, Helvetica, sans-serif" font-size="8.8" font-weight="normal" fill="#4B5563" text-anchor="middle">8</text>
+<line x1="1080.33" y1="326.00" x2="1080.33" y2="483.00" stroke="#E5E7EB" stroke-width="0.8"/>
+<text x="1080.33" y="497.00" font-family="Arial, Helvetica, sans-serif" font-size="8.8" font-weight="normal" fill="#4B5563" text-anchor="middle">12</text>
+<line x1="1131.44" y1="326.00" x2="1131.44" y2="483.00" stroke="#E5E7EB" stroke-width="0.8"/>
+<text x="1131.44" y="497.00" font-family="Arial, Helvetica, sans-serif" font-size="8.8" font-weight="normal" fill="#4B5563" text-anchor="middle">16</text>
+<line x1="927.00" y1="326.00" x2="927.00" y2="483.00" stroke="#1F2937" stroke-width="1.1"/>
+<line x1="927.00" y1="483.00" x2="1157.00" y2="483.00" stroke="#1F2937" stroke-width="1.1"/>
+<text x="921.00" y="351.00" font-family="Arial, Helvetica, sans-serif" font-size="8.8" font-weight="normal" fill="#111827" text-anchor="end">Al8O8CN (Route A)</text>
+<rect x="927.00" y="338.00" width="8.82" height="20.00" rx="3" fill="#8491B4" stroke="none" stroke-width="1"/>
+<text x="940.82" y="351.00" font-family="Arial, Helvetica, sans-serif" font-size="8.8" font-weight="bold" fill="#8491B4" text-anchor="start">0.69</text>
+<text x="921.00" y="387.00" font-family="Arial, Helvetica, sans-serif" font-size="8.8" font-weight="normal" fill="#111827" text-anchor="end">ref MgB2</text>
+<rect x="927.00" y="374.00" width="159.98" height="20.00" rx="3" fill="#E69F00" stroke="none" stroke-width="1"/>
+<text x="1091.98" y="387.00" font-family="Arial, Helvetica, sans-serif" font-size="8.8" font-weight="bold" fill="#E69F00" text-anchor="start">12.52</text>
+<text x="921.00" y="423.00" font-family="Arial, Helvetica, sans-serif" font-size="8.8" font-weight="bold" fill="#111827" text-anchor="end">LiMgAlO2B2-S2</text>
+<rect x="927.00" y="410.00" width="177.74" height="20.00" rx="3" fill="#00A087" stroke="none" stroke-width="1"/>
+<text x="1109.74" y="423.00" font-family="Arial, Helvetica, sans-serif" font-size="8.8" font-weight="bold" fill="#00A087" text-anchor="start">13.91</text>
+<text x="921.00" y="459.00" font-family="Arial, Helvetica, sans-serif" font-size="8.8" font-weight="normal" fill="#111827" text-anchor="end">Li2AlO2B2-S2</text>
+<rect x="927.00" y="446.00" width="205.21" height="20.00" rx="3" fill="#E64B35" stroke="none" stroke-width="1"/>
+<text x="1137.21" y="459.00" font-family="Arial, Helvetica, sans-serif" font-size="8.8" font-weight="bold" fill="#E64B35" text-anchor="start">16.06</text>
+</svg>

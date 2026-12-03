@@ -1,0 +1,296 @@
+{
+  "generated_utc": "2026-12-03T03:50:50.901993+00:00",
+  "band_resolved_dos_0015Ry": {
+    "ref_MgB2_PBE": {
+      "xml": "results/t386-bz2-ref_MgB2_scf_dense/scratch/bz2_ref_MgB2.save/data-file-schema.xml",
+      "nk_ibz": 427,
+      "degauss_Ry": 0.015,
+      "N_tot_spin_eV_cell": 0.3414,
+      "N_sigma_spin_eV_cell": 0.2376,
+      "N_pi_spin_eV_cell": 0.1039,
+      "f_sigma": 0.6958,
+      "f_pi": 0.3042,
+      "top_bands": {
+        "3": 0.0466,
+        "4": 0.191,
+        "5": 0.1039
+      }
+    },
+    "ref_MgB2_PBEsol": {
+      "xml": "results/t387-pbesol-ref_MgB2_scf_dense/scratch/ref_MgB2.save/data-file-schema.xml",
+      "nk_ibz": 427,
+      "degauss_Ry": 0.015,
+      "N_tot_spin_eV_cell": 0.3393,
+      "N_sigma_spin_eV_cell": 0.2358,
+      "N_pi_spin_eV_cell": 0.1035,
+      "f_sigma": 0.6951,
+      "f_pi": 0.3049,
+      "top_bands": {
+        "7": 0.0468,
+        "8": 0.189,
+        "9": 0.1035
+      }
+    },
+    "LiMgAlO2B2_S2_PBE": {
+      "xml": "results/t386-bz2-LiMgAlO2B2_S2_scf_dense/scratch/bz2_LiMgAlO2B2_S2.save/data-file-schema.xml",
+      "nk_ibz": 202,
+      "degauss_Ry": 0.015,
+      "N_tot_spin_eV_cell": 0.2602,
+      "N_sigma_spin_eV_cell": 0.2183,
+      "N_pi_spin_eV_cell": 0.0419,
+      "f_sigma": 0.8389,
+      "f_pi": 0.1611,
+      "top_bands": {
+        "12": 0.0419,
+        "13": 0.1089,
+        "14": 0.1094
+      }
+    },
+    "LiMgAlO2B2_S2_PBEsol": {
+      "xml": "results/t387-pbesol-LiMgAlO2B2_S2_scf_dense/scratch/LiMgAlO2B2_S2.save/data-file-schema.xml",
+      "nk_ibz": 202,
+      "degauss_Ry": 0.015,
+      "N_tot_spin_eV_cell": 0.2494,
+      "N_sigma_spin_eV_cell": 0.2076,
+      "N_pi_spin_eV_cell": 0.0417,
+      "f_sigma": 0.8326,
+      "f_pi": 0.1674,
+      "top_bands": {
+        "16": 0.0417,
+        "17": 0.1084,
+        "18": 0.0993
+      }
+    }
+  },
+  "mgb2_anisotropy_calibration_r": {
+    "PBE_SSSP": 2.72,
+    "PBEsol_ONCVPSP": 3.77
+  },
+  "sensitivity_matrix": {
+    "ref_MgB2_PBE_q442": {
+      "lambda_iso": 0.66,
+      "omega_log_K": 774.63,
+      "f_sigma": 0.43,
+      "isotropic_Tc_by_mu": {
+        "0.10": 23.97,
+        "0.12": 19.75,
+        "0.13": 17.78,
+        "0.15": 14.13,
+        "0.16": 12.46
+      },
+      "twogap_Golubov_r2.5": {
+        "matrix": {
+          "lam_ss": 0.7824,
+          "lam_sp": 0.2207,
+          "lam_ps": 0.1665,
+          "lam_pp": 0.2347,
+          "lambda_eff_twogap": 0.8428
+        },
+        "Tc_by_mu": {
+          "0.10": 42.19,
+          "0.12": 36.97,
+          "0.13": 34.46,
+          "0.15": 29.65,
+          "0.16": 27.35
+        }
+      },
+      "twogap_MgB2_calibrated": {
+        "r_aniso": 2.72,
+        "matrix": {
+          "lam_ss": 0.8049,
+          "lam_sp": 0.227,
+          "lam_ps": 0.1713,
+          "lam_pp": 0.2081,
+          "lambda_eff_twogap": 0.8642
+        },
+        "Tc_by_mu": {
+          "0.10": 44.3,
+          "0.12": 39.01,
+          "0.13": 36.45,
+          "0.15": 31.54,
+          "0.16": 29.19
+        }
+      }
+    },
+    "ref_MgB2_PBEsol_q442": {
+      "lambda_iso": 0.5925,
+      "omega_log_K": 810.25,
+      "f_sigma": 0.43,
+      "isotropic_Tc_by_mu": {
+        "0.10": 18.34,
+        "0.12": 14.51,
+        "0.13": 12.76,
+        "0.15": 9.61,
+        "0.16": 8.21
+      },
+      "twogap_Golubov_r2.5": {
+        "matrix": {
+          "lam_ss": 0.7024,
+          "lam_sp": 0.1981,
+          "lam_ps": 0.1494,
+          "lam_pp": 0.2107,
+          "lambda_eff_twogap": 0.7566
+        },
+        "Tc_by_mu": {
+          "0.10": 35.13,
+          "0.12": 30.08,
+          "0.13": 27.68,
+          "0.15": 23.12,
+          "0.16": 20.98
+        }
+      },
+      "twogap_MgB2_calibrated": {
+        "r_aniso": 3.77,
+        "matrix": {
+          "lam_ss": 0.7952,
+          "lam_sp": 0.2243,
+          "lam_ps": 0.1692,
+          "lam_pp": 0.1012,
+          "lambda_eff_twogap": 0.8461
+        },
+        "Tc_by_mu": {
+          "0.10": 44.47,
+          "0.12": 39.0,
+          "0.13": 36.37,
+          "0.15": 31.31,
+          "0.16": 28.9
+        }
+      }
+    },
+    "LiMgAlO2B2_S2_PBE_q331": {
+      "lambda_iso": 0.7544,
+      "omega_log_K": 889.73,
+      "f_sigma": 0.8389,
+      "isotropic_Tc_by_mu": {
+        "0.10": 38.32,
+        "0.12": 32.79,
+        "0.13": 30.16,
+        "0.15": 25.18,
+        "0.16": 22.83
+      },
+      "twogap_Golubov_r2.5": {
+        "matrix": {
+          "lam_ss": 0.6514,
+          "lam_sp": 0.1837,
+          "lam_ps": 0.9567,
+          "lam_pp": 0.05,
+          "lambda_eff_twogap": 0.8666
+        },
+        "Tc_by_mu": {
+          "0.10": 51.16,
+          "0.12": 45.06,
+          "0.13": 42.12,
+          "0.15": 36.47,
+          "0.16": 33.76
+        }
+      },
+      "twogap_MgB2_calibrated": {
+        "r_aniso": 2.72,
+        "matrix": {
+          "lam_ss": 0.6552,
+          "lam_sp": 0.1848,
+          "lam_ps": 0.9623,
+          "lam_pp": 0.05,
+          "lambda_eff_twogap": 0.8716
+        },
+        "Tc_by_mu": {
+          "0.10": 51.72,
+          "0.12": 45.61,
+          "0.13": 42.65,
+          "0.15": 36.98,
+          "0.16": 34.26
+        }
+      }
+    },
+    "LiMgAlO2B2_S2_PBEsol_q331": {
+      "lambda_iso": 0.7642,
+      "omega_log_K": 877.07,
+      "f_sigma": 0.8326,
+      "isotropic_Tc_by_mu": {
+        "0.10": 38.89,
+        "0.12": 33.38,
+        "0.13": 30.75,
+        "0.15": 25.77,
+        "0.16": 23.43
+      },
+      "twogap_Golubov_r2.5": {
+        "matrix": {
+          "lam_ss": 0.6626,
+          "lam_sp": 0.1869,
+          "lam_ps": 0.9296,
+          "lam_pp": 0.05,
+          "lambda_eff_twogap": 0.8736
+        },
+        "Tc_by_mu": {
+          "0.10": 51.21,
+          "0.12": 45.17,
+          "0.13": 42.26,
+          "0.15": 36.65,
+          "0.16": 33.97
+        }
+      },
+      "twogap_MgB2_calibrated": {
+        "r_aniso": 3.77,
+        "matrix": {
+          "lam_ss": 0.6797,
+          "lam_sp": 0.1917,
+          "lam_ps": 0.9535,
+          "lam_pp": 0.05,
+          "lambda_eff_twogap": 0.8958
+        },
+        "Tc_by_mu": {
+          "0.10": 53.67,
+          "0.12": 47.54,
+          "0.13": 44.58,
+          "0.15": 38.88,
+          "0.16": 36.13
+        }
+      }
+    },
+    "LiMgAlO2B2_S2_PBE_3D_q332": {
+      "lambda_iso": 0.8021,
+      "omega_log_K": 860.18,
+      "f_sigma": 0.8389,
+      "isotropic_Tc_by_mu": {
+        "0.10": 42.35,
+        "0.12": 36.75,
+        "0.13": 34.06,
+        "0.15": 28.94,
+        "0.16": 26.51
+      },
+      "twogap_Golubov_r2.5": {
+        "matrix": {
+          "lam_ss": 0.6926,
+          "lam_sp": 0.1953,
+          "lam_ps": 1.0172,
+          "lam_pp": 0.05,
+          "lambda_eff_twogap": 0.9208
+        },
+        "Tc_by_mu": {
+          "0.10": 55.33,
+          "0.12": 49.23,
+          "0.13": 46.28,
+          "0.15": 40.58,
+          "0.16": 37.83
+        }
+      },
+      "twogap_MgB2_calibrated": {
+        "r_aniso": 2.72,
+        "matrix": {
+          "lam_ss": 0.6966,
+          "lam_sp": 0.1965,
+          "lam_ps": 1.0231,
+          "lam_pp": 0.05,
+          "lambda_eff_twogap": 0.9261
+        },
+        "Tc_by_mu": {
+          "0.10": 55.9,
+          "0.12": 49.78,
+          "0.13": 46.82,
+          "0.15": 41.1,
+          "0.16": 38.34
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,250 @@
+{
+  "PBE_SSSP_PAW_USPP_60_480Ry": {
+    "Al": {
+      "file": "Al.pbe-n-kjpaw_psl.1.0.0.UPF",
+      "z_valence": 3.0,
+      "sha256": "fd7b78921e6d0939095b681c328732668eaefd1dee6882fdbc03be463550cc97",
+      "source": "references/round-003/pseudo/Al.pbe-n-kjpaw_psl.1.0.0.UPF"
+    },
+    "O": {
+      "file": "O.pbe-n-kjpaw_psl.0.1.UPF",
+      "z_valence": 6.0,
+      "sha256": "7c4b6ed541f83d0afdf5c1d3a8c611340f073f3e2b11e95b7963bb2ee26929aa",
+      "source": "references/round-003/pseudo/O.pbe-n-kjpaw_psl.0.1.UPF"
+    },
+    "C": {
+      "file": "C.pbe-n-kjpaw_psl.1.0.0.UPF",
+      "z_valence": 4.0,
+      "sha256": "9900d1efd50b9848e31849f39094b33348486b400ee51e0f3922f716137cf3d7",
+      "source": "logs/round-071/raw/ge-donor/pseudo/C.pbe-n-kjpaw_psl.1.0.0.UPF"
+    },
+    "N": {
+      "file": "N.pbe-n-radius_5.UPF",
+      "z_valence": 5.0,
+      "sha256": "9efee6eb6465c9020af3c8f395fa837810e8f1263ac6cfd52e437a170f8f6e9a",
+      "source": "logs/round-066/raw/oxynitride/engine/pseudo/N.pbe-n-radius_5.UPF"
+    },
+    "B": {
+      "file": "b_pbe_v1.4.uspp.F.UPF",
+      "z_valence": 3.0,
+      "sha256": "01a3696c14b1b245b9741165ffea38120b879286cddbeb956142f8fa922941ee",
+      "source": "logs/round-383/pseudo/b_pbe_v1.4.uspp.F.UPF"
+    },
+    "Li": {
+      "file": "li_pbe_v1.4.uspp.F.UPF",
+      "z_valence": 3.0,
+      "sha256": "02cc4b3810e28a43b570277840d9631ca24f634d922928200c047b72c0a86bf5",
+      "source": "logs/round-383/pseudo/li_pbe_v1.4.uspp.F.UPF"
+    },
+    "Na": {
+      "file": "na_pbe_v1.5.uspp.F.UPF",
+      "z_valence": 9.0,
+      "sha256": "f84820c4280d21603bd50ae76a08e15c26864391ea055cf50affc4aedefc8f87",
+      "source": "logs/round-264/raw/prepared/pseudo/na_pbe_v1.5.uspp.F.UPF"
+    },
+    "Mg": {
+      "file": "Mg.pbe-n-kjpaw_psl.0.3.0.UPF",
+      "z_valence": 2.0,
+      "sha256": "f057a22e5d8484686a1b3fe3724aa01af4236fe8a845e5c2f772c472f107639f",
+      "source": "references/round-009/pseudo/Mg.pbe-n-kjpaw_psl.0.3.0.UPF"
+    },
+    "Ca": {
+      "file": "Ca_pbe_v1.uspp.F.UPF",
+      "z_valence": 10.0,
+      "sha256": "5887acb75823f7f92df1b3117fece4e43498cafccaaaf9cfa653615af1a20d6e",
+      "source": "references/round-009/pseudo/Ca_pbe_v1.uspp.F.UPF"
+    },
+    "Sr": {
+      "file": "Sr_pbe_v1.uspp.F.UPF",
+      "z_valence": 10.0,
+      "sha256": "292f7f1da5cae4b18da817ab2e82943ad90e74f267a06a6172db8dbcb6edf0ce",
+      "source": "logs/round-216/raw/prepared/pseudo/Sr_pbe_v1.uspp.F.UPF"
+    },
+    "Ba": {
+      "file": "Ba.pbe-spn-kjpaw_psl.1.0.0.UPF",
+      "z_valence": 10.0,
+      "sha256": "315a2af416c5906cdff071f5f8e59cfdff912f3c488be1be2cb2f1a044ec7c64",
+      "source": "logs/round-103/raw/bi-readiness/pseudo/Ba.pbe-spn-kjpaw_psl.1.0.0.UPF"
+    },
+    "Ga": {
+      "file": "ga_pbe_v1.4.uspp.F.UPF",
+      "z_valence": 19.0,
+      "sha256": "fad177bcfecf1afc8eed2c76d4b865882da32e895874cf2156aea4ce100d33d1",
+      "source": "logs/round-383/pseudo/ga_pbe_v1.4.uspp.F.UPF"
+    },
+    "F": {
+      "file": "f_pbe_v1.4.uspp.F.UPF",
+      "z_valence": 7.0,
+      "sha256": "9802dd8e5c30fe92ff0a8dc0865f4fb9023d6a3a42caccdd33c0de6de83d0883",
+      "source": "logs/round-073/raw/layer-scf/pseudo/f_pbe_v1.4.uspp.F.UPF"
+    },
+    "La": {
+      "file": "La.paw.z_11.atompaw.wentzcovitch.v1.2.upf",
+      "z_valence": 11.0,
+      "sha256": "8d610fb41db376d5e24de33648147b807d560114cebc0041310599c9333eafa2",
+      "source": "references/round-003/pseudo/La.paw.z_11.atompaw.wentzcovitch.v1.2.upf"
+    },
+    "Ni": {
+      "file": "ni_pbe_v1.4.uspp.F.UPF",
+      "z_valence": 18.0,
+      "sha256": "f76b86ce60cde3d83dfcc8df79ba05478db573d158289f1b226919442d977d25",
+      "source": "logs/round-237/raw/prepared/pseudo/ni_pbe_v1.4.uspp.F.UPF"
+    },
+    "Cu": {
+      "file": "Cu.paw.z_11.ld1.psl.v1.0.0-low.upf",
+      "z_valence": 1.1,
+      "sha256": "b31028b2bae60cd9903260715a49b4c6d2b6dc654558c87023fa5206e427a16d",
+      "source": "logs/round-216/raw/prepared/pseudo/Cu.paw.z_11.ld1.psl.v1.0.0-low.upf"
+    },
+    "Ti": {
+      "file": "ti_pbe_v1.4.uspp.F.UPF",
+      "z_valence": 12.0,
+      "sha256": "747afa52fa17dc061e9eff72bcea534e81ffa5a4a5d33af3eb8fc9f1b3aee580",
+      "source": "logs/round-383/pseudo/ti_pbe_v1.4.uspp.F.UPF"
+    },
+    "V": {
+      "file": "v_pbe_v1.4.uspp.F.UPF",
+      "z_valence": 13.0,
+      "sha256": "4fc8afef98a911c82908fb9142edf71b2f598dd98762b355a6d291d834fb6d0c",
+      "source": "logs/round-206/raw/fixed/fixtures/alias-XML-only/v_pbe_v1.4.uspp.F.UPF"
+    }
+  },
+  "PBEsol_PseudoDojo_v04_ONCVPSP_84_336Ry": {
+    "generated_utc": "2026-12-02T16:06:40.831952+00:00",
+    "library": "PseudoDojo nc-sr-04_pbesol_standard (ONCVPSP Norm-Conserving PBEsol)",
+    "files": [
+      {
+        "element": "Li",
+        "filename": "Li.oncvpsp.pbesol.pd04.upf",
+        "source_url": "https://www.pseudo-dojo.org/pseudos/nc-sr-04_pbesol_standard/Li.upf.gz",
+        "sha256": "f0ec56208a524f53f5b03c5a5c05ae135832c6d34d95f1022efdd64bfccd664a",
+        "bytes": 224469,
+        "pseudo_type": "NC",
+        "functional": "PBESOL",
+        "z_valence": 3.0,
+        "djrepo_hints_Ha": {
+          "high": {
+            "ecut": 41.0
+          },
+          "low": {
+            "ecut": 33.0
+          },
+          "normal": {
+            "ecut": 37.0
+          }
+        },
+        "djrepo_md5": "6276524b751468cfbac7692f61a50997"
+      },
+      {
+        "element": "Mg",
+        "filename": "Mg.oncvpsp.pbesol.pd04.upf",
+        "source_url": "https://www.pseudo-dojo.org/pseudos/nc-sr-04_pbesol_standard/Mg.upf.gz",
+        "sha256": "c2fe6c132ae3b2cdbe2732958666644b6e0c69c094c7e5d5dac1910d64b1eabf",
+        "bytes": 207483,
+        "pseudo_type": "NC",
+        "functional": "PBESOL",
+        "z_valence": 10.0,
+        "djrepo_hints_Ha": {
+          "high": {
+            "ecut": 48.0
+          },
+          "low": {
+            "ecut": 38.0
+          },
+          "normal": {
+            "ecut": 42.0
+          }
+        },
+        "djrepo_md5": "df1297c433abd77733e6445709f95c32"
+      },
+      {
+        "element": "Al",
+        "filename": "Al.oncvpsp.pbesol.pd04.upf",
+        "source_url": "https://www.pseudo-dojo.org/pseudos/nc-sr-04_pbesol_standard/Al.upf.gz",
+        "sha256": "acf6bb98e0ccdd937c0b48d8339848b07d5cffaec802e4d301b93d2eaad23b90",
+        "bytes": 273052,
+        "pseudo_type": "NC",
+        "functional": "PBESOL",
+        "z_valence": 3.0,
+        "djrepo_hints_Ha": {
+          "high": {
+            "ecut": 26.0
+          },
+          "low": {
+            "ecut": 16.0
+          },
+          "normal": {
+            "ecut": 20.0
+          }
+        },
+        "djrepo_md5": "58d256ecbae5eede04400d9683496ce2"
+      },
+      {
+        "element": "O",
+        "filename": "O.oncvpsp.pbesol.pd04.upf",
+        "source_url": "https://www.pseudo-dojo.org/pseudos/nc-sr-04_pbesol_standard/O.upf.gz",
+        "sha256": "d91e3e76b237bb20c22fd32187fa3ed08250014cd11e74d0e13f305ccd73996f",
+        "bytes": 138807,
+        "pseudo_type": "NC",
+        "functional": "PBESOL",
+        "z_valence": 6.0,
+        "djrepo_hints_Ha": {
+          "high": {
+            "ecut": 48.0
+          },
+          "low": {
+            "ecut": 36.0
+          },
+          "normal": {
+            "ecut": 42.0
+          }
+        },
+        "djrepo_md5": "04a1db0de9507da3b14189085638b3ef"
+      },
+      {
+        "element": "B",
+        "filename": "B.oncvpsp.pbesol.pd04.upf",
+        "source_url": "https://www.pseudo-dojo.org/pseudos/nc-sr-04_pbesol_standard/B.upf.gz",
+        "sha256": "e855d992431f35557680533a85cb99cd384fc5e3e42913c86dafab061b7aed73",
+        "bytes": 207738,
+        "pseudo_type": "NC",
+        "functional": "PBESOL",
+        "z_valence": 3.0,
+        "djrepo_hints_Ha": {
+          "high": {
+            "ecut": 44.0
+          },
+          "low": {
+            "ecut": 34.0
+          },
+          "normal": {
+            "ecut": 38.0
+          }
+        },
+        "djrepo_md5": "1f2cf3cbdd5aa8b931556630b9af3dc0"
+      },
+      {
+        "element": "Ga",
+        "filename": "Ga.oncvpsp.pbesol.pd04.upf",
+        "source_url": "https://www.pseudo-dojo.org/pseudos/nc-sr-04_pbesol_standard/Ga.upf.gz",
+        "sha256": "161b166d1c0b65cfed319ed0f9f403f3421db158761a50160bc37c3cb18eeb4f",
+        "bytes": 314898,
+        "pseudo_type": "NC",
+        "functional": "PBESOL",
+        "z_valence": 13.0,
+        "djrepo_hints_Ha": {
+          "high": {
+            "ecut": 46.0
+          },
+          "low": {
+            "ecut": 36.0
+          },
+          "normal": {
+            "ecut": 40.0
+          }
+        },
+        "djrepo_md5": "716804e690a070470d666e0dba7eed1f"
+      }
+    ]
+  }
+}

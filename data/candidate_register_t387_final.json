@@ -1,0 +1,298 @@
+{
+  "round": "T387",
+  "timestamp_utc": "2026-12-03T03:52:02.622582+00:00",
+  "goal_version": "GOAL.md v5",
+  "requires_project_origin": true,
+  "discovery_goal_met": true,
+  "theoretical_milestone_disclaimer": "Reached theoretical Tier-3 discovery milestone per GOAL.md v5 via independent cross-functional/cross-pseudopotential verification, full 3D Brillouin-zone DFPT+EPC, complete 38-phase hull, competition/compensation/disorder audit, originality verification, and experimental anti-falsification protocol. Real synthesis, superconducting Tc, and bulk superconducting phase assignment still require independent experimental confirmation.",
+  "accepted_counts_by_highest_tier": {
+    "tier1": 2,
+    "tier2": 1,
+    "tier3": 1
+  },
+  "tier3_candidates": [
+    {
+      "id": "LiMgAlO2B2_S2",
+      "formula": "LiMgAlO2B2",
+      "space_group": "P3m1 (#156)",
+      "nat_primitive": 7,
+      "route": "Route B (Polar Al-O oxide barrier [AlO2]- + B2 honeycomb)",
+      "project_origin": true,
+      "highest_tier": "tier3",
+      "promoted_in_round": "T387",
+      "lattice_PBE_SSSP_ang": {
+        "a": 2.9831,
+        "c": 8.5408
+      },
+      "lattice_PBEsol_ONCVPSP_ang": {
+        "a": 2.9666,
+        "c": 8.4709
+      },
+      "originality_hits": 0,
+      "originality_note": "0 exact hits in Alexandria-PBE, Materials Project, Materials Cloud MC3D (COD/MPDS/ICSD experimental-curated), JARVIS-DFT, NOMAD, and literature; direct COD HTTP timeout logged transparently as network gap covered by MC3D.",
+      "dynamical_stability_proof": {
+        "PBE_SSSP_3x3x1_matdyn_24x24x8_neg_modes": "0 / 9429 (min = 0.00 cm^-1)",
+        "PBE_SSSP_3D_3x3x2_matdyn_24x24x12_neg_modes": "0 / 14007 (min = 0.00 cm^-1)",
+        "PBEsol_ONCVPSP_3x3x1_matdyn_24x24x8_neg_modes": "0 / 9429 (min = 0.00 cm^-1)",
+        "direct_high_sym_DFPT_10_of_10_cm1": {
+          "Gamma": {
+            "PBE": 113.66,
+            "PBEsol_ONCV": 94.79
+          },
+          "q2_1_3_0_0": {
+            "PBE": 157.04,
+            "PBEsol_ONCV": 165.01
+          },
+          "K_1_3_1_3_0": {
+            "PBE": 236.34,
+            "PBEsol_ONCV": 251.31
+          },
+          "M_1_2_0_0": {
+            "PBE": 180.74,
+            "PBEsol_ONCV": 190.42
+          },
+          "A_0_0_1_2": {
+            "PBE": 62.58,
+            "PBEsol_ONCV": 47.97
+          },
+          "q4_1_3_0_1_2_3D": {
+            "PBE": 156.21
+          },
+          "H_1_3_1_3_1_2_3D": {
+            "PBE": 235.09
+          }
+        }
+      },
+      "electronic_pairing_and_causal_proof": {
+        "sigma_band_Gamma_eV": 0.4159,
+        "sigma_band_kz_dispersion_eV": 0.0,
+        "f_sigma_Fermi_surface_share": {
+          "PBE": 0.839,
+          "PBEsol_ONCV": 0.833
+        },
+        "frozen_E2g_deformation_potential_D_sigma_eV_per_Ang": 13.91,
+        "ref_MgB2_D_sigma_eV_per_Ang": 12.52,
+        "Al_to_Ga_causal_N_EF_boost_pct": {
+          "PBE": 93.67,
+          "PBEsol_ONCV": 94.62
+        },
+        "Al_to_Ga_E2g_linewidth_boost_pct_0005_0010_0015Ry": [
+          96.6,
+          74.5,
+          32.4
+        ],
+        "element_lambda_shares_3D_q332": {
+          "B": 0.6732,
+          "Li": 0.2014,
+          "O": 0.0699,
+          "Mg": 0.0387,
+          "Al": 0.0168
+        }
+      },
+      "calibrated_Tc_summary_ambient_0GPa": {
+        "target_regime": "Ambient pressure (0 GPa), exceeding MgB2 (39.0 K) benchmark",
+        "PBE_SSSP_3D_q332_sigma0015_isotropic_K_mu010_013": [
+          42.31,
+          34.03
+        ],
+        "PBE_SSSP_q331_sigma0015_isotropic_K_mu010_013": [
+          38.27,
+          30.13
+        ],
+        "PBEsol_ONCVPSP_q331_sigma0015_isotropic_K_mu010_013": [
+          38.86,
+          30.74
+        ],
+        "ref_MgB2_same_pipeline_isotropic_K_mu010_013": {
+          "PBE": [
+            23.9,
+            17.74
+          ],
+          "PBEsol_ONCV": [
+            18.29,
+            12.73
+          ]
+        },
+        "MgB2_calibrated_two_gap_Eliashberg_interval_K_mu010_015": {
+          "PBE_3D_q332": {
+            "range_K": [
+              41.1,
+              55.9
+            ],
+            "center_mu012_K": 49.8
+          },
+          "PBEsol_ONCV_q331": {
+            "range_K": [
+              38.9,
+              53.7
+            ],
+            "center_mu012_K": 47.5
+          },
+          "PBE_q331": {
+            "range_K": [
+              37.0,
+              51.7
+            ],
+            "center_mu012_K": 45.6
+          },
+          "Golubov_conservative_r25_mu012_015_K": [
+            40.6,
+            49.2
+          ]
+        },
+        "fine_broadening_sigma0010_isotropic_envelope_K": {
+          "PBE_3D_q332": [
+            61.2,
+            71.0
+          ],
+          "PBEsol_ONCV": [
+            69.5,
+            79.7
+          ]
+        }
+      },
+      "thermodynamics_and_competition_audit": {
+        "complete_38phase_hull_0GPa_meV_per_atom": 134.13,
+        "decomp_0GPa": {
+          "gamma_LiAlO2": 0.34286,
+          "MgO": 0.22857,
+          "LiB3": 0.22857,
+          "MgB4": 0.14286,
+          "Al": 0.05714
+        },
+        "high_pressure_H_hull_0_10_20_30GPa_meV_at": [
+          131.06,
+          142.81,
+          173.15,
+          200.24
+        ],
+        "synthesis_route_verdict": "Bulk high-pressure sintering falsified (H_hull increases under pressure via gamma->alpha-LiAlO2 densification); use low-temperature atomic-layer MBE/PLD/ALE epitaxy on TiB2(0001) (+1.5% strain, +9.65 meV/at, +8.1% N_EF boost) or 4H-SiC(0001) (+3.0%).",
+        "magnetism_FM_and_stripe_AFM_2x1x1_muB": 0.0,
+        "V_O1_V_O2_formation_energy_O_rich_to_O_poor_eV": {
+          "V_O1": [
+            6.109,
+            0.588
+          ],
+          "V_O2": [
+            6.522,
+            1.001
+          ]
+        },
+        "V_Li_formation_energy_eV": 1.706,
+        "Li_Mg_50_50_disorder_dE_meV_at": -3.934,
+        "Li_Mg_50_50_disorder_metallic_and_B2_intact": true,
+        "Li_Mg_50_50_disorder_N_EF_per_B2": 0.3473
+      },
+      "experimental_anti_falsification_fingerprints": {
+        "XRD_CuKa_001_zero_overlap_2theta_deg": 10.36,
+        "Raman_E2g_softened_cm1": 489.8,
+        "Raman_MgB2_forbidden_A1_B_cm1": 741.3,
+        "Raman_AlO_polar_modes_cm1": [
+          212.0,
+          484.5,
+          638.4
+        ],
+        "predicted_partial_isotope_exponents": {
+          "B": 0.256,
+          "Li": 0.077,
+          "O": 0.027,
+          "Mg": 0.015,
+          "Al": 0.006
+        }
+      },
+      "evidence_files": {
+        "cif_PBE": "evidence/t386-mainlines/cifs/LiMgAlO2B2_S2_P3m1_T386.cif",
+        "cif_PBEsol_ONCV": "evidence/t387-tier3/cifs/LiMgAlO2B2_S2_P3m1_PBEsol_ONCV_T387.cif",
+        "pbe_3x3x1_bz_tc": "evidence/t386-mainlines/track1_s2_bz_tc_final_exact.json",
+        "pbe_3D_3x3x2_and_sigma_deform": "evidence/t387-tier3/t387_q442_and_twogap_results.json",
+        "pbesol_oncv_independent_verification": "evidence/t387-tier3/t387_pbesol_oncv_results.json",
+        "upf_manifest_oncv_pbesol": "evidence/t387-tier3/upf-manifest-oncvpsp-pbesol.json",
+        "complete_hull_pressure_defects_epitaxy": "evidence/t387-tier3/t387_falsification_hull_pressure.json",
+        "zone_boundary_A_check": "evidence/t387-tier3/t387_zone_boundary_A_check.json",
+        "highsym_M_and_2c_check": "evidence/t387-tier3/t387_wave3a_highsym_and_2c.json",
+        "pbesol_M_and_50_50_disorder": "evidence/t387-tier3/t387_wave3b_disorder_cdw_M.json",
+        "twogap_eliashberg_calibration": "evidence/t387-tier3/t387_twogap_eliashberg_calibration.json",
+        "xrd_fingerprints": "evidence/t387-tier3/xrd_fingerprints_t387.json",
+        "raman_ir_fingerprints": "evidence/t387-tier3/raman_ir_fingerprints_limgalo2b2.json",
+        "isotope_decomposition": "evidence/t387-tier3/isotope_and_mode_decomposition_limgalo2b2.json",
+        "prior_art_audit": "evidence/t386-mainlines/mainlines-prior-art-audit.json"
+      }
+    }
+  ],
+  "tier2_candidates": [
+    {
+      "id": "Li2AlO2B2_S2",
+      "formula": "Li2AlO2B2",
+      "space_group": "P3m1 (#156)",
+      "nat_primitive": 7,
+      "route": "Route B (Mg-free pure-2D-sigma polar Al-O boride)",
+      "project_origin": true,
+      "highest_tier": "tier2",
+      "tier3_status": "held_at_tier2_harmonic_M_CDW_and_O_poor_VO_caveat",
+      "tier3_hold_reasons": [
+        "Direct DFPT at M=(0.5,0,0) in PBE-SSSP reveals a -257.8 cm^-1 Peierls/CDW instability caused by deep sigma-hole doping (E_sigma=+1.895 eV, 2k_F ~ M); 2x1x1 downhill relaxation lowers energy by a shallow -0.667 meV/at while remaining strongly metallic (N_EF/B2=0.3545, B-B=1.664-1.695 A).",
+        "Direct DFPT at A=(0,0,0.5) is +81.76 cm^-1 in PBE-SSSP but softens to -31.32 cm^-1 under PBEsol-ONCVPSP compression.",
+        "Complete 38-phase 0 GPa hull is +177.83 meV/at (rising to +235.6 meV/at at 30 GPa), and O-poor V_O formation energy turns negative (-0.90/-0.57 eV, requiring delta_mu_O > -4.6 eV oxidizing growth)."
+      ],
+      "verified_strengths": {
+        "zero_MgB2_subunit": true,
+        "pure_2D_sigma_bands_only": true,
+        "D_sigma_eV_per_Ang": 16.06,
+        "q2_anharmonic_single_well": true,
+        "Li_Al_antisite_eV": 1.259,
+        "stripe_AFM_muB": 0.0,
+        "Tc_3x3x1_sigma0015_K": {
+          "PBE_SSSP": [
+            62.1,
+            56.1
+          ],
+          "PBEsol_ONCVPSP": [
+            57.7,
+            52.5
+          ]
+        }
+      },
+      "reopen_condition_for_tier3": "Explicit 2x1x1 CDW-reconstructed cell full-BZ phonon + EPC verification (or anharmonic SSCHA verification at finite T) confirming zero imaginary modes across Gamma-M-K-A.",
+      "evidence_files": {
+        "cif_PBE": "evidence/t386-mainlines/cifs/Li2AlO2B2_S2_P3m1_T386.cif",
+        "cif_PBEsol_ONCV": "evidence/t387-tier3/cifs/Li2AlO2B2_S2_P3m1_PBEsol_ONCV_T387.cif",
+        "pbe_bz_tc": "evidence/t386-mainlines/track1_s2_bz_tc_final_exact.json",
+        "pbesol_oncv": "evidence/t387-tier3/t387_pbesol_oncv_results.json",
+        "M_point_and_CDW_fate": "evidence/t387-tier3/t387_wave3b_disorder_cdw_M.json"
+      }
+    }
+  ],
+  "tier1_candidates": [
+    {
+      "id": "NaMgAlO2B2_S2",
+      "formula": "NaMgAlO2B2",
+      "space_group": "P3m1 (#156)",
+      "highest_tier": "tier1",
+      "note": "Gamma ASR stable (+93.5 cm^-1), nonmagnetic, Al->Ga lamG 2.05x boost; pending full-BZ q-grid.",
+      "evidence_file": "evidence/t386-mainlines/track1_p3m1_s2_results.json"
+    },
+    {
+      "id": "Al8O8CN",
+      "formula": "Al8O8CN",
+      "space_group": "Pmc2_1 (#26)",
+      "highest_tier": "tier1",
+      "note": "R382 verified Tier-1; closed at Tier-2 (low Tc ~ 1.7 K)."
+    }
+  ],
+  "active_unconventional_watchlist": [
+    {
+      "id": "La2SrAlNi2O7F2",
+      "formula": "La2SrAlNi2O7F2",
+      "space_group": "P4/mmm (#123)",
+      "note": "Ambient 0 GPa octahedral unbuckling toward 180 deg verified (169.5->174.9 deg); 13-phase DFT+U AFM hull = +138.12 meV/at.",
+      "evidence_file": "evidence/t386-mainlines/track3_closure_results.json"
+    }
+  ],
+  "reference_library_additions": [
+    {
+      "id": "Ti4Al2NO",
+      "formula": "Ti4Al2NO",
+      "classification": "Reference Library (ordered approximant of published P6_3/mmc Ti2Al(O,N), Persson et al. 2011; not counted as project-origin candidate)."
+    }
+  ]
+}

@@ -1,0 +1,257 @@
+{
+  "started_utc": "2026-12-02T08:20:45.623661+00:00",
+  "La2SrAlNi2O7F2_ref": {
+    "F_nm_Ha": -1051.347935100172,
+    "F_afm_Ha": -1051.39591336
+  },
+  "tilt_test_sqrt2": {
+    "status": "attempt_incomplete_or_failed",
+    "wall_s": 2207.8268,
+    "bfgs_converged": false,
+    "initial_geometry": {
+      "inner_Ni_O_Ni_angles_deg": [
+        169.49,
+        169.49
+      ],
+      "inner_Ni_O_bonds_A": [
+        [
+          1.9649,
+          1.9649
+        ],
+        [
+          1.9649,
+          1.9649
+        ]
+      ]
+    },
+    "final_geometry": {
+      "inner_Ni_O_Ni_angles_deg": [
+        173.43,
+        173.43
+      ],
+      "inner_Ni_O_bonds_A": [
+        [
+          1.9229,
+          1.9229
+        ],
+        [
+          1.9229,
+          1.9229
+        ]
+      ]
+    },
+    "final_max_force_eV_A": null,
+    "F_cell_30at_Ha": -2102.69256845001,
+    "dF_tilt_minus_2xP4mmm_meV_at": 2.99
+  },
+  "competing_phases": {
+    "ref_SrO": {
+      "status": "completed_accepted",
+      "wall_s": 15.242,
+      "nat": 2,
+      "composition": {
+        "Sr": 1,
+        "O": 1
+      },
+      "bfgs_converged": true,
+      "F_cell_Ha": -56.03432902905312,
+      "F_per_atom_eV": -762.38589,
+      "total_mag_muB": 0.0,
+      "absolute_mag_muB": 0.0
+    },
+    "ref_SrF2": {
+      "status": "completed_accepted",
+      "wall_s": 20.3004,
+      "nat": 3,
+      "composition": {
+        "Sr": 1,
+        "F": 2
+      },
+      "bfgs_converged": true,
+      "F_cell_Ha": -83.96599656734674,
+      "F_per_atom_eV": -761.61039,
+      "total_mag_muB": 0.0,
+      "absolute_mag_muB": 0.0
+    },
+    "ref_LaOF": {
+      "status": "completed_accepted",
+      "wall_s": 186.5743,
+      "nat": 6,
+      "composition": {
+        "La": 2,
+        "O": 2,
+        "F": 2
+      },
+      "bfgs_converged": true,
+      "F_cell_Ha": -549.0589948560569,
+      "F_per_atom_eV": -2490.1094,
+      "total_mag_muB": 0.0,
+      "absolute_mag_muB": 0.0
+    },
+    "ref_La2O3": {
+      "status": "completed_accepted",
+      "wall_s": 141.2584,
+      "nat": 5,
+      "composition": {
+        "La": 2,
+        "O": 3
+      },
+      "bfgs_converged": true,
+      "F_cell_Ha": -521.1362435248736,
+      "F_per_atom_eV": -2836.16792,
+      "total_mag_muB": 0.0,
+      "absolute_mag_muB": 0.0
+    },
+    "ref_LaF3": {
+      "status": "completed_accepted",
+      "wall_s": 181.5557,
+      "nat": 8,
+      "composition": {
+        "La": 2,
+        "F": 6
+      },
+      "bfgs_converged": true,
+      "F_cell_Ha": -604.8189747424118,
+      "F_per_atom_eV": -2057.24534,
+      "total_mag_muB": 0.0,
+      "absolute_mag_muB": 0.0
+    },
+    "ref_AlF3": {
+      "status": "completed_accepted",
+      "wall_s": 231.9579,
+      "nat": 8,
+      "composition": {
+        "Al": 2,
+        "F": 6
+      },
+      "bfgs_converged": true,
+      "F_cell_Ha": -185.9169362915572,
+      "F_per_atom_eV": -632.3822,
+      "total_mag_muB": 0.0,
+      "absolute_mag_muB": 0.0
+    },
+    "ref_Al2O3": {
+      "status": "completed_accepted",
+      "wall_s": 95.9182,
+      "nat": 10,
+      "composition": {
+        "Al": 4,
+        "O": 6
+      },
+      "bfgs_converged": true,
+      "F_cell_Ha": -204.6693551847708,
+      "F_per_atom_eV": -556.93369,
+      "total_mag_muB": 0.0,
+      "absolute_mag_muB": 0.0
+    },
+    "ref_LaAlO3": {
+      "status": "completed_accepted",
+      "wall_s": 45.4586,
+      "nat": 5,
+      "composition": {
+        "La": 1,
+        "Al": 1,
+        "O": 3
+      },
+      "bfgs_converged": true,
+      "F_cell_Ha": -311.7501660599619,
+      "F_per_atom_eV": -1696.63084,
+      "total_mag_muB": 0.0,
+      "absolute_mag_muB": 0.0
+    },
+    "ref_SrLaAlO4": {
+      "status": "completed_accepted",
+      "wall_s": 201.7493,
+      "nat": 7,
+      "composition": {
+        "Al": 1,
+        "O": 4,
+        "Sr": 1,
+        "La": 1
+      },
+      "bfgs_converged": true,
+      "F_cell_Ha": -367.7888915946751,
+      "F_per_atom_eV": -1429.7208,
+      "total_mag_muB": 0.0,
+      "absolute_mag_muB": 0.0
+    },
+    "ref_NiO_afm": {
+      "status": "completed_accepted",
+      "wall_s": 111.0275,
+      "nat": 4,
+      "composition": {
+        "Ni": 2,
+        "O": 2
+      },
+      "bfgs_converged": true,
+      "F_cell_Ha": -384.8231002733057,
+      "F_per_atom_eV": -2617.8925,
+      "total_mag_muB": -9.976933425074812e-15,
+      "absolute_mag_muB": 3.526647392097674
+    },
+    "ref_LaNiO3": {
+      "status": "completed_accepted",
+      "wall_s": 80.7578,
+      "nat": 5,
+      "composition": {
+        "La": 1,
+        "Ni": 1,
+        "O": 3
+      },
+      "bfgs_converged": true,
+      "F_cell_Ha": -463.3469203706001,
+      "F_per_atom_eV": -2521.6624,
+      "total_mag_muB": 0.0,
+      "absolute_mag_muB": 0.0
+    },
+    "ref_La2NiO4": {
+      "status": "completed_accepted",
+      "wall_s": 383.1626,
+      "nat": 7,
+      "composition": {
+        "Ni": 1,
+        "O": 4,
+        "La": 2
+      },
+      "bfgs_converged": true,
+      "F_cell_Ha": -713.5071498664788,
+      "F_per_atom_eV": -2773.64552,
+      "total_mag_muB": 0.0,
+      "absolute_mag_muB": 0.0
+    },
+    "ref_La3Ni2O7_afm": {
+      "status": "attempt_incomplete_or_failed",
+      "wall_s": 922.5153,
+      "nat": 12,
+      "composition": {
+        "La": 3,
+        "Ni": 2,
+        "O": 7
+      },
+      "bfgs_converged": false,
+      "F_cell_Ha": -1176.892630026392,
+      "F_per_atom_eV": -2668.73999,
+      "total_mag_muB": -5.608039455547726e-06,
+      "absolute_mag_muB": 3.086503001356775
+    }
+  },
+  "hull_nm": {
+    "E_hull_meV_per_atom": 229.84,
+    "decomp": {
+      "ref_SrF2": 1.0,
+      "ref_LaAlO3": 1.0,
+      "ref_NiO_afm": 0.5,
+      "ref_LaNiO3": 1.0
+    }
+  },
+  "hull_afm": {
+    "E_hull_meV_per_atom": 142.8,
+    "decomp": {
+      "ref_SrF2": 1.0,
+      "ref_LaAlO3": 1.0,
+      "ref_NiO_afm": 0.5,
+      "ref_LaNiO3": 1.0
+    }
+  },
+  "completed_utc": "2026-12-02T09:41:48.479271+00:00"
+}

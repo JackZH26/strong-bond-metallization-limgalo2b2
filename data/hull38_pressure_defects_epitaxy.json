@@ -1,0 +1,2529 @@
+{
+  "started_utc": "2026-12-02T16:50:41.973518+00:00",
+  "module3_anharmonic_cdw_q2": {
+    "mode_freq_cm1": 132.797304,
+    "supercell": "3x1x1 (21 atoms)",
+    "scan_points": [
+      {
+        "amp_max_ang": 0.0,
+        "F_cell_Ha": -247.56073291,
+        "dE_meV_per_atom": 0.0,
+        "wall_s": 196.7
+      },
+      {
+        "amp_max_ang": 0.05,
+        "F_cell_Ha": -247.55932569,
+        "dE_meV_per_atom": 1.8234,
+        "wall_s": 347.9
+      },
+      {
+        "amp_max_ang": 0.1,
+        "F_cell_Ha": -247.55514259,
+        "dE_meV_per_atom": 7.2438,
+        "wall_s": 347.9
+      },
+      {
+        "amp_max_ang": 0.16,
+        "F_cell_Ha": -247.54654085,
+        "dE_meV_per_atom": 18.3898,
+        "wall_s": 388.3
+      },
+      {
+        "amp_max_ang": 0.24,
+        "F_cell_Ha": -247.52911907,
+        "dE_meV_per_atom": 40.9646,
+        "wall_s": 368.1
+      }
+    ],
+    "strictly_convex_single_well": true,
+    "completed": true
+  },
+  "updated_utc": "2026-12-02T23:03:48.577339+00:00",
+  "module1_complete_hull_0gpa": {
+    "new_phases": {
+      "gamma_LiAlO2_P41212": {
+        "status": "completed_accepted",
+        "wall_s": 272.3,
+        "press_GPa": 0.0,
+        "kpts": [
+          6,
+          6,
+          5
+        ],
+        "composition": {
+          "Al": 4,
+          "O": 8,
+          "Li": 4
+        },
+        "nat": 16,
+        "vol_ang3": 171.7943,
+        "vol_per_atom_ang3": 10.7371,
+        "F_cell_Ha": -275.64075557,
+        "H_cell_Ha": -275.64075557,
+        "press_kbar_actual": 0.08
+      },
+      "LiB3_P4mbm": {
+        "status": "completed_accepted",
+        "wall_s": 80.8,
+        "press_GPa": 0.0,
+        "kpts": [
+          5,
+          5,
+          7
+        ],
+        "composition": {
+          "Li": 4,
+          "B": 12
+        },
+        "nat": 16,
+        "vol_ang3": 148.0206,
+        "vol_per_atom_ang3": 9.2513,
+        "F_cell_Ha": -67.44900159,
+        "H_cell_Ha": -67.44900159,
+        "press_kbar_actual": 0.13
+      },
+      "Li5AlO4_Pmmn": {
+        "status": "completed_accepted",
+        "wall_s": 534.4,
+        "press_GPa": 0.0,
+        "kpts": [
+          6,
+          5,
+          5
+        ],
+        "composition": {
+          "Al": 2,
+          "Li": 10,
+          "O": 8
+        },
+        "nat": 20,
+        "vol_ang3": 189.7696,
+        "vol_per_atom_ang3": 9.4885,
+        "F_cell_Ha": -279.58511779,
+        "H_cell_Ha": -279.58511779,
+        "press_kbar_actual": -0.04
+      },
+      "LiAl_Fd3m": {
+        "status": "completed_accepted",
+        "wall_s": 20.3,
+        "press_GPa": 0.0,
+        "kpts": [
+          7,
+          7,
+          7
+        ],
+        "composition": {
+          "Al": 2,
+          "Li": 2
+        },
+        "nat": 4,
+        "vol_ang3": 64.0768,
+        "vol_per_atom_ang3": 16.0192,
+        "F_cell_Ha": -54.00196014,
+        "H_cell_Ha": -54.00196014,
+        "press_kbar_actual": 0.13
+      },
+      "Li2Al_Cmcm": {
+        "status": "completed_accepted",
+        "wall_s": 151.3,
+        "press_GPa": 0.0,
+        "kpts": [
+          7,
+          7,
+          6
+        ],
+        "composition": {
+          "Al": 2,
+          "Li": 4
+        },
+        "nat": 6,
+        "vol_ang3": 98.5008,
+        "vol_per_atom_ang3": 16.4168,
+        "F_cell_Ha": -68.48497126,
+        "H_cell_Ha": -68.48497126,
+        "press_kbar_actual": 0.01
+      },
+      "LiBO2_I42d": {
+        "status": "completed_accepted",
+        "wall_s": 55.6,
+        "press_GPa": 0.0,
+        "kpts": [
+          7,
+          7,
+          7
+        ],
+        "composition": {
+          "B": 2,
+          "O": 4,
+          "Li": 2
+        },
+        "nat": 8,
+        "vol_ang3": 58.3588,
+        "vol_per_atom_ang3": 7.2949,
+        "F_cell_Ha": -104.61297163,
+        "H_cell_Ha": -104.61297163,
+        "press_kbar_actual": 0.11
+      },
+      "LiBO2_P21c": {
+        "status": "completed_accepted",
+        "wall_s": 524.3,
+        "press_GPa": 0.0,
+        "kpts": [
+          7,
+          5,
+          5
+        ],
+        "composition": {
+          "B": 4,
+          "O": 8,
+          "Li": 4
+        },
+        "nat": 16,
+        "vol_ang3": 156.4182,
+        "vol_per_atom_ang3": 9.7761,
+        "F_cell_Ha": -209.23205208,
+        "H_cell_Ha": -209.23205208,
+        "press_kbar_actual": 0.12
+      },
+      "Li3BO3_P21c": {
+        "status": "attempt_incomplete_or_failed",
+        "wall_s": 902.2,
+        "press_GPa": 0.0,
+        "kpts": [
+          4,
+          9,
+          4
+        ],
+        "composition": {
+          "Li": 12,
+          "B": 4,
+          "O": 12
+        },
+        "nat": 28,
+        "vol_ang3": 248.1043,
+        "vol_per_atom_ang3": 8.8609,
+        "F_cell_Ha": -351.0915897,
+        "H_cell_Ha": -351.0915897,
+        "press_kbar_actual": 0.19
+      },
+      "MgAl2O4_Fd3m": {
+        "status": "completed_accepted",
+        "wall_s": 111.0,
+        "press_GPa": 0.0,
+        "kpts": [
+          5,
+          5,
+          5
+        ],
+        "composition": {
+          "Mg": 2,
+          "Al": 4,
+          "O": 8
+        },
+        "nat": 14,
+        "vol_ang3": 136.1863,
+        "vol_per_atom_ang3": 9.7276,
+        "F_cell_Ha": -280.23759853,
+        "H_cell_Ha": -280.23759853,
+        "press_kbar_actual": -0.06
+      },
+      "Mg3B2O6_Pnnm": {
+        "status": "completed_accepted",
+        "wall_s": 579.7,
+        "press_GPa": 0.0,
+        "kpts": [
+          7,
+          6,
+          4
+        ],
+        "composition": {
+          "Mg": 6,
+          "B": 4,
+          "O": 12
+        },
+        "nat": 22,
+        "vol_ang3": 209.5451,
+        "vol_per_atom_ang3": 9.5248,
+        "F_cell_Ha": -364.92494076,
+        "H_cell_Ha": -364.92494076,
+        "press_kbar_actual": 0.01
+      },
+      "LiMgBO3_P6bar": {
+        "status": "completed_accepted",
+        "wall_s": 297.5,
+        "press_GPa": 0.0,
+        "kpts": [
+          4,
+          4,
+          10
+        ],
+        "composition": {
+          "Li": 3,
+          "Mg": 3,
+          "B": 3,
+          "O": 9
+        },
+        "nat": 18,
+        "vol_ang3": 174.421,
+        "vol_per_atom_ang3": 9.6901,
+        "F_cell_Ha": -270.24641433,
+        "H_cell_Ha": -270.24641433,
+        "press_kbar_actual": 0.06
+      },
+      "MgB4_Pnma": {
+        "status": "completed_accepted",
+        "wall_s": 171.5,
+        "press_GPa": 0.0,
+        "kpts": [
+          7,
+          6,
+          4
+        ],
+        "composition": {
+          "Mg": 4,
+          "B": 16
+        },
+        "nat": 20,
+        "vol_ang3": 178.4247,
+        "vol_per_atom_ang3": 8.9212,
+        "F_cell_Ha": -118.48803817,
+        "H_cell_Ha": -118.48803817,
+        "press_kbar_actual": -0.0
+      },
+      "B2O3_P3121": {
+        "status": "completed_accepted",
+        "wall_s": 131.2,
+        "press_GPa": 0.0,
+        "kpts": [
+          7,
+          7,
+          4
+        ],
+        "composition": {
+          "B": 6,
+          "O": 9
+        },
+        "nat": 15,
+        "vol_ang3": 147.3908,
+        "vol_per_atom_ang3": 9.8261,
+        "F_cell_Ha": -207.34674898,
+        "H_cell_Ha": -207.34674898,
+        "press_kbar_actual": -0.42
+      },
+      "B6O_R3bm": {
+        "status": "completed_accepted",
+        "wall_s": 176.5,
+        "press_GPa": 0.0,
+        "kpts": [
+          6,
+          6,
+          6
+        ],
+        "composition": {
+          "B": 12,
+          "O": 2
+        },
+        "nat": 14,
+        "vol_ang3": 103.0388,
+        "vol_per_atom_ang3": 7.3599,
+        "F_cell_Ha": -80.24774357,
+        "H_cell_Ha": -80.24774357,
+        "press_kbar_actual": -0.02
+      },
+      "LiMg_Pm3m": {
+        "status": "completed_accepted",
+        "wall_s": 7.0,
+        "press_GPa": 0.0,
+        "kpts": [
+          9,
+          9,
+          9
+        ],
+        "composition": {
+          "Mg": 1,
+          "Li": 1
+        },
+        "nat": 2,
+        "vol_ang3": 40.4344,
+        "vol_per_atom_ang3": 20.2172,
+        "F_cell_Ha": -24.04897724,
+        "H_cell_Ha": -24.04897724,
+        "press_kbar_actual": 0.26
+      },
+      "Mg_hcp": {
+        "status": "completed_accepted",
+        "wall_s": 10.2,
+        "press_GPa": 0.0,
+        "kpts": [
+          12,
+          12,
+          7
+        ],
+        "composition": {
+          "Mg": 2
+        },
+        "nat": 2,
+        "vol_ang3": 45.7397,
+        "vol_per_atom_ang3": 22.8699,
+        "F_cell_Ha": -33.6173555,
+        "H_cell_Ha": -33.6173555,
+        "press_kbar_actual": -0.12
+      }
+    },
+    "candidate_complete_hull_0gpa": {
+      "Li2AlO2B2_S2": {
+        "old_22phase_E_hull_meV_at": 118.59,
+        "complete_38phase_hull": {
+          "E_hull_meV_per_atom": 177.83,
+          "hull_energy_Ha_per_atom": -11.79515989,
+          "decomp_atom_fractions": {
+            "gamma_LiAlO2_P41212": 0.47619,
+            "LiB3_P4mbm": 0.38095,
+            "Li5AlO4_Pmmn": 0.11905,
+            "LiAl_Fd3m": 0.02381
+          }
+        }
+      },
+      "LiMgAlO2B2_S2": {
+        "old_22phase_E_hull_meV_at": 111.38,
+        "complete_38phase_hull": {
+          "E_hull_meV_per_atom": 134.13,
+          "hull_energy_Ha_per_atom": -13.16159301,
+          "decomp_atom_fractions": {
+            "Al_fcc": 0.05714,
+            "ref_MgO_cold": 0.22857,
+            "gamma_LiAlO2_P41212": 0.34286,
+            "LiB3_P4mbm": 0.22857,
+            "MgB4_Pnma": 0.14286
+          }
+        }
+      },
+      "NaMgAlO2B2_S2": {
+        "old_22phase_E_hull_meV_at": 161.34,
+        "complete_38phase_hull": {
+          "E_hull_meV_per_atom": 161.34,
+          "hull_energy_Ha_per_atom": -18.93310591,
+          "decomp_atom_fractions": {
+            "ref_MgB2_cold": 0.42857,
+            "ref_NaAlO2": 0.57143
+          }
+        }
+      }
+    }
+  },
+  "module2_high_pressure_enthalpy": {
+    "pressures_GPa": [
+      0,
+      10,
+      20,
+      30
+    ],
+    "phases": {
+      "Li2AlO2B2_S2": {
+        "0": {
+          "status": "completed_accepted",
+          "wall_s": 45.5,
+          "press_GPa": 0.0,
+          "kpts": [
+            9,
+            9,
+            3
+          ],
+          "composition": {
+            "Al": 1,
+            "O": 2,
+            "Li": 2,
+            "B": 2
+          },
+          "nat": 7,
+          "vol_ang3": 63.6089,
+          "vol_per_atom_ang3": 9.087,
+          "F_cell_Ha": -82.52079523,
+          "H_cell_Ha": -82.52079523,
+          "press_kbar_actual": 0.19
+        },
+        "10": {
+          "status": "completed_accepted",
+          "wall_s": 75.7,
+          "press_GPa": 10.0,
+          "kpts": [
+            9,
+            9,
+            3
+          ],
+          "composition": {
+            "Al": 1,
+            "O": 2,
+            "Li": 2,
+            "B": 2
+          },
+          "nat": 7,
+          "vol_ang3": 58.8367,
+          "vol_per_atom_ang3": 8.4052,
+          "F_cell_Ha": -82.51537937,
+          "H_cell_Ha": -82.38042489,
+          "press_kbar_actual": 100.1
+        },
+        "20": {
+          "status": "completed_accepted",
+          "wall_s": 65.6,
+          "press_GPa": 20.0,
+          "kpts": [
+            9,
+            9,
+            3
+          ],
+          "composition": {
+            "Al": 1,
+            "O": 2,
+            "Li": 2,
+            "B": 2
+          },
+          "nat": 7,
+          "vol_ang3": 55.3856,
+          "vol_per_atom_ang3": 7.9122,
+          "F_cell_Ha": -82.50346419,
+          "H_cell_Ha": -82.24938678,
+          "press_kbar_actual": 200.19
+        },
+        "30": {
+          "status": "completed_accepted",
+          "wall_s": 55.6,
+          "press_GPa": 30.0,
+          "kpts": [
+            9,
+            9,
+            3
+          ],
+          "composition": {
+            "Al": 1,
+            "O": 2,
+            "Li": 2,
+            "B": 2
+          },
+          "nat": 7,
+          "vol_ang3": 52.6886,
+          "vol_per_atom_ang3": 7.5269,
+          "F_cell_Ha": -82.48792201,
+          "H_cell_Ha": -82.12536444,
+          "press_kbar_actual": 300.22
+        }
+      },
+      "LiMgAlO2B2_S2": {
+        "0": {
+          "status": "completed_accepted",
+          "wall_s": 35.4,
+          "press_GPa": 0.0,
+          "kpts": [
+            9,
+            9,
+            3
+          ],
+          "composition": {
+            "Al": 1,
+            "O": 2,
+            "Li": 1,
+            "B": 2,
+            "Mg": 1
+          },
+          "nat": 7,
+          "vol_ang3": 65.8059,
+          "vol_per_atom_ang3": 9.4008,
+          "F_cell_Ha": -92.09694671,
+          "H_cell_Ha": -92.09694671,
+          "press_kbar_actual": -0.03
+        },
+        "10": {
+          "status": "completed_accepted",
+          "wall_s": 70.7,
+          "press_GPa": 10.0,
+          "kpts": [
+            9,
+            9,
+            3
+          ],
+          "composition": {
+            "Al": 1,
+            "O": 2,
+            "Li": 1,
+            "B": 2,
+            "Mg": 1
+          },
+          "nat": 7,
+          "vol_ang3": 61.5016,
+          "vol_per_atom_ang3": 8.7859,
+          "F_cell_Ha": -92.09205619,
+          "H_cell_Ha": -91.9509893,
+          "press_kbar_actual": 100.29
+        },
+        "20": {
+          "status": "completed_accepted",
+          "wall_s": 65.6,
+          "press_GPa": 20.0,
+          "kpts": [
+            9,
+            9,
+            3
+          ],
+          "composition": {
+            "Al": 1,
+            "O": 2,
+            "Li": 1,
+            "B": 2,
+            "Mg": 1
+          },
+          "nat": 7,
+          "vol_ang3": 58.3156,
+          "vol_per_atom_ang3": 8.3308,
+          "F_cell_Ha": -92.0810408,
+          "H_cell_Ha": -91.81352242,
+          "press_kbar_actual": 200.14
+        },
+        "30": {
+          "status": "completed_accepted",
+          "wall_s": 55.6,
+          "press_GPa": 30.0,
+          "kpts": [
+            9,
+            9,
+            3
+          ],
+          "composition": {
+            "Al": 1,
+            "O": 2,
+            "Li": 1,
+            "B": 2,
+            "Mg": 1
+          },
+          "nat": 7,
+          "vol_ang3": 55.7637,
+          "vol_per_atom_ang3": 7.9662,
+          "F_cell_Ha": -92.06633983,
+          "H_cell_Ha": -91.68262195,
+          "press_kbar_actual": 300.16
+        }
+      },
+      "alpha_LiAlO2": {
+        "0": {
+          "status": "completed_accepted",
+          "wall_s": 50.5,
+          "press_GPa": 0.0,
+          "kpts": [
+            5,
+            5,
+            5
+          ],
+          "composition": {
+            "Al": 1,
+            "O": 2,
+            "Li": 1
+          },
+          "nat": 4,
+          "vol_ang3": 33.0286,
+          "vol_per_atom_ang3": 8.2572,
+          "F_cell_Ha": -68.9079497,
+          "H_cell_Ha": -68.9079497,
+          "press_kbar_actual": 0.16
+        },
+        "10": {
+          "status": "completed_accepted",
+          "wall_s": 55.6,
+          "press_GPa": 10.0,
+          "kpts": [
+            5,
+            5,
+            5
+          ],
+          "composition": {
+            "Al": 1,
+            "O": 2,
+            "Li": 1
+          },
+          "nat": 4,
+          "vol_ang3": 30.9825,
+          "vol_per_atom_ang3": 7.7456,
+          "F_cell_Ha": -68.90552721,
+          "H_cell_Ha": -68.83446237,
+          "press_kbar_actual": 100.34
+        },
+        "20": {
+          "status": "completed_accepted",
+          "wall_s": 50.5,
+          "press_GPa": 20.0,
+          "kpts": [
+            5,
+            5,
+            5
+          ],
+          "composition": {
+            "Al": 1,
+            "O": 2,
+            "Li": 1
+          },
+          "nat": 4,
+          "vol_ang3": 29.4439,
+          "vol_per_atom_ang3": 7.361,
+          "F_cell_Ha": -68.90014094,
+          "H_cell_Ha": -68.76506908,
+          "press_kbar_actual": 200.24
+        },
+        "30": {
+          "status": "completed_accepted",
+          "wall_s": 70.7,
+          "press_GPa": 30.0,
+          "kpts": [
+            6,
+            6,
+            6
+          ],
+          "composition": {
+            "Al": 1,
+            "O": 2,
+            "Li": 1
+          },
+          "nat": 4,
+          "vol_ang3": 28.2137,
+          "vol_per_atom_ang3": 7.0534,
+          "F_cell_Ha": -68.89309164,
+          "H_cell_Ha": -68.69894919,
+          "press_kbar_actual": 300.28
+        }
+      },
+      "gamma_LiAlO2": {
+        "0": {
+          "status": "completed_accepted",
+          "wall_s": 272.3,
+          "press_GPa": 0.0,
+          "kpts": [
+            6,
+            6,
+            5
+          ],
+          "composition": {
+            "Al": 4,
+            "O": 8,
+            "Li": 4
+          },
+          "nat": 16,
+          "vol_ang3": 171.7943,
+          "vol_per_atom_ang3": 10.7371,
+          "F_cell_Ha": -275.64075557,
+          "H_cell_Ha": -275.64075557,
+          "press_kbar_actual": 0.08
+        },
+        "10": {
+          "status": "completed_accepted",
+          "wall_s": 433.6,
+          "press_GPa": 10.0,
+          "kpts": [
+            5,
+            5,
+            4
+          ],
+          "composition": {
+            "Al": 4,
+            "O": 8,
+            "Li": 4
+          },
+          "nat": 16,
+          "vol_ang3": 156.86,
+          "vol_per_atom_ang3": 9.8037,
+          "F_cell_Ha": -275.62376315,
+          "H_cell_Ha": -275.26397144,
+          "press_kbar_actual": 100.09
+        },
+        "20": {
+          "status": "completed_accepted",
+          "wall_s": 408.4,
+          "press_GPa": 20.0,
+          "kpts": [
+            5,
+            5,
+            4
+          ],
+          "composition": {
+            "Al": 4,
+            "O": 8,
+            "Li": 4
+          },
+          "nat": 16,
+          "vol_ang3": 146.0305,
+          "vol_per_atom_ang3": 9.1269,
+          "F_cell_Ha": -275.5860345,
+          "H_cell_Ha": -274.91613074,
+          "press_kbar_actual": 200.3
+        },
+        "30": {
+          "status": "completed_accepted",
+          "wall_s": 877.1,
+          "press_GPa": 30.0,
+          "kpts": [
+            5,
+            5,
+            4
+          ],
+          "composition": {
+            "Al": 4,
+            "O": 8,
+            "Li": 4
+          },
+          "nat": 16,
+          "vol_ang3": 110.7642,
+          "vol_per_atom_ang3": 6.9228,
+          "F_cell_Ha": -275.55665564,
+          "H_cell_Ha": -274.79447228,
+          "press_kbar_actual": 301.55
+        }
+      },
+      "LiB_P63mmc": {
+        "0": {
+          "status": "completed_accepted",
+          "wall_s": 15.2,
+          "press_GPa": 0.0,
+          "kpts": [
+            6,
+            6,
+            8
+          ],
+          "composition": {
+            "Li": 2,
+            "B": 2
+          },
+          "nat": 4,
+          "vol_ang3": 43.1291,
+          "vol_per_atom_ang3": 10.7823,
+          "F_cell_Ha": -20.89163464,
+          "H_cell_Ha": -20.89163464,
+          "press_kbar_actual": 0.08
+        },
+        "10": {
+          "status": "completed_accepted",
+          "wall_s": 15.3,
+          "press_GPa": 10.0,
+          "kpts": [
+            7,
+            7,
+            8
+          ],
+          "composition": {
+            "Li": 2,
+            "B": 2
+          },
+          "nat": 4,
+          "vol_ang3": 37.6996,
+          "vol_per_atom_ang3": 9.4249,
+          "F_cell_Ha": -20.88605681,
+          "H_cell_Ha": -20.79958471,
+          "press_kbar_actual": 99.86
+        },
+        "20": {
+          "status": "completed_accepted",
+          "wall_s": 9.7,
+          "press_GPa": 20.0,
+          "kpts": [
+            7,
+            7,
+            8
+          ],
+          "composition": {
+            "Li": 2,
+            "B": 2
+          },
+          "nat": 4,
+          "vol_ang3": 34.3229,
+          "vol_per_atom_ang3": 8.5807,
+          "F_cell_Ha": -20.87465041,
+          "H_cell_Ha": -20.71719658,
+          "press_kbar_actual": 199.88
+        },
+        "30": {
+          "status": "completed_accepted",
+          "wall_s": 7.5,
+          "press_GPa": 30.0,
+          "kpts": [
+            7,
+            7,
+            8
+          ],
+          "composition": {
+            "Li": 2,
+            "B": 2
+          },
+          "nat": 4,
+          "vol_ang3": 31.9346,
+          "vol_per_atom_ang3": 7.9837,
+          "F_cell_Ha": -20.86105359,
+          "H_cell_Ha": -20.64130693,
+          "press_kbar_actual": 299.9
+        }
+      },
+      "LiB3_P4mbm": {
+        "0": {
+          "status": "completed_accepted",
+          "wall_s": 80.8,
+          "press_GPa": 0.0,
+          "kpts": [
+            5,
+            5,
+            7
+          ],
+          "composition": {
+            "Li": 4,
+            "B": 12
+          },
+          "nat": 16,
+          "vol_ang3": 148.0206,
+          "vol_per_atom_ang3": 9.2513,
+          "F_cell_Ha": -67.44900159,
+          "H_cell_Ha": -67.44900159,
+          "press_kbar_actual": 0.13
+        },
+        "10": {
+          "status": "completed_accepted",
+          "wall_s": 242.1,
+          "press_GPa": 10.0,
+          "kpts": [
+            5,
+            5,
+            6
+          ],
+          "composition": {
+            "Li": 4,
+            "B": 12
+          },
+          "nat": 16,
+          "vol_ang3": 136.1856,
+          "vol_per_atom_ang3": 8.5116,
+          "F_cell_Ha": -67.43531284,
+          "H_cell_Ha": -67.12294217,
+          "press_kbar_actual": 99.85
+        },
+        "20": {
+          "status": "completed_accepted",
+          "wall_s": 221.9,
+          "press_GPa": 20.0,
+          "kpts": [
+            5,
+            5,
+            6
+          ],
+          "composition": {
+            "Li": 4,
+            "B": 12
+          },
+          "nat": 16,
+          "vol_ang3": 126.5095,
+          "vol_per_atom_ang3": 7.9068,
+          "F_cell_Ha": -67.40233796,
+          "H_cell_Ha": -66.82198514,
+          "press_kbar_actual": 199.88
+        },
+        "30": {
+          "status": "completed_accepted",
+          "wall_s": 191.6,
+          "press_GPa": 30.0,
+          "kpts": [
+            5,
+            5,
+            7
+          ],
+          "composition": {
+            "Li": 4,
+            "B": 12
+          },
+          "nat": 16,
+          "vol_ang3": 118.8705,
+          "vol_per_atom_ang3": 7.4294,
+          "F_cell_Ha": -67.35866703,
+          "H_cell_Ha": -66.5407029,
+          "press_kbar_actual": 300.05
+        }
+      },
+      "Li5AlO4_Pmmn": {
+        "0": {
+          "status": "completed_accepted",
+          "wall_s": 534.4,
+          "press_GPa": 0.0,
+          "kpts": [
+            6,
+            5,
+            5
+          ],
+          "composition": {
+            "Al": 2,
+            "Li": 10,
+            "O": 8
+          },
+          "nat": 20,
+          "vol_ang3": 189.7696,
+          "vol_per_atom_ang3": 9.4885,
+          "F_cell_Ha": -279.58511779,
+          "H_cell_Ha": -279.58511779,
+          "press_kbar_actual": -0.04
+        },
+        "10": {
+          "status": "completed_accepted",
+          "wall_s": 620.1,
+          "press_GPa": 10.0,
+          "kpts": [
+            6,
+            4,
+            4
+          ],
+          "composition": {
+            "Al": 2,
+            "Li": 10,
+            "O": 8
+          },
+          "nat": 20,
+          "vol_ang3": 171.5205,
+          "vol_per_atom_ang3": 8.576,
+          "F_cell_Ha": -279.56466985,
+          "H_cell_Ha": -279.17125123,
+          "press_kbar_actual": 100.38
+        },
+        "20": {
+          "status": "completed_accepted",
+          "wall_s": 534.4,
+          "press_GPa": 20.0,
+          "kpts": [
+            6,
+            4,
+            4
+          ],
+          "composition": {
+            "Al": 2,
+            "Li": 10,
+            "O": 8
+          },
+          "nat": 20,
+          "vol_ang3": 159.4303,
+          "vol_per_atom_ang3": 7.9715,
+          "F_cell_Ha": -279.52287705,
+          "H_cell_Ha": -278.79150246,
+          "press_kbar_actual": 200.62
+        },
+        "30": {
+          "status": "completed_accepted",
+          "wall_s": 458.8,
+          "press_GPa": 30.0,
+          "kpts": [
+            6,
+            4,
+            5
+          ],
+          "composition": {
+            "Al": 2,
+            "Li": 10,
+            "O": 8
+          },
+          "nat": 20,
+          "vol_ang3": 150.4468,
+          "vol_per_atom_ang3": 7.5223,
+          "F_cell_Ha": -279.47103292,
+          "H_cell_Ha": -278.43578782,
+          "press_kbar_actual": 300.33
+        }
+      },
+      "LiAl_Fd3m": {
+        "0": {
+          "status": "completed_accepted",
+          "wall_s": 20.3,
+          "press_GPa": 0.0,
+          "kpts": [
+            7,
+            7,
+            7
+          ],
+          "composition": {
+            "Al": 2,
+            "Li": 2
+          },
+          "nat": 4,
+          "vol_ang3": 64.0768,
+          "vol_per_atom_ang3": 16.0192,
+          "F_cell_Ha": -54.00196014,
+          "H_cell_Ha": -54.00196014,
+          "press_kbar_actual": 0.13
+        },
+        "10": {
+          "status": "completed_accepted",
+          "wall_s": 35.4,
+          "press_GPa": 10.0,
+          "kpts": [
+            6,
+            6,
+            6
+          ],
+          "composition": {
+            "Al": 2,
+            "Li": 2
+          },
+          "nat": 4,
+          "vol_ang3": 55.0294,
+          "vol_per_atom_ang3": 13.7574,
+          "F_cell_Ha": -53.99191504,
+          "H_cell_Ha": -53.8656934,
+          "press_kbar_actual": 99.95
+        },
+        "20": {
+          "status": "completed_accepted",
+          "wall_s": 25.3,
+          "press_GPa": 20.0,
+          "kpts": [
+            6,
+            6,
+            6
+          ],
+          "composition": {
+            "Al": 2,
+            "Li": 2
+          },
+          "nat": 4,
+          "vol_ang3": 49.8282,
+          "vol_per_atom_ang3": 12.4571,
+          "F_cell_Ha": -53.97443277,
+          "H_cell_Ha": -53.74584948,
+          "press_kbar_actual": 200.03
+        },
+        "30": {
+          "status": "completed_accepted",
+          "wall_s": 20.3,
+          "press_GPa": 30.0,
+          "kpts": [
+            6,
+            6,
+            6
+          ],
+          "composition": {
+            "Al": 2,
+            "Li": 2
+          },
+          "nat": 4,
+          "vol_ang3": 46.1819,
+          "vol_per_atom_ang3": 11.5455,
+          "F_cell_Ha": -53.95372706,
+          "H_cell_Ha": -53.63594324,
+          "press_kbar_actual": 299.97
+        }
+      },
+      "Li2Al_Cmcm": {
+        "0": {
+          "status": "completed_accepted",
+          "wall_s": 35.4,
+          "press_GPa": 0.0,
+          "kpts": [
+            6,
+            6,
+            5
+          ],
+          "composition": {
+            "Al": 2,
+            "Li": 4
+          },
+          "nat": 6,
+          "vol_ang3": 98.5027,
+          "vol_per_atom_ang3": 16.4171,
+          "F_cell_Ha": -68.48468215,
+          "H_cell_Ha": -68.48468215,
+          "press_kbar_actual": -0.06
+        },
+        "10": {
+          "status": "completed_accepted",
+          "wall_s": 161.4,
+          "press_GPa": 10.0,
+          "kpts": [
+            6,
+            6,
+            5
+          ],
+          "composition": {
+            "Al": 2,
+            "Li": 4
+          },
+          "nat": 6,
+          "vol_ang3": 80.0261,
+          "vol_per_atom_ang3": 13.3377,
+          "F_cell_Ha": -68.46683906,
+          "H_cell_Ha": -68.28328224,
+          "press_kbar_actual": 99.73
+        },
+        "20": {
+          "status": "completed_accepted",
+          "wall_s": 101.0,
+          "press_GPa": 20.0,
+          "kpts": [
+            6,
+            6,
+            5
+          ],
+          "composition": {
+            "Al": 2,
+            "Li": 4
+          },
+          "nat": 6,
+          "vol_ang3": 70.7986,
+          "vol_per_atom_ang3": 11.7998,
+          "F_cell_Ha": -68.43600734,
+          "H_cell_Ha": -68.11122414,
+          "press_kbar_actual": 199.92
+        },
+        "30": {
+          "status": "completed_accepted",
+          "wall_s": 90.8,
+          "press_GPa": 30.0,
+          "kpts": [
+            6,
+            6,
+            6
+          ],
+          "composition": {
+            "Al": 2,
+            "Li": 4
+          },
+          "nat": 6,
+          "vol_ang3": 64.7399,
+          "vol_per_atom_ang3": 10.79,
+          "F_cell_Ha": -68.40152655,
+          "H_cell_Ha": -67.95604258,
+          "press_kbar_actual": 300.05
+        }
+      },
+      "MgB2_P6mmm": {
+        "0": {
+          "status": "completed_accepted",
+          "wall_s": 4.3,
+          "press_GPa": 0.0,
+          "kpts": [
+            8,
+            8,
+            7
+          ],
+          "composition": {
+            "Mg": 1,
+            "B": 2
+          },
+          "nat": 3,
+          "vol_ang3": 28.7401,
+          "vol_per_atom_ang3": 9.58,
+          "F_cell_Ha": -23.21713048,
+          "H_cell_Ha": -23.21713048,
+          "press_kbar_actual": -0.05
+        },
+        "10": {
+          "status": "completed_accepted",
+          "wall_s": 7.0,
+          "press_GPa": 10.0,
+          "kpts": [
+            8,
+            8,
+            7
+          ],
+          "composition": {
+            "Mg": 1,
+            "B": 2
+          },
+          "nat": 3,
+          "vol_ang3": 27.0088,
+          "vol_per_atom_ang3": 9.0029,
+          "F_cell_Ha": -23.21521497,
+          "H_cell_Ha": -23.15326452,
+          "press_kbar_actual": 99.92
+        },
+        "20": {
+          "status": "completed_accepted",
+          "wall_s": 5.9,
+          "press_GPa": 20.0,
+          "kpts": [
+            8,
+            8,
+            8
+          ],
+          "composition": {
+            "Mg": 1,
+            "B": 2
+          },
+          "nat": 3,
+          "vol_ang3": 25.6889,
+          "vol_per_atom_ang3": 8.563,
+          "F_cell_Ha": -23.21084121,
+          "H_cell_Ha": -23.09299538,
+          "press_kbar_actual": 199.92
+        },
+        "30": {
+          "status": "completed_accepted",
+          "wall_s": 6.4,
+          "press_GPa": 30.0,
+          "kpts": [
+            9,
+            9,
+            8
+          ],
+          "composition": {
+            "Mg": 1,
+            "B": 2
+          },
+          "nat": 3,
+          "vol_ang3": 24.6449,
+          "vol_per_atom_ang3": 8.215,
+          "F_cell_Ha": -23.20476843,
+          "H_cell_Ha": -23.03518373,
+          "press_kbar_actual": 300.05
+        }
+      },
+      "MgB4_Pnma": {
+        "0": {
+          "status": "completed_accepted",
+          "wall_s": 171.5,
+          "press_GPa": 0.0,
+          "kpts": [
+            7,
+            6,
+            4
+          ],
+          "composition": {
+            "Mg": 4,
+            "B": 16
+          },
+          "nat": 20,
+          "vol_ang3": 178.4247,
+          "vol_per_atom_ang3": 8.9212,
+          "F_cell_Ha": -118.48803817,
+          "H_cell_Ha": -118.48803817,
+          "press_kbar_actual": -0.0
+        },
+        "10": {
+          "status": "completed_accepted",
+          "wall_s": 509.2,
+          "press_GPa": 10.0,
+          "kpts": [
+            6,
+            5,
+            4
+          ],
+          "composition": {
+            "Mg": 4,
+            "B": 16
+          },
+          "nat": 20,
+          "vol_ang3": 168.4266,
+          "vol_per_atom_ang3": 8.4213,
+          "F_cell_Ha": -118.47680242,
+          "H_cell_Ha": -118.09048037,
+          "press_kbar_actual": 99.86
+        },
+        "20": {
+          "status": "completed_accepted",
+          "wall_s": 509.2,
+          "press_GPa": 20.0,
+          "kpts": [
+            6,
+            5,
+            4
+          ],
+          "composition": {
+            "Mg": 4,
+            "B": 16
+          },
+          "nat": 20,
+          "vol_ang3": 160.3149,
+          "vol_per_atom_ang3": 8.0157,
+          "F_cell_Ha": -118.44896728,
+          "H_cell_Ha": -117.71353496,
+          "press_kbar_actual": 200.13
+        },
+        "30": {
+          "status": "completed_accepted",
+          "wall_s": 484.0,
+          "press_GPa": 30.0,
+          "kpts": [
+            6,
+            5,
+            4
+          ],
+          "composition": {
+            "Mg": 4,
+            "B": 16
+          },
+          "nat": 20,
+          "vol_ang3": 153.4671,
+          "vol_per_atom_ang3": 7.6734,
+          "F_cell_Ha": -118.40966581,
+          "H_cell_Ha": -117.35363735,
+          "press_kbar_actual": 300.0
+        }
+      },
+      "AlB2_P6mmm": {
+        "0": {
+          "status": "completed_accepted",
+          "wall_s": 7.5,
+          "press_GPa": 0.0,
+          "kpts": [
+            8,
+            8,
+            8
+          ],
+          "composition": {
+            "B": 2,
+            "Al": 1
+          },
+          "nat": 3,
+          "vol_ang3": 25.7529,
+          "vol_per_atom_ang3": 8.5843,
+          "F_cell_Ha": -26.15016814,
+          "H_cell_Ha": -26.15016814,
+          "press_kbar_actual": 0.06
+        },
+        "10": {
+          "status": "completed_accepted",
+          "wall_s": 9.1,
+          "press_GPa": 10.0,
+          "kpts": [
+            8,
+            8,
+            8
+          ],
+          "composition": {
+            "B": 2,
+            "Al": 1
+          },
+          "nat": 3,
+          "vol_ang3": 24.5194,
+          "vol_per_atom_ang3": 8.1731,
+          "F_cell_Ha": -26.148781,
+          "H_cell_Ha": -26.0925406,
+          "press_kbar_actual": 99.91
+        },
+        "20": {
+          "status": "completed_accepted",
+          "wall_s": 9.7,
+          "press_GPa": 20.0,
+          "kpts": [
+            9,
+            9,
+            8
+          ],
+          "composition": {
+            "B": 2,
+            "Al": 1
+          },
+          "nat": 3,
+          "vol_ang3": 23.4181,
+          "vol_per_atom_ang3": 7.806,
+          "F_cell_Ha": -26.14417387,
+          "H_cell_Ha": -26.03674513,
+          "press_kbar_actual": 199.97
+        },
+        "30": {
+          "status": "completed_accepted",
+          "wall_s": 9.1,
+          "press_GPa": 30.0,
+          "kpts": [
+            9,
+            9,
+            8
+          ],
+          "composition": {
+            "B": 2,
+            "Al": 1
+          },
+          "nat": 3,
+          "vol_ang3": 22.5653,
+          "vol_per_atom_ang3": 7.5218,
+          "F_cell_Ha": -26.1392847,
+          "H_cell_Ha": -25.98400992,
+          "press_kbar_actual": 299.87
+        }
+      },
+      "LiBO2_I42d": {
+        "0": {
+          "status": "completed_accepted",
+          "wall_s": 55.6,
+          "press_GPa": 0.0,
+          "kpts": [
+            7,
+            7,
+            7
+          ],
+          "composition": {
+            "B": 2,
+            "O": 4,
+            "Li": 2
+          },
+          "nat": 8,
+          "vol_ang3": 58.3588,
+          "vol_per_atom_ang3": 7.2949,
+          "F_cell_Ha": -104.61297163,
+          "H_cell_Ha": -104.61297163,
+          "press_kbar_actual": 0.11
+        },
+        "10": {
+          "status": "completed_accepted",
+          "wall_s": 55.6,
+          "press_GPa": 10.0,
+          "kpts": [
+            6,
+            6,
+            6
+          ],
+          "composition": {
+            "B": 2,
+            "O": 4,
+            "Li": 2
+          },
+          "nat": 8,
+          "vol_ang3": 55.1854,
+          "vol_per_atom_ang3": 6.8982,
+          "F_cell_Ha": -104.60910847,
+          "H_cell_Ha": -104.48252912,
+          "press_kbar_actual": 100.47
+        },
+        "20": {
+          "status": "completed_accepted",
+          "wall_s": 40.5,
+          "press_GPa": 20.0,
+          "kpts": [
+            6,
+            6,
+            6
+          ],
+          "composition": {
+            "B": 2,
+            "O": 4,
+            "Li": 2
+          },
+          "nat": 8,
+          "vol_ang3": 52.689,
+          "vol_per_atom_ang3": 6.5861,
+          "F_cell_Ha": -104.60030274,
+          "H_cell_Ha": -104.35859605,
+          "press_kbar_actual": 200.2
+        },
+        "30": {
+          "status": "completed_accepted",
+          "wall_s": 50.5,
+          "press_GPa": 30.0,
+          "kpts": [
+            6,
+            6,
+            6
+          ],
+          "composition": {
+            "B": 2,
+            "O": 4,
+            "Li": 2
+          },
+          "nat": 8,
+          "vol_ang3": 50.616,
+          "vol_per_atom_ang3": 6.327,
+          "F_cell_Ha": -104.58820699,
+          "H_cell_Ha": -104.23991153,
+          "press_kbar_actual": 300.53
+        }
+      },
+      "MgAl2O4_Fd3m": {
+        "0": {
+          "status": "completed_accepted",
+          "wall_s": 111.0,
+          "press_GPa": 0.0,
+          "kpts": [
+            5,
+            5,
+            5
+          ],
+          "composition": {
+            "Mg": 2,
+            "Al": 4,
+            "O": 8
+          },
+          "nat": 14,
+          "vol_ang3": 136.1863,
+          "vol_per_atom_ang3": 9.7276,
+          "F_cell_Ha": -280.23759853,
+          "H_cell_Ha": -280.23759853,
+          "press_kbar_actual": -0.06
+        },
+        "10": {
+          "status": "completed_accepted",
+          "wall_s": 146.3,
+          "press_GPa": 10.0,
+          "kpts": [
+            5,
+            5,
+            5
+          ],
+          "composition": {
+            "Mg": 2,
+            "Al": 4,
+            "O": 8
+          },
+          "nat": 14,
+          "vol_ang3": 129.6431,
+          "vol_per_atom_ang3": 9.2602,
+          "F_cell_Ha": -280.22979885,
+          "H_cell_Ha": -279.93243491,
+          "press_kbar_actual": 100.33
+        },
+        "20": {
+          "status": "completed_accepted",
+          "wall_s": 146.3,
+          "press_GPa": 20.0,
+          "kpts": [
+            5,
+            5,
+            5
+          ],
+          "composition": {
+            "Mg": 2,
+            "Al": 4,
+            "O": 8
+          },
+          "nat": 14,
+          "vol_ang3": 124.4217,
+          "vol_per_atom_ang3": 8.8873,
+          "F_cell_Ha": -280.21148893,
+          "H_cell_Ha": -279.64071357,
+          "press_kbar_actual": 200.31
+        },
+        "30": {
+          "status": "completed_accepted",
+          "wall_s": 146.3,
+          "press_GPa": 30.0,
+          "kpts": [
+            5,
+            5,
+            5
+          ],
+          "composition": {
+            "Mg": 2,
+            "Al": 4,
+            "O": 8
+          },
+          "nat": 14,
+          "vol_ang3": 120.0703,
+          "vol_per_atom_ang3": 8.5764,
+          "F_cell_Ha": -280.18621226,
+          "H_cell_Ha": -279.3599921,
+          "press_kbar_actual": 300.3
+        }
+      },
+      "B6O_R3bm": {
+        "0": {
+          "status": "completed_accepted",
+          "wall_s": 106.0,
+          "press_GPa": 0.0,
+          "kpts": [
+            5,
+            5,
+            5
+          ],
+          "composition": {
+            "B": 12,
+            "O": 2
+          },
+          "nat": 14,
+          "vol_ang3": 103.0386,
+          "vol_per_atom_ang3": 7.3599,
+          "F_cell_Ha": -80.2477461,
+          "H_cell_Ha": -80.2477461,
+          "press_kbar_actual": -0.02
+        },
+        "10": {
+          "status": "completed_accepted",
+          "wall_s": 206.8,
+          "press_GPa": 10.0,
+          "kpts": [
+            5,
+            5,
+            5
+          ],
+          "composition": {
+            "B": 12,
+            "O": 2
+          },
+          "nat": 14,
+          "vol_ang3": 98.8266,
+          "vol_per_atom_ang3": 7.059,
+          "F_cell_Ha": -80.24279929,
+          "H_cell_Ha": -80.0161194,
+          "press_kbar_actual": 100.09
+        },
+        "20": {
+          "status": "completed_accepted",
+          "wall_s": 201.8,
+          "press_GPa": 20.0,
+          "kpts": [
+            5,
+            5,
+            5
+          ],
+          "composition": {
+            "B": 12,
+            "O": 2
+          },
+          "nat": 14,
+          "vol_ang3": 95.287,
+          "vol_per_atom_ang3": 6.8062,
+          "F_cell_Ha": -80.23047734,
+          "H_cell_Ha": -79.79335545,
+          "press_kbar_actual": 200.02
+        },
+        "30": {
+          "status": "completed_accepted",
+          "wall_s": 176.5,
+          "press_GPa": 30.0,
+          "kpts": [
+            5,
+            5,
+            5
+          ],
+          "composition": {
+            "B": 12,
+            "O": 2
+          },
+          "nat": 14,
+          "vol_ang3": 92.2231,
+          "vol_per_atom_ang3": 6.5874,
+          "F_cell_Ha": -80.21275399,
+          "H_cell_Ha": -79.57815451,
+          "press_kbar_actual": 300.02
+        }
+      },
+      "MgO_rocksalt": {
+        "0": {
+          "status": "completed_accepted",
+          "wall_s": 3.8,
+          "press_GPa": 0.0,
+          "kpts": [
+            9,
+            9,
+            9
+          ],
+          "composition": {
+            "Mg": 1,
+            "O": 1
+          },
+          "nat": 2,
+          "vol_ang3": 19.1443,
+          "vol_per_atom_ang3": 9.5721,
+          "F_cell_Ha": -37.76883185,
+          "H_cell_Ha": -37.76883185,
+          "press_kbar_actual": -0.25
+        },
+        "10": {
+          "status": "completed_accepted",
+          "wall_s": 3.8,
+          "press_GPa": 10.0,
+          "kpts": [
+            8,
+            8,
+            8
+          ],
+          "composition": {
+            "Mg": 1,
+            "O": 1
+          },
+          "nat": 2,
+          "vol_ang3": 18.0666,
+          "vol_per_atom_ang3": 9.0333,
+          "F_cell_Ha": -37.76757346,
+          "H_cell_Ha": -37.72613378,
+          "press_kbar_actual": 100.39
+        },
+        "20": {
+          "status": "completed_accepted",
+          "wall_s": 3.8,
+          "press_GPa": 20.0,
+          "kpts": [
+            9,
+            9,
+            9
+          ],
+          "composition": {
+            "Mg": 1,
+            "O": 1
+          },
+          "nat": 2,
+          "vol_ang3": 17.2424,
+          "vol_per_atom_ang3": 8.6212,
+          "F_cell_Ha": -37.76470189,
+          "H_cell_Ha": -37.68560372,
+          "press_kbar_actual": 200.2
+        },
+        "30": {
+          "status": "completed_accepted",
+          "wall_s": 4.3,
+          "press_GPa": 30.0,
+          "kpts": [
+            9,
+            9,
+            9
+          ],
+          "composition": {
+            "Mg": 1,
+            "O": 1
+          },
+          "nat": 2,
+          "vol_ang3": 16.5712,
+          "vol_per_atom_ang3": 8.2856,
+          "F_cell_Ha": -37.76081686,
+          "H_cell_Ha": -37.64678815,
+          "press_kbar_actual": 300.28
+        }
+      },
+      "Al_fcc": {
+        "0": {
+          "status": "completed_accepted",
+          "wall_s": 2.7,
+          "press_GPa": 0.0,
+          "kpts": [
+            9,
+            9,
+            9
+          ],
+          "composition": {
+            "Al": 1
+          },
+          "nat": 1,
+          "vol_ang3": 16.5329,
+          "vol_per_atom_ang3": 16.5329,
+          "F_cell_Ha": -19.7504541,
+          "H_cell_Ha": -19.7504541,
+          "press_kbar_actual": 0.43
+        },
+        "10": {
+          "status": "completed_accepted",
+          "wall_s": 4.3,
+          "press_GPa": 10.0,
+          "kpts": [
+            9,
+            9,
+            9
+          ],
+          "composition": {
+            "Al": 1
+          },
+          "nat": 1,
+          "vol_ang3": 14.9122,
+          "vol_per_atom_ang3": 14.9122,
+          "F_cell_Ha": -19.74874165,
+          "H_cell_Ha": -19.71453728,
+          "press_kbar_actual": 99.99
+        },
+        "20": {
+          "status": "completed_accepted",
+          "wall_s": 3.2,
+          "press_GPa": 20.0,
+          "kpts": [
+            9,
+            9,
+            9
+          ],
+          "composition": {
+            "Al": 1
+          },
+          "nat": 1,
+          "vol_ang3": 13.8653,
+          "vol_per_atom_ang3": 13.8653,
+          "F_cell_Ha": -19.74521531,
+          "H_cell_Ha": -19.68160913,
+          "press_kbar_actual": 199.87
+        },
+        "30": {
+          "status": "completed_accepted",
+          "wall_s": 2.7,
+          "press_GPa": 30.0,
+          "kpts": [
+            9,
+            9,
+            9
+          ],
+          "composition": {
+            "Al": 1
+          },
+          "nat": 1,
+          "vol_ang3": 13.1048,
+          "vol_per_atom_ang3": 13.1048,
+          "F_cell_Ha": -19.74089451,
+          "H_cell_Ha": -19.65071869,
+          "press_kbar_actual": 299.99
+        }
+      },
+      "Li2O_antifluorite": {
+        "0": {
+          "status": "completed_accepted",
+          "wall_s": 5.9,
+          "press_GPa": 0.0,
+          "kpts": [
+            8,
+            8,
+            8
+          ],
+          "composition": {
+            "Li": 2,
+            "O": 1
+          },
+          "nat": 3,
+          "vol_ang3": 24.6643,
+          "vol_per_atom_ang3": 8.2214,
+          "F_cell_Ha": -35.43693958,
+          "H_cell_Ha": -35.43693958,
+          "press_kbar_actual": -0.06
+        },
+        "10": {
+          "status": "completed_accepted",
+          "wall_s": 7.5,
+          "press_GPa": 10.0,
+          "kpts": [
+            8,
+            8,
+            8
+          ],
+          "composition": {
+            "Li": 2,
+            "O": 1
+          },
+          "nat": 3,
+          "vol_ang3": 22.2556,
+          "vol_per_atom_ang3": 7.4185,
+          "F_cell_Ha": -35.43424478,
+          "H_cell_Ha": -35.38319681,
+          "press_kbar_actual": 100.26
+        },
+        "20": {
+          "status": "completed_accepted",
+          "wall_s": 5.4,
+          "press_GPa": 20.0,
+          "kpts": [
+            8,
+            8,
+            8
+          ],
+          "composition": {
+            "Li": 2,
+            "O": 1
+          },
+          "nat": 3,
+          "vol_ang3": 20.6568,
+          "vol_per_atom_ang3": 6.8856,
+          "F_cell_Ha": -35.4287275,
+          "H_cell_Ha": -35.3339662,
+          "press_kbar_actual": 200.22
+        },
+        "30": {
+          "status": "completed_accepted",
+          "wall_s": 5.4,
+          "press_GPa": 30.0,
+          "kpts": [
+            8,
+            8,
+            8
+          ],
+          "composition": {
+            "Li": 2,
+            "O": 1
+          },
+          "nat": 3,
+          "vol_ang3": 19.4649,
+          "vol_per_atom_ang3": 6.4883,
+          "F_cell_Ha": -35.42185618,
+          "H_cell_Ha": -35.28791567,
+          "press_kbar_actual": 300.31
+        }
+      },
+      "Li_bcc": {
+        "0": {
+          "status": "attempt_incomplete_or_failed",
+          "wall_s": 1.6,
+          "press_GPa": 0.0,
+          "kpts": [
+            9,
+            9,
+            9
+          ],
+          "composition": {
+            "Li": 1
+          },
+          "nat": 1,
+          "vol_ang3": 20.3538,
+          "vol_per_atom_ang3": 20.3538,
+          "F_cell_Ha": -7.23628653,
+          "H_cell_Ha": -7.23628653,
+          "press_kbar_actual": -0.84
+        },
+        "10": {
+          "status": "completed_accepted",
+          "wall_s": 3.2,
+          "press_GPa": 10.0,
+          "kpts": [
+            9,
+            9,
+            9
+          ],
+          "composition": {
+            "Li": 1
+          },
+          "nat": 1,
+          "vol_ang3": 13.8669,
+          "vol_per_atom_ang3": 13.8669,
+          "F_cell_Ha": -7.23073321,
+          "H_cell_Ha": -7.19892645,
+          "press_kbar_actual": 100.02
+        },
+        "20": {
+          "status": "completed_accepted",
+          "wall_s": 2.1,
+          "press_GPa": 20.0,
+          "kpts": [
+            10,
+            10,
+            10
+          ],
+          "composition": {
+            "Li": 1
+          },
+          "nat": 1,
+          "vol_ang3": 11.5511,
+          "vol_per_atom_ang3": 11.5511,
+          "F_cell_Ha": -7.22269034,
+          "H_cell_Ha": -7.16970058,
+          "press_kbar_actual": 200.0
+        },
+        "30": {
+          "status": "completed_accepted",
+          "wall_s": 1.6,
+          "press_GPa": 30.0,
+          "kpts": [
+            10,
+            10,
+            10
+          ],
+          "composition": {
+            "Li": 1
+          },
+          "nat": 1,
+          "vol_ang3": 10.209,
+          "vol_per_atom_ang3": 10.209,
+          "F_cell_Ha": -7.21510753,
+          "H_cell_Ha": -7.14485795,
+          "press_kbar_actual": 299.78
+        }
+      },
+      "Mg_hcp": {
+        "0": {
+          "status": "completed_accepted",
+          "wall_s": 10.2,
+          "press_GPa": 0.0,
+          "kpts": [
+            12,
+            12,
+            7
+          ],
+          "composition": {
+            "Mg": 2
+          },
+          "nat": 2,
+          "vol_ang3": 45.7397,
+          "vol_per_atom_ang3": 22.8699,
+          "F_cell_Ha": -33.6173555,
+          "H_cell_Ha": -33.6173555,
+          "press_kbar_actual": -0.12
+        },
+        "10": {
+          "status": "completed_accepted",
+          "wall_s": 5.9,
+          "press_GPa": 10.0,
+          "kpts": [
+            8,
+            8,
+            5
+          ],
+          "composition": {
+            "Mg": 2
+          },
+          "nat": 2,
+          "vol_ang3": 37.9411,
+          "vol_per_atom_ang3": 18.9706,
+          "F_cell_Ha": -33.61052674,
+          "H_cell_Ha": -33.52350074,
+          "press_kbar_actual": 100.0
+        },
+        "20": {
+          "status": "completed_accepted",
+          "wall_s": 4.8,
+          "press_GPa": 20.0,
+          "kpts": [
+            9,
+            9,
+            5
+          ],
+          "composition": {
+            "Mg": 2
+          },
+          "nat": 2,
+          "vol_ang3": 33.8723,
+          "vol_per_atom_ang3": 16.9362,
+          "F_cell_Ha": -33.59587743,
+          "H_cell_Ha": -33.4404908,
+          "press_kbar_actual": 200.0
+        },
+        "30": {
+          "status": "completed_accepted",
+          "wall_s": 6.4,
+          "press_GPa": 30.0,
+          "kpts": [
+            9,
+            9,
+            6
+          ],
+          "composition": {
+            "Mg": 2
+          },
+          "nat": 2,
+          "vol_ang3": 31.1678,
+          "vol_per_atom_ang3": 15.5839,
+          "F_cell_Ha": -33.58043935,
+          "H_cell_Ha": -33.3659693,
+          "press_kbar_actual": 299.94
+        }
+      },
+      "alpha_B12": {
+        "0": {
+          "status": "attempt_incomplete_or_failed",
+          "wall_s": 35.4,
+          "press_GPa": 0.0,
+          "kpts": [
+            5,
+            5,
+            5
+          ],
+          "composition": {
+            "B": 12
+          },
+          "nat": 12,
+          "vol_ang3": 86.6821,
+          "vol_per_atom_ang3": 7.2235,
+          "F_cell_Ha": -38.36226904,
+          "H_cell_Ha": -38.36226904,
+          "press_kbar_actual": 0.07
+        },
+        "10": {
+          "status": "completed_accepted",
+          "wall_s": 80.8,
+          "press_GPa": 10.0,
+          "kpts": [
+            5,
+            5,
+            5
+          ],
+          "composition": {
+            "B": 12
+          },
+          "nat": 12,
+          "vol_ang3": 82.9882,
+          "vol_per_atom_ang3": 6.9157,
+          "F_cell_Ha": -38.35802503,
+          "H_cell_Ha": -38.16767409,
+          "press_kbar_actual": 99.9
+        },
+        "20": {
+          "status": "completed_accepted",
+          "wall_s": 70.7,
+          "press_GPa": 20.0,
+          "kpts": [
+            5,
+            5,
+            5
+          ],
+          "composition": {
+            "B": 12
+          },
+          "nat": 12,
+          "vol_ang3": 79.919,
+          "vol_per_atom_ang3": 6.6599,
+          "F_cell_Ha": -38.34743804,
+          "H_cell_Ha": -37.98081543,
+          "press_kbar_actual": 199.93
+        },
+        "30": {
+          "status": "completed_accepted",
+          "wall_s": 60.6,
+          "press_GPa": 30.0,
+          "kpts": [
+            5,
+            5,
+            5
+          ],
+          "composition": {
+            "B": 12
+          },
+          "nat": 12,
+          "vol_ang3": 77.2986,
+          "vol_per_atom_ang3": 6.4416,
+          "F_cell_Ha": -38.33236531,
+          "H_cell_Ha": -37.80046289,
+          "press_kbar_actual": 299.94
+        }
+      },
+      "Al2O3_corundum": {
+        "0": {
+          "status": "completed_accepted",
+          "wall_s": 55.6,
+          "press_GPa": 0.0,
+          "kpts": [
+            5,
+            5,
+            5
+          ],
+          "composition": {
+            "Al": 4,
+            "O": 6
+          },
+          "nat": 10,
+          "vol_ang3": 87.6278,
+          "vol_per_atom_ang3": 8.7628,
+          "F_cell_Ha": -204.67067345,
+          "H_cell_Ha": -204.67067345,
+          "press_kbar_actual": 0.11
+        },
+        "10": {
+          "status": "completed_accepted",
+          "wall_s": 70.7,
+          "press_GPa": 10.0,
+          "kpts": [
+            5,
+            5,
+            5
+          ],
+          "composition": {
+            "Al": 4,
+            "O": 6
+          },
+          "nat": 10,
+          "vol_ang3": 84.2277,
+          "vol_per_atom_ang3": 8.4228,
+          "F_cell_Ha": -204.66654143,
+          "H_cell_Ha": -204.4733473,
+          "press_kbar_actual": 100.24
+        },
+        "20": {
+          "status": "completed_accepted",
+          "wall_s": 70.7,
+          "press_GPa": 20.0,
+          "kpts": [
+            5,
+            5,
+            5
+          ],
+          "composition": {
+            "Al": 4,
+            "O": 6
+          },
+          "nat": 10,
+          "vol_ang3": 81.392,
+          "vol_per_atom_ang3": 8.1392,
+          "F_cell_Ha": -204.65654702,
+          "H_cell_Ha": -204.28316747,
+          "press_kbar_actual": 200.21
+        },
+        "30": {
+          "status": "completed_accepted",
+          "wall_s": 70.7,
+          "press_GPa": 30.0,
+          "kpts": [
+            5,
+            5,
+            5
+          ],
+          "composition": {
+            "Al": 4,
+            "O": 6
+          },
+          "nat": 10,
+          "vol_ang3": 78.9626,
+          "vol_per_atom_ang3": 7.8963,
+          "F_cell_Ha": -204.64239431,
+          "H_cell_Ha": -204.09904216,
+          "press_kbar_actual": 300.15
+        }
+      }
+    },
+    "candidate_hull_vs_P": {
+      "0": {
+        "Li2AlO2B2_S2": {
+          "vol_per_atom_ang3": 9.087,
+          "H_hull_meV_per_atom": 176.19,
+          "decomp": {
+            "gamma_LiAlO2": 0.47619,
+            "LiB3_P4mbm": 0.38095,
+            "Li5AlO4_Pmmn": 0.11905,
+            "LiAl_Fd3m": 0.02381
+          }
+        },
+        "LiMgAlO2B2_S2": {
+          "vol_per_atom_ang3": 9.4008,
+          "H_hull_meV_per_atom": 131.06,
+          "decomp": {
+            "gamma_LiAlO2": 0.34286,
+            "LiB3_P4mbm": 0.22857,
+            "MgB4_Pnma": 0.14286,
+            "MgO_rocksalt": 0.22857,
+            "Al_fcc": 0.05714
+          }
+        }
+      },
+      "10": {
+        "Li2AlO2B2_S2": {
+          "vol_per_atom_ang3": 8.4052,
+          "H_hull_meV_per_atom": 181.12,
+          "decomp": {
+            "alpha_LiAlO2": 0.52381,
+            "LiB3_P4mbm": 0.38095,
+            "LiAl_Fd3m": 0.02381,
+            "Li2O_antifluorite": 0.07143
+          }
+        },
+        "LiMgAlO2B2_S2": {
+          "vol_per_atom_ang3": 8.7859,
+          "H_hull_meV_per_atom": 142.81,
+          "decomp": {
+            "alpha_LiAlO2": 0.57143,
+            "MgB2_P6mmm": 0.42857
+          }
+        }
+      },
+      "20": {
+        "Li2AlO2B2_S2": {
+          "vol_per_atom_ang3": 7.9122,
+          "H_hull_meV_per_atom": 206.23,
+          "decomp": {
+            "alpha_LiAlO2": 0.4898,
+            "LiB3_P4mbm": 0.32653,
+            "AlB2_P6mmm": 0.06122,
+            "Li2O_antifluorite": 0.12245
+          }
+        },
+        "LiMgAlO2B2_S2": {
+          "vol_per_atom_ang3": 8.3308,
+          "H_hull_meV_per_atom": 173.15,
+          "decomp": {
+            "alpha_LiAlO2": 0.57143,
+            "MgB2_P6mmm": 0.42857
+          }
+        }
+      },
+      "30": {
+        "Li2AlO2B2_S2": {
+          "vol_per_atom_ang3": 7.5269,
+          "H_hull_meV_per_atom": 235.57,
+          "decomp": {
+            "alpha_LiAlO2": 0.38095,
+            "AlB2_P6mmm": 0.14286,
+            "Li2O_antifluorite": 0.28571,
+            "alpha_B12": 0.19048
+          }
+        },
+        "LiMgAlO2B2_S2": {
+          "vol_per_atom_ang3": 7.9662,
+          "H_hull_meV_per_atom": 200.24,
+          "decomp": {
+            "alpha_LiAlO2": 0.57143,
+            "MgB2_P6mmm": 0.42857
+          }
+        }
+      }
+    }
+  },
+  "module4_defects_disorder_afm": {
+    "O2_triplet_Ha_per_atom": -20.76150756,
+    "mu_O_poor_Li2O_Ha": -20.964397377145325,
+    "Li2AlO2B2_S2": {
+      "stripe_afm_2x1x1": {
+        "F_Ha": -165.04033409,
+        "abs_mag_muB": 0.0,
+        "tot_mag_muB": -0.0,
+        "nonmagnetic_confirmed": true
+      },
+      "pristine_2x2x1": {
+        "F_Ha": -330.0728063,
+        "dos_Ef_per_B2": 1.2266
+      },
+      "V_O1_vacancy": {
+        "status": "completed_accepted",
+        "F_Ha": -309.14131796,
+        "Ef_O_rich_eV": 4.625,
+        "Ef_O_poor_eV": -0.896,
+        "dos_Ef_per_B2": 0.0648,
+        "metallic_preserved": false,
+        "wall_s": 564.7
+      },
+      "V_O2_vacancy": {
+        "status": "completed_accepted",
+        "F_Ha": -309.12933309,
+        "Ef_O_rich_eV": 4.952,
+        "Ef_O_poor_eV": -0.569,
+        "dos_Ef_per_B2": 0.113,
+        "metallic_preserved": false,
+        "wall_s": 514.3
+      },
+      "V_Li_vacancy": {
+        "status": "completed_accepted",
+        "F_Ha": -322.74960009,
+        "Ef_O_rich_eV": 2.366,
+        "Ef_O_poor_eV": 2.366,
+        "dos_Ef_per_B2": 0.5732,
+        "metallic_preserved": true,
+        "wall_s": 705.8
+      },
+      "antisite_Li_Al": {
+        "status": "attempt_incomplete_or_failed",
+        "F_Ha": -330.02654992,
+        "Ef_O_rich_eV": 1.259,
+        "Ef_O_poor_eV": 1.259,
+        "dos_Ef_per_B2": 0.6989,
+        "metallic_preserved": true,
+        "wall_s": 1804.7
+      }
+    },
+    "LiMgAlO2B2_S2": {
+      "stripe_afm_2x1x1": {
+        "F_Ha": -184.19320307,
+        "abs_mag_muB": 0.0,
+        "tot_mag_muB": 0.0,
+        "nonmagnetic_confirmed": true
+      },
+      "pristine_2x2x1": {
+        "F_Ha": -368.39373117,
+        "dos_Ef_per_B2": 0.1452
+      },
+      "V_O1_vacancy": {
+        "status": "completed_accepted",
+        "F_Ha": -347.40773477,
+        "Ef_O_rich_eV": 6.109,
+        "Ef_O_poor_eV": 0.588,
+        "dos_Ef_per_B2": 0.0032,
+        "metallic_preserved": false,
+        "wall_s": 171.6
+      },
+      "V_O2_vacancy": {
+        "status": "completed_accepted",
+        "F_Ha": -347.39255537,
+        "Ef_O_rich_eV": 6.522,
+        "Ef_O_poor_eV": 1.001,
+        "dos_Ef_per_B2": 0.0026,
+        "metallic_preserved": false,
+        "wall_s": 196.7
+      },
+      "V_Li_vacancy": {
+        "status": "completed_accepted",
+        "F_Ha": -361.09475325,
+        "Ef_O_rich_eV": 1.706,
+        "Ef_O_poor_eV": 1.706,
+        "dos_Ef_per_B2": 0.6703,
+        "metallic_preserved": true,
+        "wall_s": 307.6
+      },
+      "antisite_Li_Al": {
+        "status": "completed_accepted",
+        "F_Ha": -368.39818774,
+        "Ef_O_rich_eV": -0.121,
+        "Ef_O_poor_eV": -0.121,
+        "dos_Ef_per_B2": 0.1209,
+        "metallic_preserved": false,
+        "wall_s": 524.4
+      },
+      "antisite_Li_Mg": {
+        "status": "completed_accepted",
+        "F_Ha": -368.39861074,
+        "Ef_O_rich_eV": -0.133,
+        "Ef_O_poor_eV": -0.133,
+        "dos_Ef_per_B2": 0.1724,
+        "metallic_preserved": true,
+        "wall_s": 358.0
+      }
+    }
+  },
+  "module5_epitaxial_strain": {
+    "reference_hex_substrates_a_ang": {
+      "Al2O3_0001_sqrt3_2.747": 2.747,
+      "TiB2_0001_3.030": 3.03,
+      "4H_SiC_0001_3.073": 3.073,
+      "AlN_0001_3.112": 3.112,
+      "GaN_0001_3.189": 3.189
+    },
+    "Li2AlO2B2_S2": {
+      "+0%": {
+        "a_ang": 2.8983,
+        "c_relaxed_ang": 8.731,
+        "F_Ha": -82.52017322,
+        "dE_strain_meV_per_atom": 0.0,
+        "dos_Ef_per_B2": 0.7562
+      },
+      "-4%": {
+        "a_ang": 2.7824,
+        "c_relaxed_ang": 8.7997,
+        "F_Ha": -82.5087038,
+        "dE_strain_meV_per_atom": 44.59,
+        "dos_Ef_per_B2": 0.471
+      },
+      "-2%": {
+        "a_ang": 2.8404,
+        "c_relaxed_ang": 8.7697,
+        "F_Ha": -82.51731543,
+        "dE_strain_meV_per_atom": 11.11,
+        "dos_Ef_per_B2": 0.6184
+      },
+      "+2%": {
+        "a_ang": 2.9563,
+        "c_relaxed_ang": 8.6885,
+        "F_Ha": -82.5180836,
+        "dE_strain_meV_per_atom": 8.12,
+        "dos_Ef_per_B2": 0.9564
+      },
+      "+4%": {
+        "a_ang": 3.0143,
+        "c_relaxed_ang": 8.6281,
+        "F_Ha": -82.51180589,
+        "dE_strain_meV_per_atom": 32.53,
+        "dos_Ef_per_B2": 1.0661
+      }
+    },
+    "LiMgAlO2B2_S2": {
+      "+0%": {
+        "a_ang": 2.9831,
+        "c_relaxed_ang": 8.5414,
+        "F_Ha": -92.09660886,
+        "dE_strain_meV_per_atom": 0.0,
+        "dos_Ef_per_B2": 0.4438
+      },
+      "-4%": {
+        "a_ang": 2.8637,
+        "c_relaxed_ang": 8.6349,
+        "F_Ha": -92.08505578,
+        "dE_strain_meV_per_atom": 44.91,
+        "dos_Ef_per_B2": 0.3037
+      },
+      "-2%": {
+        "a_ang": 2.9234,
+        "c_relaxed_ang": 8.5897,
+        "F_Ha": -92.09385538,
+        "dE_strain_meV_per_atom": 10.7,
+        "dos_Ef_per_B2": 0.3462
+      },
+      "+2%": {
+        "a_ang": 3.0427,
+        "c_relaxed_ang": 8.4925,
+        "F_Ha": -92.09412651,
+        "dE_strain_meV_per_atom": 9.65,
+        "dos_Ef_per_B2": 0.4799
+      },
+      "+4%": {
+        "a_ang": 3.1024,
+        "c_relaxed_ang": 8.441,
+        "F_Ha": -92.087116,
+        "dE_strain_meV_per_atom": 36.9,
+        "dos_Ef_per_B2": 0.3681
+      }
+    }
+  }
+}

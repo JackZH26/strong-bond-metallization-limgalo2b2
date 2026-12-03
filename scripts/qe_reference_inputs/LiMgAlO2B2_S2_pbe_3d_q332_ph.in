@@ -1,0 +1,18 @@
+T387 3D-BZ 3x3x2 DFPT+EPC LiMgAlO2B2_S2
+&INPUTPH
+ prefix='LiMgAlO2B2_S2',
+ outdir='./scratch',
+ fildyn='LiMgAlO2B2_S2.dyn',
+ fildvscf='dvscf',
+ ldisp=.true.,
+ nq1=3,
+ nq2=3,
+ nq3=2,
+ electron_phonon='interpolated',
+ el_ph_sigma=0.005d0,
+ el_ph_nsigma=6,
+ trans=.true.,
+ tr2_ph=1.0d-12,
+ alpha_mix(1)=0.5,
+ max_seconds=7200,
+/

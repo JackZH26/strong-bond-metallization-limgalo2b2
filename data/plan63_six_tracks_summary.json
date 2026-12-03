@@ -1,0 +1,1355 @@
+{
+  "generated_utc": "2026-12-02T00:24:27.884503+00:00",
+  "plan_document": "docs/63-aluminum-oxide-superconductor-research-plan-2026-12-01.md",
+  "report_document": "docs/64-plan63-tracks1-to-5-verification-report-2026-12-01.md",
+  "goal_v5_tier_status": {
+    "tier1_count": 1,
+    "tier1_candidates": [
+      "Al8O8CN (Pmc2_1, 36 at, R381/R382)"
+    ],
+    "tier2_count": 0,
+    "tier3_count": 0,
+    "discovery_goal_met": false,
+    "near_tier1_watch": [],
+    "reference_library_classified": [
+      "Ti4Al2NO (P-3m1, 8 at): Passed nspin=2 nonmagnetic metal + 24-mode Gamma phonon + E_hull=+8.62 meV/at, but classified into Reference Library (NOT Tier-1) because in-plane 50/50 N/O mixing beats P-3m1 layered ordering by >=4.67 meV/at (ordered approximant of published P63/mmc Ti2Al(O,N), Persson et al. Thin Solid Films 2011) and lacks direct Al-O bonding (min Al-O=3.874 A)."
+    ]
+  },
+  "track_verdicts": {
+    "track0_r385_interfaces": {
+      "verdict": "FALSIFIED_PRIMARY_ELECTROSTATIC_INJECTION",
+      "H07_net_charge_on_SrCuO2_e_per_Cu": -0.3395,
+      "H07_C0_control_e_per_Cu": -0.3368,
+      "H09_N_EF_per_atom": 0.197,
+      "H09_D_FS_eV_per_A": 1.9023,
+      "esm_work_functions_eV": {
+        "wf1_ACNO_010": {
+          "work_function_bottom_eV": 5.6568,
+          "work_function_top_eV": 5.445
+        },
+        "wf2_ACNO_001": {
+          "work_function_bottom_eV": 4.4944,
+          "work_function_top_eV": 8.3375
+        },
+        "wf3_FeSe_mono": {
+          "work_function_bottom_eV": 4.4853,
+          "work_function_top_eV": 4.4853
+        },
+        "wf4_SrCuO2_mono": {
+          "work_function_bottom_eV": 2.7866,
+          "work_function_top_eV": 6.8761
+        }
+      },
+      "source": "evidence/al8o8cn-interfaces/r385-tier2-dft-results.json",
+      "H07_causal_N_donor_gain_midplane_e_per_Cu": -0.0026,
+      "H07_bader1D_dQ_per_Cu": -0.3314,
+      "H07_causal_N_donor_gain_bader1D_e_per_Cu": -0.0039
+    },
+    "track1_layered_polar_borides": {
+      "verdict": "PROMISING_TOP_CONVENTIONAL_LEAD_STACKING_SADDLE_FOUND",
+      "anchors": {
+        "ref_MgB2": {
+          "n_modes": 9,
+          "acoustic_modes": [
+            1,
+            2,
+            3
+          ],
+          "min_opt_cm1": 336.37,
+          "max_opt_cm1": 693.76,
+          "imaginary_optical_modes": [],
+          "gamma_stable": true,
+          "elph": {
+            "0.005": {
+              "sum_opt_lambda": 6.9268,
+              "gamma_omega_log_K": 789.5,
+              "top_modes": [
+                {
+                  "mode": 7,
+                  "freq_cm1": 548.7,
+                  "lambda": 3.4621
+                },
+                {
+                  "mode": 8,
+                  "freq_cm1": 548.7,
+                  "lambda": 3.4621
+                },
+                {
+                  "mode": 9,
+                  "freq_cm1": 693.8,
+                  "lambda": 0.0026
+                },
+                {
+                  "mode": 4,
+                  "freq_cm1": 336.4,
+                  "lambda": 0.0
+                }
+              ]
+            },
+            "0.010": {
+              "sum_opt_lambda": 5.5355,
+              "gamma_omega_log_K": 789.3,
+              "top_modes": [
+                {
+                  "mode": 7,
+                  "freq_cm1": 548.7,
+                  "lambda": 2.7658
+                },
+                {
+                  "mode": 8,
+                  "freq_cm1": 548.7,
+                  "lambda": 2.7658
+                },
+                {
+                  "mode": 4,
+                  "freq_cm1": 336.4,
+                  "lambda": 0.0015
+                },
+                {
+                  "mode": 5,
+                  "freq_cm1": 336.4,
+                  "lambda": 0.0015
+                }
+              ]
+            },
+            "0.015": {
+              "sum_opt_lambda": 5.5237,
+              "gamma_omega_log_K": 788.8,
+              "top_modes": [
+                {
+                  "mode": 7,
+                  "freq_cm1": 548.7,
+                  "lambda": 2.7567
+                },
+                {
+                  "mode": 8,
+                  "freq_cm1": 548.7,
+                  "lambda": 2.7567
+                },
+                {
+                  "mode": 4,
+                  "freq_cm1": 336.4,
+                  "lambda": 0.0049
+                },
+                {
+                  "mode": 5,
+                  "freq_cm1": 336.4,
+                  "lambda": 0.0049
+                }
+              ]
+            },
+            "0.020": {
+              "sum_opt_lambda": 5.1821,
+              "gamma_omega_log_K": 788.6,
+              "top_modes": [
+                {
+                  "mode": 7,
+                  "freq_cm1": 548.7,
+                  "lambda": 2.5847
+                },
+                {
+                  "mode": 8,
+                  "freq_cm1": 548.7,
+                  "lambda": 2.5847
+                },
+                {
+                  "mode": 4,
+                  "freq_cm1": 336.4,
+                  "lambda": 0.0062
+                },
+                {
+                  "mode": 5,
+                  "freq_cm1": 336.4,
+                  "lambda": 0.0062
+                }
+              ]
+            },
+            "0.025": {
+              "sum_opt_lambda": 4.5966,
+              "gamma_omega_log_K": 788.4,
+              "top_modes": [
+                {
+                  "mode": 7,
+                  "freq_cm1": 548.7,
+                  "lambda": 2.2919
+                },
+                {
+                  "mode": 8,
+                  "freq_cm1": 548.7,
+                  "lambda": 2.2919
+                },
+                {
+                  "mode": 4,
+                  "freq_cm1": 336.4,
+                  "lambda": 0.0063
+                },
+                {
+                  "mode": 5,
+                  "freq_cm1": 336.4,
+                  "lambda": 0.0063
+                }
+              ]
+            }
+          }
+        },
+        "ref_AlB2": {
+          "n_modes": 9,
+          "acoustic_modes": [
+            1,
+            2,
+            3
+          ],
+          "min_opt_cm1": 284.71,
+          "max_opt_cm1": 967.61,
+          "imaginary_optical_modes": [],
+          "gamma_stable": true,
+          "elph": {
+            "0.005": {
+              "sum_opt_lambda": 3.1231,
+              "gamma_omega_log_K": 1389.2,
+              "top_modes": [
+                {
+                  "mode": 8,
+                  "freq_cm1": 967.6,
+                  "lambda": 1.5567
+                },
+                {
+                  "mode": 9,
+                  "freq_cm1": 967.6,
+                  "lambda": 1.5567
+                },
+                {
+                  "mode": 7,
+                  "freq_cm1": 487.5,
+                  "lambda": 0.0097
+                },
+                {
+                  "mode": 4,
+                  "freq_cm1": 284.7,
+                  "lambda": 0.0
+                }
+              ]
+            },
+            "0.010": {
+              "sum_opt_lambda": 1.3143,
+              "gamma_omega_log_K": 1386.3,
+              "top_modes": [
+                {
+                  "mode": 8,
+                  "freq_cm1": 967.6,
+                  "lambda": 0.6531
+                },
+                {
+                  "mode": 9,
+                  "freq_cm1": 967.6,
+                  "lambda": 0.6531
+                },
+                {
+                  "mode": 7,
+                  "freq_cm1": 487.5,
+                  "lambda": 0.0081
+                },
+                {
+                  "mode": 4,
+                  "freq_cm1": 284.7,
+                  "lambda": 0.0
+                }
+              ]
+            },
+            "0.015": {
+              "sum_opt_lambda": 0.7724,
+              "gamma_omega_log_K": 1381.1,
+              "top_modes": [
+                {
+                  "mode": 8,
+                  "freq_cm1": 967.6,
+                  "lambda": 0.3817
+                },
+                {
+                  "mode": 9,
+                  "freq_cm1": 967.6,
+                  "lambda": 0.3817
+                },
+                {
+                  "mode": 7,
+                  "freq_cm1": 487.5,
+                  "lambda": 0.009
+                },
+                {
+                  "mode": 4,
+                  "freq_cm1": 284.7,
+                  "lambda": 0.0
+                }
+              ]
+            },
+            "0.020": {
+              "sum_opt_lambda": 0.4996,
+              "gamma_omega_log_K": 1372.5,
+              "top_modes": [
+                {
+                  "mode": 8,
+                  "freq_cm1": 967.6,
+                  "lambda": 0.2446
+                },
+                {
+                  "mode": 9,
+                  "freq_cm1": 967.6,
+                  "lambda": 0.2446
+                },
+                {
+                  "mode": 7,
+                  "freq_cm1": 487.5,
+                  "lambda": 0.0104
+                },
+                {
+                  "mode": 4,
+                  "freq_cm1": 284.7,
+                  "lambda": 0.0
+                }
+              ]
+            },
+            "0.025": {
+              "sum_opt_lambda": 0.3824,
+              "gamma_omega_log_K": 1363.5,
+              "top_modes": [
+                {
+                  "mode": 8,
+                  "freq_cm1": 967.6,
+                  "lambda": 0.1854
+                },
+                {
+                  "mode": 9,
+                  "freq_cm1": 967.6,
+                  "lambda": 0.1854
+                },
+                {
+                  "mode": 7,
+                  "freq_cm1": 487.5,
+                  "lambda": 0.0116
+                },
+                {
+                  "mode": 4,
+                  "freq_cm1": 284.7,
+                  "lambda": 0.0
+                }
+              ]
+            }
+          }
+        }
+      },
+      "candidates": {
+        "LiMgAlO2B2": {
+          "E_hull_meV_at": 175.5,
+          "a_A": 2.9614,
+          "c_A": 8.7697,
+          "N_EF_per_B2": 0.4593,
+          "ph": {
+            "n_modes": 21,
+            "acoustic_modes": [
+              3,
+              4,
+              5
+            ],
+            "min_opt_cm1": -77.79,
+            "max_opt_cm1": 739.58,
+            "imaginary_optical_modes": [
+              {
+                "mode": 1,
+                "freq_cm1": -77.79
+              },
+              {
+                "mode": 2,
+                "freq_cm1": -77.79
+              }
+            ],
+            "gamma_stable": false,
+            "elph": {
+              "0.005": {
+                "sum_opt_lambda": 8.3316,
+                "gamma_omega_log_K": 704.1,
+                "top_modes": [
+                  {
+                    "mode": 17,
+                    "freq_cm1": 509.9,
+                    "lambda": 3.3794
+                  },
+                  {
+                    "mode": 18,
+                    "freq_cm1": 509.9,
+                    "lambda": 3.3794
+                  },
+                  {
+                    "mode": 14,
+                    "freq_cm1": 442.5,
+                    "lambda": 0.7314
+                  },
+                  {
+                    "mode": 19,
+                    "freq_cm1": 535.7,
+                    "lambda": 0.4194
+                  }
+                ]
+              },
+              "0.010": {
+                "sum_opt_lambda": 8.051,
+                "gamma_omega_log_K": 714.7,
+                "top_modes": [
+                  {
+                    "mode": 17,
+                    "freq_cm1": 509.9,
+                    "lambda": 3.585
+                  },
+                  {
+                    "mode": 18,
+                    "freq_cm1": 509.9,
+                    "lambda": 3.585
+                  },
+                  {
+                    "mode": 14,
+                    "freq_cm1": 442.5,
+                    "lambda": 0.4026
+                  },
+                  {
+                    "mode": 19,
+                    "freq_cm1": 535.7,
+                    "lambda": 0.1978
+                  }
+                ]
+              },
+              "0.015": {
+                "sum_opt_lambda": 8.6527,
+                "gamma_omega_log_K": 718.8,
+                "top_modes": [
+                  {
+                    "mode": 17,
+                    "freq_cm1": 509.9,
+                    "lambda": 4.0002
+                  },
+                  {
+                    "mode": 18,
+                    "freq_cm1": 509.9,
+                    "lambda": 4.0002
+                  },
+                  {
+                    "mode": 14,
+                    "freq_cm1": 442.5,
+                    "lambda": 0.2789
+                  },
+                  {
+                    "mode": 19,
+                    "freq_cm1": 535.7,
+                    "lambda": 0.1159
+                  }
+                ]
+              },
+              "0.020": {
+                "sum_opt_lambda": 7.9545,
+                "gamma_omega_log_K": 719.6,
+                "top_modes": [
+                  {
+                    "mode": 17,
+                    "freq_cm1": 509.9,
+                    "lambda": 3.7101
+                  },
+                  {
+                    "mode": 18,
+                    "freq_cm1": 509.9,
+                    "lambda": 3.7101
+                  },
+                  {
+                    "mode": 14,
+                    "freq_cm1": 442.5,
+                    "lambda": 0.2205
+                  },
+                  {
+                    "mode": 19,
+                    "freq_cm1": 535.7,
+                    "lambda": 0.0831
+                  }
+                ]
+              },
+              "0.025": {
+                "sum_opt_lambda": 7.0407,
+                "gamma_omega_log_K": 719.6,
+                "top_modes": [
+                  {
+                    "mode": 17,
+                    "freq_cm1": 509.9,
+                    "lambda": 3.2867
+                  },
+                  {
+                    "mode": 18,
+                    "freq_cm1": 509.9,
+                    "lambda": 3.2867
+                  },
+                  {
+                    "mode": 14,
+                    "freq_cm1": 442.5,
+                    "lambda": 0.1916
+                  },
+                  {
+                    "mode": 19,
+                    "freq_cm1": 535.7,
+                    "lambda": 0.0699
+                  }
+                ]
+              }
+            }
+          }
+        },
+        "Li2AlO2B2_H": {
+          "E_hull_meV_at": 147.3,
+          "a_A": 2.8666,
+          "c_A": 8.7149,
+          "N_EF_per_B2": 0.4184,
+          "ph": {
+            "n_modes": 21,
+            "acoustic_modes": [
+              3,
+              4,
+              5
+            ],
+            "min_opt_cm1": -67.86,
+            "max_opt_cm1": 744.78,
+            "imaginary_optical_modes": [
+              {
+                "mode": 1,
+                "freq_cm1": -67.86
+              },
+              {
+                "mode": 2,
+                "freq_cm1": -67.86
+              }
+            ],
+            "gamma_stable": false,
+            "elph": {
+              "0.005": {
+                "sum_opt_lambda": 13.8822,
+                "gamma_omega_log_K": 1070.2,
+                "top_modes": [
+                  {
+                    "mode": 20,
+                    "freq_cm1": 744.8,
+                    "lambda": 6.9147
+                  },
+                  {
+                    "mode": 21,
+                    "freq_cm1": 744.8,
+                    "lambda": 6.9147
+                  },
+                  {
+                    "mode": 16,
+                    "freq_cm1": 515.4,
+                    "lambda": 0.0316
+                  },
+                  {
+                    "mode": 18,
+                    "freq_cm1": 617.3,
+                    "lambda": 0.0148
+                  }
+                ]
+              },
+              "0.010": {
+                "sum_opt_lambda": 6.4118,
+                "gamma_omega_log_K": 1069.5,
+                "top_modes": [
+                  {
+                    "mode": 20,
+                    "freq_cm1": 744.8,
+                    "lambda": 3.1892
+                  },
+                  {
+                    "mode": 21,
+                    "freq_cm1": 744.8,
+                    "lambda": 3.1892
+                  },
+                  {
+                    "mode": 16,
+                    "freq_cm1": 515.4,
+                    "lambda": 0.0189
+                  },
+                  {
+                    "mode": 18,
+                    "freq_cm1": 617.3,
+                    "lambda": 0.0083
+                  }
+                ]
+              },
+              "0.015": {
+                "sum_opt_lambda": 3.9122,
+                "gamma_omega_log_K": 1065.8,
+                "top_modes": [
+                  {
+                    "mode": 20,
+                    "freq_cm1": 744.8,
+                    "lambda": 1.9366
+                  },
+                  {
+                    "mode": 21,
+                    "freq_cm1": 744.8,
+                    "lambda": 1.9366
+                  },
+                  {
+                    "mode": 16,
+                    "freq_cm1": 515.4,
+                    "lambda": 0.0182
+                  },
+                  {
+                    "mode": 18,
+                    "freq_cm1": 617.3,
+                    "lambda": 0.0061
+                  }
+                ]
+              },
+              "0.020": {
+                "sum_opt_lambda": 2.2872,
+                "gamma_omega_log_K": 1058.1,
+                "top_modes": [
+                  {
+                    "mode": 20,
+                    "freq_cm1": 744.8,
+                    "lambda": 1.1203
+                  },
+                  {
+                    "mode": 21,
+                    "freq_cm1": 744.8,
+                    "lambda": 1.1203
+                  },
+                  {
+                    "mode": 16,
+                    "freq_cm1": 515.4,
+                    "lambda": 0.0198
+                  },
+                  {
+                    "mode": 6,
+                    "freq_cm1": 194.2,
+                    "lambda": 0.0053
+                  }
+                ]
+              },
+              "0.025": {
+                "sum_opt_lambda": 1.6365,
+                "gamma_omega_log_K": 1052.9,
+                "top_modes": [
+                  {
+                    "mode": 20,
+                    "freq_cm1": 744.8,
+                    "lambda": 0.7955
+                  },
+                  {
+                    "mode": 21,
+                    "freq_cm1": 744.8,
+                    "lambda": 0.7955
+                  },
+                  {
+                    "mode": 16,
+                    "freq_cm1": 515.4,
+                    "lambda": 0.0192
+                  },
+                  {
+                    "mode": 6,
+                    "freq_cm1": 194.2,
+                    "lambda": 0.0053
+                  }
+                ]
+              }
+            }
+          }
+        },
+        "NaMgAlO2B2": {
+          "E_hull_meV_at": 181.3,
+          "a_A": 2.9949,
+          "c_A": 9.2996,
+          "ph": {
+            "n_modes": 21,
+            "acoustic_modes": [
+              3,
+              4,
+              5
+            ],
+            "min_opt_cm1": -69.93,
+            "max_opt_cm1": 732.72,
+            "imaginary_optical_modes": [
+              {
+                "mode": 1,
+                "freq_cm1": -69.93
+              },
+              {
+                "mode": 2,
+                "freq_cm1": -69.93
+              }
+            ],
+            "gamma_stable": false,
+            "elph": {
+              "0.005": {
+                "sum_opt_lambda": 15.2663,
+                "gamma_omega_log_K": 680.5,
+                "top_modes": [
+                  {
+                    "mode": 17,
+                    "freq_cm1": 515.0,
+                    "lambda": 5.4977
+                  },
+                  {
+                    "mode": 18,
+                    "freq_cm1": 515.0,
+                    "lambda": 5.4977
+                  },
+                  {
+                    "mode": 11,
+                    "freq_cm1": 311.5,
+                    "lambda": 1.9076
+                  },
+                  {
+                    "mode": 16,
+                    "freq_cm1": 439.4,
+                    "lambda": 1.8649
+                  }
+                ]
+              },
+              "0.010": {
+                "sum_opt_lambda": 33.4873,
+                "gamma_omega_log_K": 721.5,
+                "top_modes": [
+                  {
+                    "mode": 17,
+                    "freq_cm1": 515.0,
+                    "lambda": 15.3999
+                  },
+                  {
+                    "mode": 18,
+                    "freq_cm1": 515.0,
+                    "lambda": 15.3999
+                  },
+                  {
+                    "mode": 16,
+                    "freq_cm1": 439.4,
+                    "lambda": 1.0845
+                  },
+                  {
+                    "mode": 11,
+                    "freq_cm1": 311.5,
+                    "lambda": 1.0689
+                  }
+                ]
+              },
+              "0.015": {
+                "sum_opt_lambda": 12.8931,
+                "gamma_omega_log_K": 726.6,
+                "top_modes": [
+                  {
+                    "mode": 17,
+                    "freq_cm1": 515.0,
+                    "lambda": 6.0699
+                  },
+                  {
+                    "mode": 18,
+                    "freq_cm1": 515.0,
+                    "lambda": 6.0699
+                  },
+                  {
+                    "mode": 16,
+                    "freq_cm1": 439.4,
+                    "lambda": 0.2832
+                  },
+                  {
+                    "mode": 11,
+                    "freq_cm1": 311.5,
+                    "lambda": 0.2621
+                  }
+                ]
+              },
+              "0.020": {
+                "sum_opt_lambda": 9.5058,
+                "gamma_omega_log_K": 726.3,
+                "top_modes": [
+                  {
+                    "mode": 17,
+                    "freq_cm1": 515.0,
+                    "lambda": 4.4653
+                  },
+                  {
+                    "mode": 18,
+                    "freq_cm1": 515.0,
+                    "lambda": 4.4653
+                  },
+                  {
+                    "mode": 16,
+                    "freq_cm1": 439.4,
+                    "lambda": 0.2141
+                  },
+                  {
+                    "mode": 11,
+                    "freq_cm1": 311.5,
+                    "lambda": 0.1972
+                  }
+                ]
+              },
+              "0.025": {
+                "sum_opt_lambda": 7.1514,
+                "gamma_omega_log_K": 725.1,
+                "top_modes": [
+                  {
+                    "mode": 17,
+                    "freq_cm1": 515.0,
+                    "lambda": 3.3389
+                  },
+                  {
+                    "mode": 18,
+                    "freq_cm1": 515.0,
+                    "lambda": 3.3389
+                  },
+                  {
+                    "mode": 16,
+                    "freq_cm1": 439.4,
+                    "lambda": 0.1763
+                  },
+                  {
+                    "mode": 11,
+                    "freq_cm1": 311.5,
+                    "lambda": 0.1637
+                  }
+                ]
+              }
+            }
+          }
+        },
+        "CaAlO2B2": {
+          "verdict": "REJECTED_HIGH_HULL",
+          "E_hull_meV_at": 523.41
+        },
+        "CaAlO2_BC2": {
+          "verdict": "REJECTED_HIGH_HULL",
+          "E_hull_meV_at": 492.15
+        }
+      },
+      "source": "evidence/plan63-tracks/track1_results.json"
+    },
+    "track2_ptype_Al8O8CB": {
+      "verdict": "FALSIFIED_LOCALIZED_SPINS_AND_AFM_INSULATOR",
+      "FM_total_mag_muB": 1.99325764277842,
+      "AFM_abs_mag_muB": 1.964015609008266,
+      "AFM_fermi_crossing_bands": [],
+      "dF_AFM_minus_FM_meV_at": 0.19,
+      "source": "evidence/plan63-tracks/track2_results.json"
+    },
+    "track3_ambient_chemical_pressure_nickelate": {
+      "verdict": "PROMISING_TOP_UNCONVENTIONAL_LEAD_AL_CAUSAL_CONTROL_PASSED",
+      "La2SrAlNi2O7F2": {
+        "sg": "P4/mmm (123)",
+        "a_A": 3.8455,
+        "c_A": 12.0401,
+        "inner_Ni_O_A": 1.9567,
+        "outer_Ni_F_A": 2.2442,
+        "N_EF_per_cell": 1.8454,
+        "N_EF_per_atom": 0.12302,
+        "AFM_dF_minus_NM_meV_at": -87.037,
+        "AFM_abs_mag_muB": 3.173908573601785,
+        "AFM_metallic_bands": [
+          64,
+          152
+        ]
+      },
+      "ctrl_La2SrGaNi2O7F2": {
+        "sg": "P4/mmm (123)",
+        "a_A": 3.8844,
+        "c_A": 12.1186,
+        "inner_Ni_O_A": 1.9385,
+        "outer_Ni_F_A": 2.1663,
+        "N_EF_per_cell": 1.1942,
+        "N_EF_per_atom": 0.07961
+      },
+      "Al_vs_Ga_N_EF_boost_pct": 54.5,
+      "source": "evidence/plan63-tracks/track3_results.json"
+    },
+    "track4_BC_clathrate_AlO_guest": {
+      "verdict": "FALSIFIED_OXYGEN_OXIDIZES_BORON_CAGE",
+      "anchor_Sr2B6C6": {
+        "sp3_cage_intact": true,
+        "N_EF_per_atom": 0.08521,
+        "ph": {
+          "n_modes": 42,
+          "acoustic_modes": [
+            1,
+            2,
+            3
+          ],
+          "min_opt_cm1": 167.25,
+          "max_opt_cm1": 830.15,
+          "imaginary_optical_modes": [],
+          "gamma_stable": true,
+          "elph": {
+            "0.005": {
+              "sum_opt_lambda": 7.4363,
+              "gamma_omega_log_K": 845.6,
+              "top_modes": [
+                {
+                  "mode": 19,
+                  "freq_cm1": 582.8,
+                  "lambda": 1.569
+                },
+                {
+                  "mode": 20,
+                  "freq_cm1": 582.8,
+                  "lambda": 1.569
+                },
+                {
+                  "mode": 16,
+                  "freq_cm1": 569.9,
+                  "lambda": 1.2058
+                },
+                {
+                  "mode": 17,
+                  "freq_cm1": 569.9,
+                  "lambda": 1.2058
+                }
+              ]
+            },
+            "0.010": {
+              "sum_opt_lambda": 3.4344,
+              "gamma_omega_log_K": 846.6,
+              "top_modes": [
+                {
+                  "mode": 19,
+                  "freq_cm1": 582.8,
+                  "lambda": 0.7668
+                },
+                {
+                  "mode": 20,
+                  "freq_cm1": 582.8,
+                  "lambda": 0.7668
+                },
+                {
+                  "mode": 16,
+                  "freq_cm1": 569.9,
+                  "lambda": 0.5287
+                },
+                {
+                  "mode": 17,
+                  "freq_cm1": 569.9,
+                  "lambda": 0.5287
+                }
+              ]
+            },
+            "0.015": {
+              "sum_opt_lambda": 2.1094,
+              "gamma_omega_log_K": 847.2,
+              "top_modes": [
+                {
+                  "mode": 19,
+                  "freq_cm1": 582.8,
+                  "lambda": 0.5161
+                },
+                {
+                  "mode": 20,
+                  "freq_cm1": 582.8,
+                  "lambda": 0.5161
+                },
+                {
+                  "mode": 16,
+                  "freq_cm1": 569.9,
+                  "lambda": 0.2958
+                },
+                {
+                  "mode": 17,
+                  "freq_cm1": 569.9,
+                  "lambda": 0.2958
+                }
+              ]
+            },
+            "0.020": {
+              "sum_opt_lambda": 1.5194,
+              "gamma_omega_log_K": 847.9,
+              "top_modes": [
+                {
+                  "mode": 19,
+                  "freq_cm1": 582.8,
+                  "lambda": 0.4002
+                },
+                {
+                  "mode": 20,
+                  "freq_cm1": 582.8,
+                  "lambda": 0.4002
+                },
+                {
+                  "mode": 16,
+                  "freq_cm1": 569.9,
+                  "lambda": 0.1923
+                },
+                {
+                  "mode": 17,
+                  "freq_cm1": 569.9,
+                  "lambda": 0.1923
+                }
+              ]
+            },
+            "0.025": {
+              "sum_opt_lambda": 1.2053,
+              "gamma_omega_log_K": 848.6,
+              "top_modes": [
+                {
+                  "mode": 19,
+                  "freq_cm1": 582.8,
+                  "lambda": 0.3237
+                },
+                {
+                  "mode": 20,
+                  "freq_cm1": 582.8,
+                  "lambda": 0.3237
+                },
+                {
+                  "mode": 16,
+                  "freq_cm1": 569.9,
+                  "lambda": 0.1436
+                },
+                {
+                  "mode": 17,
+                  "freq_cm1": 569.9,
+                  "lambda": 0.1436
+                }
+              ]
+            }
+          }
+        }
+      },
+      "SrAlOB6C6": {
+        "sp3_cage_intact": false,
+        "O_B_bonds_A": [
+          1.718,
+          1.718,
+          1.718
+        ],
+        "N_EF_per_atom": 0.00792
+      },
+      "CaAlOB6C6": {
+        "sp3_cage_intact": false,
+        "O_B_bonds_A": [
+          1.705,
+          1.705,
+          1.705
+        ],
+        "N_EF_per_atom": 0.00726
+      },
+      "source": "evidence/plan63-tracks/track4_results.json"
+    },
+    "track5_near_hull_O_MAX": {
+      "verdict": "VERIFIED_BASELINE_NEAR_HULL_DYNAMICALLY_STABLE_LOW_MID_TC_ONLY",
+      "Ti4Al2NO": {
+        "sg": "P-3m1 (164)",
+        "a_A": 2.9648,
+        "c_A": 13.8168,
+        "E_hull_meV_at": 8.62,
+        "decomp": {
+          "Al2O3_corundum": 0.05556,
+          "Al_fcc": 0.11111,
+          "ref_Ti2AlN_cold": 0.5,
+          "ref_Ti3AlO_cold": 0.33333
+        },
+        "N_EF_per_atom": 0.27169,
+        "ph": {
+          "n_modes": 24,
+          "acoustic_modes": [
+            1,
+            2,
+            3
+          ],
+          "min_opt_cm1": 91.53,
+          "max_opt_cm1": 591.94,
+          "imaginary_optical_modes": [],
+          "gamma_stable": true,
+          "elph": {
+            "0.005": {
+              "sum_opt_lambda": 2.0857,
+              "gamma_omega_log_K": 223.8,
+              "top_modes": [
+                {
+                  "mode": 6,
+                  "freq_cm1": 117.4,
+                  "lambda": 0.5507
+                },
+                {
+                  "mode": 7,
+                  "freq_cm1": 117.4,
+                  "lambda": 0.5507
+                },
+                {
+                  "mode": 13,
+                  "freq_cm1": 198.2,
+                  "lambda": 0.3581
+                },
+                {
+                  "mode": 9,
+                  "freq_cm1": 177.9,
+                  "lambda": 0.1766
+                }
+              ]
+            },
+            "0.010": {
+              "sum_opt_lambda": 1.1666,
+              "gamma_omega_log_K": 226.4,
+              "top_modes": [
+                {
+                  "mode": 6,
+                  "freq_cm1": 117.4,
+                  "lambda": 0.2979
+                },
+                {
+                  "mode": 7,
+                  "freq_cm1": 117.4,
+                  "lambda": 0.2979
+                },
+                {
+                  "mode": 13,
+                  "freq_cm1": 198.2,
+                  "lambda": 0.2097
+                },
+                {
+                  "mode": 9,
+                  "freq_cm1": 177.9,
+                  "lambda": 0.0984
+                }
+              ]
+            },
+            "0.015": {
+              "sum_opt_lambda": 0.7302,
+              "gamma_omega_log_K": 234.2,
+              "top_modes": [
+                {
+                  "mode": 6,
+                  "freq_cm1": 117.4,
+                  "lambda": 0.175
+                },
+                {
+                  "mode": 7,
+                  "freq_cm1": 117.4,
+                  "lambda": 0.175
+                },
+                {
+                  "mode": 13,
+                  "freq_cm1": 198.2,
+                  "lambda": 0.1235
+                },
+                {
+                  "mode": 9,
+                  "freq_cm1": 177.9,
+                  "lambda": 0.059
+                }
+              ]
+            },
+            "0.020": {
+              "sum_opt_lambda": 0.533,
+              "gamma_omega_log_K": 242.3,
+              "top_modes": [
+                {
+                  "mode": 6,
+                  "freq_cm1": 117.4,
+                  "lambda": 0.1198
+                },
+                {
+                  "mode": 7,
+                  "freq_cm1": 117.4,
+                  "lambda": 0.1198
+                },
+                {
+                  "mode": 13,
+                  "freq_cm1": 198.2,
+                  "lambda": 0.0846
+                },
+                {
+                  "mode": 9,
+                  "freq_cm1": 177.9,
+                  "lambda": 0.0413
+                }
+              ]
+            },
+            "0.025": {
+              "sum_opt_lambda": 0.4411,
+              "gamma_omega_log_K": 249.7,
+              "top_modes": [
+                {
+                  "mode": 6,
+                  "freq_cm1": 117.4,
+                  "lambda": 0.0934
+                },
+                {
+                  "mode": 7,
+                  "freq_cm1": 117.4,
+                  "lambda": 0.0934
+                },
+                {
+                  "mode": 13,
+                  "freq_cm1": 198.2,
+                  "lambda": 0.0666
+                },
+                {
+                  "mode": 9,
+                  "freq_cm1": 177.9,
+                  "lambda": 0.033
+                }
+              ]
+            }
+          }
+        }
+      },
+      "V4Al2NO": {
+        "sg": "P-3m1 (164)",
+        "a_A": 2.7985,
+        "c_A": 13.6905,
+        "E_hull_meV_at": 68.89,
+        "decomp": {
+          "Al2O3_corundum": 0.16667,
+          "AlN_wurtzite": 0.5,
+          "Al_fcc": 0.33333,
+          "ref_V_bcc": 4.0
+        },
+        "N_EF_per_atom": 0.31571,
+        "ph": {
+          "n_modes": 24,
+          "acoustic_modes": [
+            1,
+            2,
+            3
+          ],
+          "min_opt_cm1": 76.81,
+          "max_opt_cm1": 626.79,
+          "imaginary_optical_modes": [],
+          "gamma_stable": true,
+          "elph": {
+            "0.005": {
+              "sum_opt_lambda": 0.9449,
+              "gamma_omega_log_K": 305.9,
+              "top_modes": [
+                {
+                  "mode": 15,
+                  "freq_cm1": 216.9,
+                  "lambda": 0.1648
+                },
+                {
+                  "mode": 13,
+                  "freq_cm1": 207.0,
+                  "lambda": 0.1278
+                },
+                {
+                  "mode": 14,
+                  "freq_cm1": 207.0,
+                  "lambda": 0.1278
+                },
+                {
+                  "mode": 16,
+                  "freq_cm1": 261.5,
+                  "lambda": 0.0776
+                }
+              ]
+            },
+            "0.010": {
+              "sum_opt_lambda": 0.57,
+              "gamma_omega_log_K": 301.4,
+              "top_modes": [
+                {
+                  "mode": 13,
+                  "freq_cm1": 207.0,
+                  "lambda": 0.063
+                },
+                {
+                  "mode": 14,
+                  "freq_cm1": 207.0,
+                  "lambda": 0.063
+                },
+                {
+                  "mode": 15,
+                  "freq_cm1": 216.9,
+                  "lambda": 0.0567
+                },
+                {
+                  "mode": 16,
+                  "freq_cm1": 261.5,
+                  "lambda": 0.0506
+                }
+              ]
+            },
+            "0.015": {
+              "sum_opt_lambda": 0.4893,
+              "gamma_omega_log_K": 308.2,
+              "top_modes": [
+                {
+                  "mode": 18,
+                  "freq_cm1": 309.6,
+                  "lambda": 0.0521
+                },
+                {
+                  "mode": 16,
+                  "freq_cm1": 261.5,
+                  "lambda": 0.0502
+                },
+                {
+                  "mode": 17,
+                  "freq_cm1": 261.5,
+                  "lambda": 0.0502
+                },
+                {
+                  "mode": 13,
+                  "freq_cm1": 207.0,
+                  "lambda": 0.0482
+                }
+              ]
+            },
+            "0.020": {
+              "sum_opt_lambda": 0.4315,
+              "gamma_omega_log_K": 313.6,
+              "top_modes": [
+                {
+                  "mode": 16,
+                  "freq_cm1": 261.5,
+                  "lambda": 0.0504
+                },
+                {
+                  "mode": 17,
+                  "freq_cm1": 261.5,
+                  "lambda": 0.0504
+                },
+                {
+                  "mode": 18,
+                  "freq_cm1": 309.6,
+                  "lambda": 0.0487
+                },
+                {
+                  "mode": 13,
+                  "freq_cm1": 207.0,
+                  "lambda": 0.0396
+                }
+              ]
+            },
+            "0.025": {
+              "sum_opt_lambda": 0.3934,
+              "gamma_omega_log_K": 316.2,
+              "top_modes": [
+                {
+                  "mode": 16,
+                  "freq_cm1": 261.5,
+                  "lambda": 0.0494
+                },
+                {
+                  "mode": 17,
+                  "freq_cm1": 261.5,
+                  "lambda": 0.0494
+                },
+                {
+                  "mode": 18,
+                  "freq_cm1": 309.6,
+                  "lambda": 0.0441
+                },
+                {
+                  "mode": 13,
+                  "freq_cm1": 207.0,
+                  "lambda": 0.0344
+                }
+              ]
+            }
+          }
+        }
+      },
+      "source": "evidence/plan63-tracks/track5_results.json",
+      "Ti4Al2NO_tier1_audit": "evidence/plan63-tracks/ti4al2no-tier1-verification.json"
+    }
+  }
+}

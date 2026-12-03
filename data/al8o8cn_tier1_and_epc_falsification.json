@@ -1,0 +1,73 @@
+{
+  "round": 382,
+  "candidate": "A-Al8O8CN-Pmc21-columns",
+  "prior_art_positive_controls_ok": true,
+  "prior_art_exact_hits": 0,
+  "phonopy_displacements": 32,
+  "phonopy_avg_wall_s": 105.48,
+  "dynamically_stable_at_gamma": true,
+  "acoustic_modes_cm1": [
+    -0.0,
+    -0.0,
+    0.0
+  ],
+  "min_optical_freq_cm1": 98.218,
+  "max_optical_freq_cm1": 887.443,
+  "imaginary_optical_modes": [],
+  "a1_mode_epc_probes": [
+    {
+      "mode_1based": 103,
+      "freq_cm1": 806.066,
+      "freq_THz": 24.16525,
+      "element_weights": {
+        "Al": 0.235,
+        "O": 0.1528,
+        "C": 0.6046,
+        "N": 0.0076
+      },
+      "rms_atom_disp_A": 0.01,
+      "fs_rms_band_shift_meV": 2.2558,
+      "max_band81_82_shift_meV": 14.9929,
+      "fs_deformation_potential_eV_A": 0.2256,
+      "N_EF_states_per_spin_eV_cell": 1.8221,
+      "intraband_mode_lambda": 7e-05,
+      "wall_s": 529.1982
+    },
+    {
+      "mode_1based": 67,
+      "freq_cm1": 552.052,
+      "freq_THz": 16.5501,
+      "element_weights": {
+        "Al": 0.9159,
+        "O": 0.0723,
+        "C": 0.0029,
+        "N": 0.009
+      },
+      "rms_atom_disp_A": 0.01,
+      "fs_rms_band_shift_meV": 6.9183,
+      "max_band81_82_shift_meV": 34.8529,
+      "fs_deformation_potential_eV_A": 0.6918,
+      "N_EF_states_per_spin_eV_cell": 1.8221,
+      "intraband_mode_lambda": 0.00085,
+      "wall_s": 524.2177
+    },
+    {
+      "mode_1based": 107,
+      "freq_cm1": 863.323,
+      "freq_THz": 25.88177,
+      "element_weights": {
+        "Al": 0.1619,
+        "O": 0.8316,
+        "C": 0.006,
+        "N": 0.0005
+      },
+      "rms_atom_disp_A": 0.01,
+      "fs_rms_band_shift_meV": 3.1909,
+      "max_band81_82_shift_meV": 11.5947,
+      "fs_deformation_potential_eV_A": 0.3191,
+      "N_EF_states_per_spin_eV_cell": 1.8221,
+      "intraband_mode_lambda": 0.00011,
+      "wall_s": 529.2847
+    }
+  ]
+}

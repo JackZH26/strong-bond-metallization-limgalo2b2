@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560">
+<rect width="1200" height="560" fill="#FFFFFF"/>
+<defs>
+<marker id="arr2" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 0 1.2 L 9.5 5 L 0 8.8 z" fill="#3C5488"/></marker>
+</defs>
+<text x="22.00" y="28.00" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="bold" fill="#000000" text-anchor="start">a</text>
+<text x="39.00" y="28.00" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" fill="#111827" text-anchor="start">Panoramic six-route Al–O screening: four Route-A barriers -&gt; Route-B breakthroughs</text>
+<rect x="24.00" y="52.00" width="748.00" height="26.00" rx="4" fill="#3C5488" stroke="none" stroke-width="1"/>
+<text x="34.00" y="69.00" font-family="Arial, Helvetica, sans-serif" font-size="9.6" font-weight="bold" fill="#FFFFFF" text-anchor="start">Route / Material</text>
+<text x="219.00" y="69.00" font-family="Arial, Helvetica, sans-serif" font-size="9.6" font-weight="bold" fill="#FFFFFF" text-anchor="start">Type</text>
+<text x="276.00" y="69.00" font-family="Arial, Helvetica, sans-serif" font-size="9.6" font-weight="bold" fill="#FFFFFF" text-anchor="start">Prior Art</text>
+<text x="352.00" y="69.00" font-family="Arial, Helvetica, sans-serif" font-size="9.6" font-weight="bold" fill="#FFFFFF" text-anchor="start">E_hull (meV/at)</text>
+<text x="469.00" y="69.00" font-family="Arial, Helvetica, sans-serif" font-size="9.6" font-weight="bold" fill="#FFFFFF" text-anchor="start">Key Quantitative Falsifier / Signal</text>
+<text x="679.00" y="69.00" font-family="Arial, Helvetica, sans-serif" font-size="9.6" font-weight="bold" fill="#FFFFFF" text-anchor="start">Verdict</text>
+<rect x="24.00" y="82.00" width="748.00" height="48.00" rx="4" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="0.8"/>
+<rect x="24.00" y="82.00" width="5.00" height="48.00" rx="2" fill="#8491B4" stroke="none" stroke-width="1"/>
+<text x="36.00" y="110.00" font-family="Arial, Helvetica, sans-serif" font-size="9.6" font-weight="normal" fill="#111827" text-anchor="start">Al8O8CN (Pmc21, 36 at)</text>
+<text x="219.00" y="110.00" font-family="Arial, Helvetica, sans-serif" font-size="9.4" font-weight="normal" fill="#4B5563" text-anchor="start">A</text>
+<text x="276.00" y="110.00" font-family="Arial, Helvetica, sans-serif" font-size="9.4" font-weight="normal" fill="#111827" text-anchor="start">0 hits</text>
+<text x="352.00" y="110.00" font-family="Arial, Helvetica, sans-serif" font-size="9.4" font-weight="normal" fill="#111827" text-anchor="start">+92.8</text>
+<text x="469.00" y="110.00" font-family="Arial, Helvetica, sans-serif" font-size="9.1" font-weight="normal" fill="#111827" text-anchor="start">Diffuse Al 3s/3p; D_FS = 0.23–0.69 eV/A</text>
+<rect x="675.00" y="94.00" width="86.00" height="24.00" rx="12" fill="#8491B4" stroke="none" stroke-width="1" opacity="0.16"/>
+<text x="718.00" y="110.00" font-family="Arial, Helvetica, sans-serif" font-size="8.8" font-weight="bold" fill="#8491B4" text-anchor="middle">Tier-1 (Closed)</text>
+<rect x="24.00" y="136.00" width="748.00" height="48.00" rx="4" fill="#F9FAFB" stroke="#E5E7EB" stroke-width="0.8"/>
+<rect x="24.00" y="136.00" width="5.00" height="48.00" rx="2" fill="#E64B35" stroke="none" stroke-width="1"/>
+<text x="36.00" y="164.00" font-family="Arial, Helvetica, sans-serif" font-size="9.6" font-weight="normal" fill="#111827" text-anchor="start">Al8O8CB (Track 2, 36 at)</text>
+<text x="219.00" y="164.00" font-family="Arial, Helvetica, sans-serif" font-size="9.4" font-weight="normal" fill="#4B5563" text-anchor="start">A</text>
+<text x="276.00" y="164.00" font-family="Arial, Helvetica, sans-serif" font-size="9.4" font-weight="normal" fill="#111827" text-anchor="start">0 hits</text>
+<text x="352.00" y="164.00" font-family="Arial, Helvetica, sans-serif" font-size="9.4" font-weight="normal" fill="#111827" text-anchor="start">+131.0</text>
+<text x="469.00" y="164.00" font-family="Arial, Helvetica, sans-serif" font-size="9.1" font-weight="normal" fill="#111827" text-anchor="start">nspin=2 AFM polaron / Mott insulator gap</text>
+<rect x="675.00" y="148.00" width="86.00" height="24.00" rx="12" fill="#E64B35" stroke="none" stroke-width="1" opacity="0.16"/>
+<text x="718.00" y="164.00" font-family="Arial, Helvetica, sans-serif" font-size="8.8" font-weight="bold" fill="#E64B35" text-anchor="middle">Falsified</text>
+<rect x="24.00" y="190.00" width="748.00" height="48.00" rx="4" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="0.8"/>
+<rect x="24.00" y="190.00" width="5.00" height="48.00" rx="2" fill="#E64B35" stroke="none" stroke-width="1"/>
+<text x="36.00" y="218.00" font-family="Arial, Helvetica, sans-serif" font-size="9.6" font-weight="normal" fill="#111827" text-anchor="start">SrAlOB6C6 (Track 4, 15 at)</text>
+<text x="219.00" y="218.00" font-family="Arial, Helvetica, sans-serif" font-size="9.4" font-weight="normal" fill="#4B5563" text-anchor="start">A/B</text>
+<text x="276.00" y="218.00" font-family="Arial, Helvetica, sans-serif" font-size="9.4" font-weight="normal" fill="#111827" text-anchor="start">0 hits*</text>
+<text x="352.00" y="218.00" font-family="Arial, Helvetica, sans-serif" font-size="9.4" font-weight="normal" fill="#111827" text-anchor="start">N/A</text>
+<text x="469.00" y="218.00" font-family="Arial, Helvetica, sans-serif" font-size="9.1" font-weight="normal" fill="#111827" text-anchor="start">B–O = 1.71 A cage cleavage; N(EF) -11x</text>
+<rect x="675.00" y="202.00" width="86.00" height="24.00" rx="12" fill="#E64B35" stroke="none" stroke-width="1" opacity="0.16"/>
+<text x="718.00" y="218.00" font-family="Arial, Helvetica, sans-serif" font-size="8.8" font-weight="bold" fill="#E64B35" text-anchor="middle">Falsified</text>
+<rect x="24.00" y="244.00" width="748.00" height="48.00" rx="4" fill="#F9FAFB" stroke="#E5E7EB" stroke-width="0.8"/>
+<rect x="24.00" y="244.00" width="5.00" height="48.00" rx="2" fill="#E64B35" stroke="none" stroke-width="1"/>
+<text x="36.00" y="272.00" font-family="Arial, Helvetica, sans-serif" font-size="9.6" font-weight="normal" fill="#111827" text-anchor="start">H07 / H09 (Track 0, 96 at)</text>
+<text x="219.00" y="272.00" font-family="Arial, Helvetica, sans-serif" font-size="9.4" font-weight="normal" fill="#4B5563" text-anchor="start">B-int</text>
+<text x="276.00" y="272.00" font-family="Arial, Helvetica, sans-serif" font-size="9.4" font-weight="normal" fill="#111827" text-anchor="start">0 hits</text>
+<text x="352.00" y="272.00" font-family="Arial, Helvetica, sans-serif" font-size="9.4" font-weight="normal" fill="#111827" text-anchor="start">Adh -17.8 eV</text>
+<text x="469.00" y="272.00" font-family="Arial, Helvetica, sans-serif" font-size="9.1" font-weight="normal" fill="#111827" text-anchor="start">WF 5.55–8.34 eV &gt; FeSe; -0.34 e/Cu</text>
+<rect x="675.00" y="256.00" width="86.00" height="24.00" rx="12" fill="#E64B35" stroke="none" stroke-width="1" opacity="0.16"/>
+<text x="718.00" y="272.00" font-family="Arial, Helvetica, sans-serif" font-size="8.8" font-weight="bold" fill="#E64B35" text-anchor="middle">Falsified</text>
+<rect x="24.00" y="298.00" width="748.00" height="48.00" rx="4" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="0.8"/>
+<rect x="24.00" y="298.00" width="5.00" height="48.00" rx="2" fill="#7E6148" stroke="none" stroke-width="1"/>
+<text x="36.00" y="326.00" font-family="Arial, Helvetica, sans-serif" font-size="9.6" font-weight="normal" fill="#111827" text-anchor="start">Ti4Al2NO (Track 5, 8 at)</text>
+<text x="219.00" y="326.00" font-family="Arial, Helvetica, sans-serif" font-size="9.4" font-weight="normal" fill="#4B5563" text-anchor="start">Ref</text>
+<text x="276.00" y="326.00" font-family="Arial, Helvetica, sans-serif" font-size="9.4" font-weight="normal" fill="#111827" text-anchor="start">Hit**</text>
+<text x="352.00" y="326.00" font-family="Arial, Helvetica, sans-serif" font-size="9.4" font-weight="normal" fill="#111827" text-anchor="start">+8.6</text>
+<text x="469.00" y="326.00" font-family="Arial, Helvetica, sans-serif" font-size="9.1" font-weight="normal" fill="#111827" text-anchor="start">Stable MAX metal; lam_G = 0.73 (5–15 K)</text>
+<rect x="675.00" y="310.00" width="86.00" height="24.00" rx="12" fill="#7E6148" stroke="none" stroke-width="1" opacity="0.16"/>
+<text x="718.00" y="326.00" font-family="Arial, Helvetica, sans-serif" font-size="8.8" font-weight="bold" fill="#7E6148" text-anchor="middle">Ref. Library</text>
+<rect x="24.00" y="352.00" width="748.00" height="48.00" rx="4" fill="#F9FAFB" stroke="#E5E7EB" stroke-width="0.8"/>
+<rect x="24.00" y="352.00" width="5.00" height="48.00" rx="2" fill="#E69F00" stroke="none" stroke-width="1"/>
+<text x="36.00" y="380.00" font-family="Arial, Helvetica, sans-serif" font-size="9.6" font-weight="normal" fill="#111827" text-anchor="start">La2SrAlNi2O7F2 (Track 3)</text>
+<text x="219.00" y="380.00" font-family="Arial, Helvetica, sans-serif" font-size="9.4" font-weight="normal" fill="#4B5563" text-anchor="start">B-unc</text>
+<text x="276.00" y="380.00" font-family="Arial, Helvetica, sans-serif" font-size="9.4" font-weight="normal" fill="#111827" text-anchor="start">0 hits</text>
+<text x="352.00" y="380.00" font-family="Arial, Helvetica, sans-serif" font-size="9.4" font-weight="normal" fill="#111827" text-anchor="start">+138.1</text>
+<text x="469.00" y="380.00" font-family="Arial, Helvetica, sans-serif" font-size="9.1" font-weight="normal" fill="#111827" text-anchor="start">0 GPa 180 deg AFM metal; Al-&gt;Ga +54.5%</text>
+<rect x="675.00" y="364.00" width="86.00" height="24.00" rx="12" fill="#E69F00" stroke="none" stroke-width="1" opacity="0.16"/>
+<text x="718.00" y="380.00" font-family="Arial, Helvetica, sans-serif" font-size="8.8" font-weight="bold" fill="#E69F00" text-anchor="middle">Watchlist</text>
+<rect x="24.00" y="406.00" width="748.00" height="48.00" rx="4" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="0.8"/>
+<rect x="24.00" y="406.00" width="5.00" height="48.00" rx="2" fill="#4DBBD5" stroke="none" stroke-width="1"/>
+<text x="36.00" y="434.00" font-family="Arial, Helvetica, sans-serif" font-size="9.6" font-weight="normal" fill="#111827" text-anchor="start">Li2AlO2B2-S2 (Track 1)</text>
+<text x="219.00" y="434.00" font-family="Arial, Helvetica, sans-serif" font-size="9.4" font-weight="normal" fill="#4B5563" text-anchor="start">B</text>
+<text x="276.00" y="434.00" font-family="Arial, Helvetica, sans-serif" font-size="9.4" font-weight="normal" fill="#111827" text-anchor="start">0 hits</text>
+<text x="352.00" y="434.00" font-family="Arial, Helvetica, sans-serif" font-size="9.4" font-weight="normal" fill="#111827" text-anchor="start">+177.8</text>
+<text x="469.00" y="434.00" font-family="Arial, Helvetica, sans-serif" font-size="9.1" font-weight="normal" fill="#111827" text-anchor="start">M = -257.8, A(PBEsol) = -31.3 cm^-1</text>
+<rect x="675.00" y="418.00" width="86.00" height="24.00" rx="12" fill="#4DBBD5" stroke="none" stroke-width="1" opacity="0.16"/>
+<text x="718.00" y="434.00" font-family="Arial, Helvetica, sans-serif" font-size="8.8" font-weight="bold" fill="#4DBBD5" text-anchor="middle">Tier-2 (Held)</text>
+<rect x="24.00" y="460.00" width="748.00" height="48.00" rx="4" fill="#E6F5F2" stroke="#E5E7EB" stroke-width="0.8"/>
+<rect x="24.00" y="460.00" width="5.00" height="48.00" rx="2" fill="#00A087" stroke="none" stroke-width="1"/>
+<text x="36.00" y="488.00" font-family="Arial, Helvetica, sans-serif" font-size="9.6" font-weight="bold" fill="#111827" text-anchor="start">LiMgAlO2B2-S2 (Track 1)</text>
+<text x="219.00" y="488.00" font-family="Arial, Helvetica, sans-serif" font-size="9.4" font-weight="normal" fill="#4B5563" text-anchor="start">B</text>
+<text x="276.00" y="488.00" font-family="Arial, Helvetica, sans-serif" font-size="9.4" font-weight="normal" fill="#111827" text-anchor="start">0 hits</text>
+<text x="352.00" y="488.00" font-family="Arial, Helvetica, sans-serif" font-size="9.4" font-weight="normal" fill="#111827" text-anchor="start">+134.1</text>
+<text x="469.00" y="488.00" font-family="Arial, Helvetica, sans-serif" font-size="9.1" font-weight="normal" fill="#111827" text-anchor="start">10/10 DFPT&gt;0; 3D 42.3 K; Al-&gt;Ga +94%</text>
+<rect x="675.00" y="472.00" width="86.00" height="24.00" rx="12" fill="#00A087" stroke="none" stroke-width="1" opacity="0.16"/>
+<text x="718.00" y="488.00" font-family="Arial, Helvetica, sans-serif" font-size="8.8" font-weight="bold" fill="#00A087" text-anchor="middle">Tier-3 PASS</text>
+<text x="26.00" y="535.00" font-family="Arial, Helvetica, sans-serif" font-size="8.5" font-weight="normal" fill="#4B5563" text-anchor="start">*Avoided known AlB6C6O prototype; **Ordered approximant of published Ti2Al(O,N) (Persson et al., 2011).</text>
+<text x="798.00" y="28.00" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="bold" fill="#000000" text-anchor="start">b</text>
+<text x="815.00" y="28.00" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" fill="#111827" text-anchor="start">Soft-mode-guided O1 -&gt; O3 -&gt; P3m1-S2 discovery</text>
+<text x="1012.50" y="54.00" font-family="Arial, Helvetica, sans-serif" font-size="9.8" font-weight="bold" fill="#4B5563" text-anchor="middle">Energy drop relative to O1 prototype (meV atom^-1)</text>
+<line x1="855.00" y1="85.53" x2="1170.00" y2="85.53" stroke="#E5E7EB" stroke-width="0.9"/>
+<text x="847.00" y="89.53" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" fill="#4B5563" text-anchor="end">0</text>
+<line x1="855.00" y1="132.59" x2="1170.00" y2="132.59" stroke="#E5E7EB" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="847.00" y="136.59" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" fill="#4B5563" text-anchor="end">-20</text>
+<line x1="855.00" y1="179.65" x2="1170.00" y2="179.65" stroke="#E5E7EB" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="847.00" y="183.65" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" fill="#4B5563" text-anchor="end">-40</text>
+<line x1="855.00" y1="226.71" x2="1170.00" y2="226.71" stroke="#E5E7EB" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="847.00" y="230.71" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" fill="#4B5563" text-anchor="end">-60</text>
+<line x1="855.00" y1="62.00" x2="855.00" y2="262.00" stroke="#1F2937" stroke-width="1.1"/>
+<line x1="855.00" y1="262.00" x2="1170.00" y2="262.00" stroke="#1F2937" stroke-width="1.1"/>
+<text x="897.00" y="278.00" font-family="Arial, Helvetica, sans-serif" font-size="9.4" font-weight="bold" fill="#111827" text-anchor="middle">O1 (P3m1)</text>
+<text x="1012.00" y="278.00" font-family="Arial, Helvetica, sans-serif" font-size="9.4" font-weight="bold" fill="#111827" text-anchor="middle">O3 (R3m)</text>
+<text x="1127.00" y="278.00" font-family="Arial, Helvetica, sans-serif" font-size="9.4" font-weight="bold" fill="#111827" text-anchor="middle">S2 (P3m1 #156)</text>
+<polyline points="897.00,85.53 1012.00,177.29 1127.00,236.33" fill="none" stroke="#00A087" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="897.00" cy="85.53" r="4.50" fill="#00A087" stroke="#FFFFFF" stroke-width="1.2" opacity="1.0"/>
+<circle cx="1012.00" cy="177.29" r="4.50" fill="#00A087" stroke="#FFFFFF" stroke-width="1.2" opacity="1.0"/>
+<circle cx="1127.00" cy="236.33" r="4.50" fill="#00A087" stroke="#FFFFFF" stroke-width="1.2" opacity="1.0"/>
+<text x="1123.00" y="250.33" font-family="Arial, Helvetica, sans-serif" font-size="8.8" font-weight="bold" fill="#00A087" text-anchor="end">-64.1</text>
+<polyline points="897.00,85.53 1012.00,167.65 1127.00,153.04" fill="none" stroke="#E64B35" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="897.00" cy="85.53" r="4.50" fill="#E64B35" stroke="#FFFFFF" stroke-width="1.2" opacity="1.0"/>
+<circle cx="1012.00" cy="167.65" r="4.50" fill="#E64B35" stroke="#FFFFFF" stroke-width="1.2" opacity="1.0"/>
+<circle cx="1127.00" cy="153.04" r="4.50" fill="#E64B35" stroke="#FFFFFF" stroke-width="1.2" opacity="1.0"/>
+<text x="1123.00" y="145.04" font-family="Arial, Helvetica, sans-serif" font-size="8.8" font-weight="bold" fill="#E64B35" text-anchor="end">-28.7</text>
+<polyline points="897.00,85.53 1012.00,186.24 1127.00,132.47" fill="none" stroke="#8491B4" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="897.00" cy="85.53" r="4.50" fill="#8491B4" stroke="#FFFFFF" stroke-width="1.2" opacity="1.0"/>
+<circle cx="1012.00" cy="186.24" r="4.50" fill="#8491B4" stroke="#FFFFFF" stroke-width="1.2" opacity="1.0"/>
+<circle cx="1127.00" cy="132.47" r="4.50" fill="#8491B4" stroke="#FFFFFF" stroke-width="1.2" opacity="1.0"/>
+<text x="1123.00" y="124.47" font-family="Arial, Helvetica, sans-serif" font-size="8.8" font-weight="bold" fill="#8491B4" text-anchor="end">-19.9</text>
+<line x1="865.00" y1="218.00" x2="883.00" y2="218.00" stroke="#00A087" stroke-width="2.4"/>
+<text x="888.00" y="222.00" font-family="Arial, Helvetica, sans-serif" font-size="8.8" font-weight="normal" fill="#111827" text-anchor="start">LiMgAlO2B2 (Tier-3)</text>
+<line x1="865.00" y1="234.00" x2="883.00" y2="234.00" stroke="#E64B35" stroke-width="2.4"/>
+<text x="888.00" y="238.00" font-family="Arial, Helvetica, sans-serif" font-size="8.8" font-weight="normal" fill="#111827" text-anchor="start">Li2AlO2B2 (Tier-2)</text>
+<line x1="865.00" y1="250.00" x2="883.00" y2="250.00" stroke="#8491B4" stroke-width="2.4"/>
+<text x="888.00" y="254.00" font-family="Arial, Helvetica, sans-serif" font-size="8.8" font-weight="normal" fill="#111827" text-anchor="start">NaMgAlO2B2 (Tier-1)</text>
+<text x="1012.50" y="316.00" font-family="Arial, Helvetica, sans-serif" font-size="9.8" font-weight="bold" fill="#4B5563" text-anchor="middle">Lowest Gamma optical phonon after crystal ASR (cm^-1)</text>
+<rect x="855.00" y="434.00" width="315.00" height="80.00" rx="0" fill="#FCECE9" stroke="none" stroke-width="1" opacity="0.7"/>
+<text x="863.00" y="504.40" font-family="Arial, Helvetica, sans-serif" font-size="8.5" font-weight="normal" fill="#E64B35" text-anchor="start" font-style="italic">Dynamically unstable (shear saddle)</text>
+<line x1="855.00" y1="498.00" x2="1170.00" y2="498.00" stroke="#E5E7EB" stroke-width="0.8"/>
+<text x="847.00" y="502.00" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" fill="#4B5563" text-anchor="end">-80</text>
+<line x1="855.00" y1="466.00" x2="1170.00" y2="466.00" stroke="#E5E7EB" stroke-width="0.8"/>
+<text x="847.00" y="470.00" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" fill="#4B5563" text-anchor="end">-40</text>
+<line x1="855.00" y1="434.00" x2="1170.00" y2="434.00" stroke="#1F2937" stroke-width="1.1" stroke-dasharray="4,3"/>
+<text x="847.00" y="438.00" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" fill="#4B5563" text-anchor="end">0</text>
+<line x1="855.00" y1="402.00" x2="1170.00" y2="402.00" stroke="#E5E7EB" stroke-width="0.8"/>
+<text x="847.00" y="406.00" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" fill="#4B5563" text-anchor="end">40</text>
+<line x1="855.00" y1="370.00" x2="1170.00" y2="370.00" stroke="#E5E7EB" stroke-width="0.8"/>
+<text x="847.00" y="374.00" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" fill="#4B5563" text-anchor="end">80</text>
+<line x1="855.00" y1="338.00" x2="1170.00" y2="338.00" stroke="#E5E7EB" stroke-width="0.8"/>
+<text x="847.00" y="342.00" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" fill="#4B5563" text-anchor="end">120</text>
+<line x1="855.00" y1="326.00" x2="855.00" y2="514.00" stroke="#1F2937" stroke-width="1.1"/>
+<line x1="855.00" y1="514.00" x2="1170.00" y2="514.00" stroke="#1F2937" stroke-width="1.1"/>
+<polyline points="897.00,496.24 1012.00,500.64 1127.00,343.07" fill="none" stroke="#00A087" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="897.00" cy="496.24" r="4.50" fill="#00A087" stroke="#FFFFFF" stroke-width="1.2" opacity="1.0"/>
+<circle cx="1012.00" cy="500.64" r="4.50" fill="#00A087" stroke="#FFFFFF" stroke-width="1.2" opacity="1.0"/>
+<circle cx="1127.00" cy="343.07" r="4.50" fill="#00A087" stroke="#FFFFFF" stroke-width="1.2" opacity="1.0"/>
+<polyline points="897.00,488.32 1012.00,492.80 1127.00,351.31" fill="none" stroke="#E64B35" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="897.00" cy="488.32" r="4.50" fill="#E64B35" stroke="#FFFFFF" stroke-width="1.2" opacity="1.0"/>
+<circle cx="1012.00" cy="492.80" r="4.50" fill="#E64B35" stroke="#FFFFFF" stroke-width="1.2" opacity="1.0"/>
+<circle cx="1127.00" cy="351.31" r="4.50" fill="#E64B35" stroke="#FFFFFF" stroke-width="1.2" opacity="1.0"/>
+<polyline points="897.00,489.92 1012.00,497.20 1127.00,359.19" fill="none" stroke="#8491B4" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="897.00" cy="489.92" r="4.50" fill="#8491B4" stroke="#FFFFFF" stroke-width="1.2" opacity="1.0"/>
+<circle cx="1012.00" cy="497.20" r="4.50" fill="#8491B4" stroke="#FFFFFF" stroke-width="1.2" opacity="1.0"/>
+<circle cx="1127.00" cy="359.19" r="4.50" fill="#8491B4" stroke="#FFFFFF" stroke-width="1.2" opacity="1.0"/>
+<text x="1127.00" y="335.07" font-family="Arial, Helvetica, sans-serif" font-size="8.8" font-weight="bold" fill="#00A087" text-anchor="middle">+113.7</text>
+<text x="1105.00" y="363.31" font-family="Arial, Helvetica, sans-serif" font-size="8.5" font-weight="normal" fill="#E64B35" text-anchor="end">+103.4</text>
+<text x="1133.00" y="371.19" font-family="Arial, Helvetica, sans-serif" font-size="8.5" font-weight="normal" fill="#8491B4" text-anchor="start">+93.5</text>
+<text x="897.00" y="530.00" font-family="Arial, Helvetica, sans-serif" font-size="9.4" font-weight="bold" fill="#111827" text-anchor="middle">O1 (P3m1)</text>
+<text x="1012.00" y="530.00" font-family="Arial, Helvetica, sans-serif" font-size="9.4" font-weight="bold" fill="#111827" text-anchor="middle">O3 (R3m)</text>
+<text x="1127.00" y="530.00" font-family="Arial, Helvetica, sans-serif" font-size="9.4" font-weight="bold" fill="#111827" text-anchor="middle">S2 (P3m1 #156)</text>
+</svg>

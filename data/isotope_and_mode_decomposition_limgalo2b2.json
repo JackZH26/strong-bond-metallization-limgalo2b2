@@ -1,0 +1,33 @@
+{
+  "q_star_weights_3x3x2": [
+    1,
+    1,
+    6,
+    6,
+    2,
+    2
+  ],
+  "q_min_freqs_cm1_3x3x2": {
+    "q1": 112.91,
+    "q2": 62.97,
+    "q3": 156.95,
+    "q4": 156.21,
+    "q5": 236.36,
+    "q6": 235.09
+  },
+  "total_lambda_3x3x2_sigma0015": 0.8021,
+  "element_lambda_shares": {
+    "B": 0.6732,
+    "Li": 0.2014,
+    "O": 0.0699,
+    "Mg": 0.0387,
+    "Al": 0.0168
+  },
+  "predicted_partial_isotope_exponents_alpha": {
+    "B": 0.256,
+    "Li": 0.077,
+    "O": 0.027,
+    "Mg": 0.015,
+    "Al": 0.006
+  }
+}

@@ -1,0 +1,12 @@
+Direct single-q DFPT LiMgAlO2B2_S2_M_pbe
+&INPUTPH
+ prefix='LiMgAlO2B2_S2',
+ outdir='./scratch',
+ fildyn='LiMgAlO2B2_S2.dynQ',
+ ldisp=.false.,
+ trans=.true.,
+ tr2_ph=1.0d-12,
+ alpha_mix(1)=0.5,
+ max_seconds=2400,
+/
+0.50000000 0.28867513 0.00000000

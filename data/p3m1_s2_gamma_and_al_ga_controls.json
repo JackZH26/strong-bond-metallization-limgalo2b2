@@ -1,0 +1,2682 @@
+{
+  "started_utc": "2026-12-02T11:44:15.770916+00:00",
+  "candidates": {
+    "LiMgAlO2B2_S2": {
+      "tag": "LiMgAlO2B2_S2",
+      "status": "completed_accepted",
+      "nat": 7,
+      "composition": {
+        "Al": 1,
+        "O": 2,
+        "Li": 1,
+        "B": 2,
+        "Mg": 1
+      },
+      "bonding": {
+        "spacegroup": "P3m1 (156)",
+        "volume_A3": 65.819,
+        "cellpar": [
+          2.9831,
+          2.9831,
+          8.5408,
+          90.0,
+          90.0,
+          120.0
+        ],
+        "min_bonds_A": {
+          "Al-B": 4.2461,
+          "Al-Li": 3.2685,
+          "Al-Mg": 3.1759,
+          "Al-O": 1.9026,
+          "B-B": 1.7224,
+          "B-Li": 2.2507,
+          "B-Mg": 2.3687,
+          "B-O": 3.1376,
+          "Li-Mg": 3.0944,
+          "Li-O": 1.9694,
+          "Mg-O": 2.2787,
+          "O-O": 2.6279
+        },
+        "B2_honeycomb_intact": true
+      },
+      "vc_wall_s": 131.1256,
+      "cold_wall_s": 25.3273,
+      "bfgs_converged": true,
+      "F_cell_Ha": -92.09664698563644,
+      "F_per_atom_eV": -358.01106,
+      "dE_S2_minus_O1_meV_per_atom": -64.09,
+      "max_force_eV_A": 0.005511944971883167,
+      "max_abs_stress_GPa": null,
+      "dos": {
+        "fermi_energy_eV": 8.9533,
+        "nspin": 1,
+        "N_EF_per_cell": 0.4466,
+        "N_EF_per_atom": 0.06381,
+        "fermi_crossing_bands": [
+          12,
+          13,
+          14
+        ]
+      },
+      "hull": {
+        "E_hull_meV_per_atom": 111.38,
+        "decomp": {
+          "ref_LiAlO2_a_cold": 1.0,
+          "ref_MgB2_cold": 1.0
+        }
+      },
+      "ph_gamma": {
+        "n_modes": 21,
+        "freqs_cm1": [
+          14.06,
+          41.21,
+          41.21,
+          111.45,
+          111.45,
+          211.88,
+          211.88,
+          284.09,
+          293.42,
+          293.42,
+          423.92,
+          457.21,
+          457.21,
+          471.27,
+          484.94,
+          484.94,
+          489.79,
+          489.79,
+          600.86,
+          638.51,
+          741.33
+        ],
+        "acoustic_modes": [
+          1,
+          2,
+          3
+        ],
+        "lowest6_com_align": [
+          {
+            "mode": 1,
+            "freq_cm1": 14.06,
+            "com_align": 1.0
+          },
+          {
+            "mode": 2,
+            "freq_cm1": 41.21,
+            "com_align": 1.0
+          },
+          {
+            "mode": 3,
+            "freq_cm1": 41.21,
+            "com_align": 1.0
+          },
+          {
+            "mode": 4,
+            "freq_cm1": 111.45,
+            "com_align": 0.041
+          },
+          {
+            "mode": 5,
+            "freq_cm1": 111.45,
+            "com_align": 0.041
+          },
+          {
+            "mode": 6,
+            "freq_cm1": 211.88,
+            "com_align": 0.014
+          }
+        ],
+        "min_optical_cm1": 111.45,
+        "max_freq_cm1": 741.33,
+        "imaginary_optical_modes": [],
+        "dynamically_stable_at_gamma": true,
+        "elph_by_sigma_Ry": {
+          "0.005": {
+            "dos_states_spin_Ry_cell": 16.36,
+            "sum_opt_lambda_pos": 14.7974,
+            "gamma_omega_log_K": 647.1,
+            "top_modes": [
+              {
+                "mode": 17,
+                "freq_cm1": 489.8,
+                "lambda": 6.6117,
+                "gamma_GHz": 22270.9
+              },
+              {
+                "mode": 18,
+                "freq_cm1": 489.8,
+                "lambda": 6.6117,
+                "gamma_GHz": 22270.9
+              },
+              {
+                "mode": 4,
+                "freq_cm1": 111.4,
+                "lambda": 0.3177,
+                "gamma_GHz": 55.4
+              },
+              {
+                "mode": 5,
+                "freq_cm1": 111.4,
+                "lambda": 0.3177,
+                "gamma_GHz": 55.4
+              },
+              {
+                "mode": 11,
+                "freq_cm1": 423.9,
+                "lambda": 0.2726,
+                "gamma_GHz": 687.7
+              },
+              {
+                "mode": 6,
+                "freq_cm1": 211.9,
+                "lambda": 0.1414,
+                "gamma_GHz": 89.1
+              }
+            ]
+          },
+          "0.010": {
+            "dos_states_spin_Ry_cell": 9.2072,
+            "sum_opt_lambda_pos": 9.6565,
+            "gamma_omega_log_K": 659.0,
+            "top_modes": [
+              {
+                "mode": 17,
+                "freq_cm1": 489.8,
+                "lambda": 4.296,
+                "gamma_GHz": 8143.9
+              },
+              {
+                "mode": 18,
+                "freq_cm1": 489.8,
+                "lambda": 4.296,
+                "gamma_GHz": 8143.9
+              },
+              {
+                "mode": 11,
+                "freq_cm1": 423.9,
+                "lambda": 0.2798,
+                "gamma_GHz": 397.4
+              },
+              {
+                "mode": 4,
+                "freq_cm1": 111.4,
+                "lambda": 0.1577,
+                "gamma_GHz": 15.5
+              },
+              {
+                "mode": 5,
+                "freq_cm1": 111.4,
+                "lambda": 0.1577,
+                "gamma_GHz": 15.5
+              },
+              {
+                "mode": 19,
+                "freq_cm1": 600.9,
+                "lambda": 0.148,
+                "gamma_GHz": 422.3
+              }
+            ]
+          },
+          "0.015": {
+            "dos_states_spin_Ry_cell": 6.8409,
+            "sum_opt_lambda_pos": 9.3258,
+            "gamma_omega_log_K": 667.7,
+            "top_modes": [
+              {
+                "mode": 17,
+                "freq_cm1": 489.8,
+                "lambda": 4.2396,
+                "gamma_GHz": 5971.4
+              },
+              {
+                "mode": 18,
+                "freq_cm1": 489.8,
+                "lambda": 4.2396,
+                "gamma_GHz": 5971.4
+              },
+              {
+                "mode": 11,
+                "freq_cm1": 423.9,
+                "lambda": 0.2201,
+                "gamma_GHz": 232.2
+              },
+              {
+                "mode": 4,
+                "freq_cm1": 111.4,
+                "lambda": 0.121,
+                "gamma_GHz": 8.8
+              },
+              {
+                "mode": 5,
+                "freq_cm1": 111.4,
+                "lambda": 0.121,
+                "gamma_GHz": 8.8
+              },
+              {
+                "mode": 19,
+                "freq_cm1": 600.9,
+                "lambda": 0.1131,
+                "gamma_GHz": 239.8
+              }
+            ]
+          },
+          "0.020": {
+            "dos_states_spin_Ry_cell": 5.977,
+            "sum_opt_lambda_pos": 8.5105,
+            "gamma_omega_log_K": 670.9,
+            "top_modes": [
+              {
+                "mode": 17,
+                "freq_cm1": 489.8,
+                "lambda": 3.9051,
+                "gamma_GHz": 4805.7
+              },
+              {
+                "mode": 18,
+                "freq_cm1": 489.8,
+                "lambda": 3.9051,
+                "gamma_GHz": 4805.7
+              },
+              {
+                "mode": 11,
+                "freq_cm1": 423.9,
+                "lambda": 0.1776,
+                "gamma_GHz": 163.7
+              },
+              {
+                "mode": 4,
+                "freq_cm1": 111.4,
+                "lambda": 0.1002,
+                "gamma_GHz": 6.4
+              },
+              {
+                "mode": 5,
+                "freq_cm1": 111.4,
+                "lambda": 0.1002,
+                "gamma_GHz": 6.4
+              },
+              {
+                "mode": 19,
+                "freq_cm1": 600.9,
+                "lambda": 0.0878,
+                "gamma_GHz": 162.5
+              }
+            ]
+          },
+          "0.025": {
+            "dos_states_spin_Ry_cell": 5.2835,
+            "sum_opt_lambda_pos": 7.5951,
+            "gamma_omega_log_K": 671.7,
+            "top_modes": [
+              {
+                "mode": 17,
+                "freq_cm1": 489.8,
+                "lambda": 3.4916,
+                "gamma_GHz": 3798.3
+              },
+              {
+                "mode": 18,
+                "freq_cm1": 489.8,
+                "lambda": 3.4916,
+                "gamma_GHz": 3798.3
+              },
+              {
+                "mode": 11,
+                "freq_cm1": 423.9,
+                "lambda": 0.1545,
+                "gamma_GHz": 125.9
+              },
+              {
+                "mode": 4,
+                "freq_cm1": 111.4,
+                "lambda": 0.0871,
+                "gamma_GHz": 4.9
+              },
+              {
+                "mode": 5,
+                "freq_cm1": 111.4,
+                "lambda": 0.0871,
+                "gamma_GHz": 4.9
+              },
+              {
+                "mode": 19,
+                "freq_cm1": 600.9,
+                "lambda": 0.0754,
+                "gamma_GHz": 123.4
+              }
+            ]
+          }
+        },
+        "status": "completed_accepted",
+        "wall_s": 423.5021,
+        "asr_crystal_freqs_cm1": [
+          0.0,
+          0.0,
+          0.0,
+          113.66,
+          113.66,
+          211.97,
+          211.97,
+          284.09,
+          290.6,
+          290.6,
+          423.92,
+          457.09,
+          457.09,
+          470.88,
+          484.49,
+          484.49,
+          489.78,
+          489.78,
+          600.42,
+          638.43,
+          741.33
+        ],
+        "asr_crystal_imaginary_modes": [],
+        "asr_crystal_min_optical_cm1": 113.66,
+        "asr_crystal_dynamically_stable": true
+      },
+      "cold_dir": "results/t386-s2-LiMgAlO2B2_S2_cold",
+      "cold_prefix": "t386_s2_LiMgAlO2B2_S2_cold",
+      "relaxed_cell": [
+        [
+          2.983057797,
+          0.0,
+          0.0
+        ],
+        [
+          -1.491528899,
+          2.583403834,
+          0.0
+        ],
+        [
+          -0.0,
+          0.0,
+          8.54075246
+        ]
+      ],
+      "relaxed_positions": [
+        [
+          1.4915288987,
+          0.8611346112,
+          8.4954059215
+        ],
+        [
+          0.0,
+          0.0,
+          7.6868724701
+        ],
+        [
+          0.0,
+          1.7222692224,
+          1.1309704997
+        ],
+        [
+          0.0,
+          0.0,
+          5.7174539713
+        ],
+        [
+          0.0,
+          1.7222692224,
+          4.268558097
+        ],
+        [
+          1.4915288987,
+          0.8611346112,
+          4.2492561326
+        ],
+        [
+          0.0,
+          0.0,
+          2.6230335018
+        ]
+      ],
+      "relaxed_symbols": [
+        "Al",
+        "O",
+        "O",
+        "Li",
+        "B",
+        "B",
+        "Mg"
+      ],
+      "nspin2_fm": {
+        "status": "completed_accepted",
+        "dF_minus_nm_meV_at": 0.021,
+        "total_mag_muB": 2.736540661944278e-05,
+        "absolute_mag_muB": 0.0001035531616605648
+      }
+    },
+    "Li2AlO2B2_S2": {
+      "tag": "Li2AlO2B2_S2",
+      "status": "completed_accepted",
+      "nat": 7,
+      "composition": {
+        "Al": 1,
+        "O": 2,
+        "Li": 2,
+        "B": 2
+      },
+      "bonding": {
+        "spacegroup": "P3m1 (156)",
+        "volume_A3": 63.63,
+        "cellpar": [
+          2.8983,
+          2.8983,
+          8.7464,
+          90.0,
+          90.0,
+          120.0
+        ],
+        "min_bonds_A": {
+          "Al-B": 4.3018,
+          "Al-Li": 2.8536,
+          "Al-O": 1.9116,
+          "B-B": 1.6734,
+          "B-Li": 2.375,
+          "B-O": 3.2127,
+          "Li-Li": 3.6758,
+          "Li-O": 1.8349,
+          "O-O": 2.6168
+        },
+        "B2_honeycomb_intact": true
+      },
+      "vc_wall_s": 231.9587,
+      "cold_wall_s": 25.3336,
+      "bfgs_converged": true,
+      "F_cell_Ha": -82.52037368040635,
+      "F_per_atom_eV": -320.78482,
+      "dE_S2_minus_O1_meV_per_atom": -28.69,
+      "max_force_eV_A": 0.014674521203943656,
+      "max_abs_stress_GPa": null,
+      "dos": {
+        "fermi_energy_eV": 5.8153,
+        "nspin": 1,
+        "N_EF_per_cell": 0.4999,
+        "N_EF_per_atom": 0.07142,
+        "fermi_crossing_bands": [
+          13,
+          14
+        ]
+      },
+      "hull": {
+        "E_hull_meV_per_atom": 118.59,
+        "decomp": {
+          "ref_LiAlO2_a_cold": 1.0,
+          "ref_LiB_cold": 0.5,
+          "ref_alphaB12_cold": 0.08333
+        }
+      },
+      "ph_gamma": {
+        "n_modes": 21,
+        "freqs_cm1": [
+          37.07,
+          82.95,
+          82.95,
+          97.73,
+          97.73,
+          258.11,
+          303.96,
+          303.96,
+          331.64,
+          331.64,
+          339.89,
+          339.89,
+          451.37,
+          452.79,
+          452.79,
+          516.67,
+          607.34,
+          673.41,
+          673.41,
+          685.99,
+          724.95
+        ],
+        "acoustic_modes": [
+          1,
+          2,
+          3
+        ],
+        "lowest6_com_align": [
+          {
+            "mode": 1,
+            "freq_cm1": 37.07,
+            "com_align": 1.0
+          },
+          {
+            "mode": 2,
+            "freq_cm1": 82.95,
+            "com_align": 1.0
+          },
+          {
+            "mode": 3,
+            "freq_cm1": 82.95,
+            "com_align": 1.0
+          },
+          {
+            "mode": 4,
+            "freq_cm1": 97.73,
+            "com_align": 0.171
+          },
+          {
+            "mode": 5,
+            "freq_cm1": 97.73,
+            "com_align": 0.171
+          },
+          {
+            "mode": 6,
+            "freq_cm1": 258.11,
+            "com_align": 0.255
+          }
+        ],
+        "min_optical_cm1": 97.73,
+        "max_freq_cm1": 724.95,
+        "imaginary_optical_modes": [],
+        "dynamically_stable_at_gamma": true,
+        "elph_by_sigma_Ry": {
+          "0.005": {
+            "dos_states_spin_Ry_cell": 5.6088,
+            "sum_opt_lambda_pos": 15.6949,
+            "gamma_omega_log_K": 966.8,
+            "top_modes": [
+              {
+                "mode": 18,
+                "freq_cm1": 673.4,
+                "lambda": 7.8032,
+                "gamma_GHz": 17033.9
+              },
+              {
+                "mode": 19,
+                "freq_cm1": 673.4,
+                "lambda": 7.8032,
+                "gamma_GHz": 17033.9
+              },
+              {
+                "mode": 16,
+                "freq_cm1": 516.7,
+                "lambda": 0.0212,
+                "gamma_GHz": 27.2
+              },
+              {
+                "mode": 13,
+                "freq_cm1": 451.4,
+                "lambda": 0.0211,
+                "gamma_GHz": 20.7
+              },
+              {
+                "mode": 21,
+                "freq_cm1": 725.0,
+                "lambda": 0.0196,
+                "gamma_GHz": 49.7
+              },
+              {
+                "mode": 20,
+                "freq_cm1": 686.0,
+                "lambda": 0.0105,
+                "gamma_GHz": 23.8
+              }
+            ]
+          },
+          "0.010": {
+            "dos_states_spin_Ry_cell": 4.9101,
+            "sum_opt_lambda_pos": 7.5219,
+            "gamma_omega_log_K": 964.2,
+            "top_modes": [
+              {
+                "mode": 18,
+                "freq_cm1": 673.4,
+                "lambda": 3.726,
+                "gamma_GHz": 7120.5
+              },
+              {
+                "mode": 19,
+                "freq_cm1": 673.4,
+                "lambda": 3.726,
+                "gamma_GHz": 7120.5
+              },
+              {
+                "mode": 16,
+                "freq_cm1": 516.7,
+                "lambda": 0.0146,
+                "gamma_GHz": 16.4
+              },
+              {
+                "mode": 13,
+                "freq_cm1": 451.4,
+                "lambda": 0.0129,
+                "gamma_GHz": 11.0
+              },
+              {
+                "mode": 21,
+                "freq_cm1": 725.0,
+                "lambda": 0.0122,
+                "gamma_GHz": 27.1
+              },
+              {
+                "mode": 20,
+                "freq_cm1": 686.0,
+                "lambda": 0.0065,
+                "gamma_GHz": 12.9
+              }
+            ]
+          },
+          "0.015": {
+            "dos_states_spin_Ry_cell": 6.6568,
+            "sum_opt_lambda_pos": 3.7441,
+            "gamma_omega_log_K": 956.5,
+            "top_modes": [
+              {
+                "mode": 18,
+                "freq_cm1": 673.4,
+                "lambda": 1.8395,
+                "gamma_GHz": 4765.8
+              },
+              {
+                "mode": 19,
+                "freq_cm1": 673.4,
+                "lambda": 1.8395,
+                "gamma_GHz": 4765.8
+              },
+              {
+                "mode": 16,
+                "freq_cm1": 516.7,
+                "lambda": 0.013,
+                "gamma_GHz": 19.8
+              },
+              {
+                "mode": 21,
+                "freq_cm1": 725.0,
+                "lambda": 0.0087,
+                "gamma_GHz": 26.2
+              },
+              {
+                "mode": 4,
+                "freq_cm1": 97.7,
+                "lambda": 0.0086,
+                "gamma_GHz": 0.5
+              },
+              {
+                "mode": 5,
+                "freq_cm1": 97.7,
+                "lambda": 0.0086,
+                "gamma_GHz": 0.5
+              }
+            ]
+          },
+          "0.020": {
+            "dos_states_spin_Ry_cell": 7.8564,
+            "sum_opt_lambda_pos": 2.3719,
+            "gamma_omega_log_K": 949.4,
+            "top_modes": [
+              {
+                "mode": 18,
+                "freq_cm1": 673.4,
+                "lambda": 1.1572,
+                "gamma_GHz": 3538.3
+              },
+              {
+                "mode": 19,
+                "freq_cm1": 673.4,
+                "lambda": 1.1572,
+                "gamma_GHz": 3538.3
+              },
+              {
+                "mode": 16,
+                "freq_cm1": 516.7,
+                "lambda": 0.0118,
+                "gamma_GHz": 21.2
+              },
+              {
+                "mode": 4,
+                "freq_cm1": 97.7,
+                "lambda": 0.0094,
+                "gamma_GHz": 0.6
+              },
+              {
+                "mode": 5,
+                "freq_cm1": 97.7,
+                "lambda": 0.0094,
+                "gamma_GHz": 0.6
+              },
+              {
+                "mode": 21,
+                "freq_cm1": 725.0,
+                "lambda": 0.0069,
+                "gamma_GHz": 24.6
+              }
+            ]
+          },
+          "0.025": {
+            "dos_states_spin_Ry_cell": 8.0863,
+            "sum_opt_lambda_pos": 1.7859,
+            "gamma_omega_log_K": 944.9,
+            "top_modes": [
+              {
+                "mode": 18,
+                "freq_cm1": 673.4,
+                "lambda": 0.8674,
+                "gamma_GHz": 2729.8
+              },
+              {
+                "mode": 19,
+                "freq_cm1": 673.4,
+                "lambda": 0.8674,
+                "gamma_GHz": 2729.8
+              },
+              {
+                "mode": 16,
+                "freq_cm1": 516.7,
+                "lambda": 0.0106,
+                "gamma_GHz": 19.7
+              },
+              {
+                "mode": 4,
+                "freq_cm1": 97.7,
+                "lambda": 0.009,
+                "gamma_GHz": 0.6
+              },
+              {
+                "mode": 5,
+                "freq_cm1": 97.7,
+                "lambda": 0.009,
+                "gamma_GHz": 0.6
+              },
+              {
+                "mode": 21,
+                "freq_cm1": 725.0,
+                "lambda": 0.0059,
+                "gamma_GHz": 21.4
+              }
+            ]
+          }
+        },
+        "status": "completed_accepted",
+        "wall_s": 378.1862,
+        "asr_crystal_freqs_cm1": [
+          -0.0,
+          -0.0,
+          -0.0,
+          103.36,
+          103.36,
+          259.16,
+          295.98,
+          295.98,
+          330.1,
+          330.1,
+          339.36,
+          339.36,
+          450.07,
+          452.42,
+          452.42,
+          516.44,
+          607.34,
+          673.41,
+          673.41,
+          685.34,
+          724.94
+        ],
+        "asr_crystal_imaginary_modes": [],
+        "asr_crystal_min_optical_cm1": 103.36,
+        "asr_crystal_dynamically_stable": true
+      },
+      "cold_dir": "results/t386-s2-Li2AlO2B2_S2_cold",
+      "cold_prefix": "t386_s2_Li2AlO2B2_S2_cold",
+      "relaxed_cell": [
+        [
+          2.898347823,
+          -0.0,
+          -0.0
+        ],
+        [
+          -1.449173912,
+          2.510042844,
+          -0.0
+        ],
+        [
+          0.0,
+          0.0,
+          8.746376282
+        ]
+      ],
+      "relaxed_positions": [
+        [
+          1.4491739116,
+          0.8366809479,
+          8.8088659388
+        ],
+        [
+          0.0,
+          0.0,
+          7.8846077878
+        ],
+        [
+          0.0,
+          1.6733618959,
+          1.1500630647
+        ],
+        [
+          0.0,
+          0.0,
+          6.0497008471
+        ],
+        [
+          0.0,
+          1.6733618959,
+          4.3627703831
+        ],
+        [
+          1.4491739116,
+          0.8366809479,
+          4.3643161332
+        ],
+        [
+          0.0,
+          0.0,
+          2.3739273492
+        ]
+      ],
+      "relaxed_symbols": [
+        "Al",
+        "O",
+        "O",
+        "Li",
+        "B",
+        "B",
+        "Li"
+      ],
+      "nspin2_fm": {
+        "status": "completed_accepted",
+        "dF_minus_nm_meV_at": 0.016,
+        "total_mag_muB": 1.162571868149205e-05,
+        "absolute_mag_muB": 3.133934242247101e-05
+      }
+    },
+    "NaMgAlO2B2_S2": {
+      "tag": "NaMgAlO2B2_S2",
+      "status": "completed_accepted",
+      "nat": 7,
+      "composition": {
+        "Al": 1,
+        "O": 2,
+        "Na": 1,
+        "B": 2,
+        "Mg": 1
+      },
+      "bonding": {
+        "spacegroup": "P3m1 (156)",
+        "volume_A3": 74.03,
+        "cellpar": [
+          3.0123,
+          3.0123,
+          9.4207,
+          90.0,
+          90.0,
+          120.0
+        ],
+        "min_bonds_A": {
+          "Al-B": 4.274,
+          "Al-Mg": 3.1833,
+          "Al-Na": 3.5918,
+          "Al-O": 1.9252,
+          "B-B": 1.7393,
+          "B-Mg": 2.3684,
+          "B-Na": 2.6383,
+          "B-O": 3.1402,
+          "Mg-Na": 3.6118,
+          "Mg-O": 2.3047,
+          "Na-O": 2.3169,
+          "O-O": 2.6351
+        },
+        "B2_honeycomb_intact": true
+      },
+      "vc_wall_s": 327.6898,
+      "cold_wall_s": 30.3604,
+      "bfgs_converged": true,
+      "F_cell_Ha": -132.4902369742285,
+      "F_per_atom_eV": -515.03472,
+      "dE_S2_minus_O1_meV_per_atom": -19.95,
+      "max_force_eV_A": 0.011093253129251296,
+      "max_abs_stress_GPa": null,
+      "dos": {
+        "fermi_energy_eV": 8.8269,
+        "nspin": 1,
+        "N_EF_per_cell": 0.3064,
+        "N_EF_per_atom": 0.04377,
+        "fermi_crossing_bands": [
+          16,
+          17
+        ]
+      },
+      "hull": {
+        "E_hull_meV_per_atom": 161.34,
+        "decomp": {
+          "ref_MgB2_cold": 1.0,
+          "ref_NaAlO2": 1.0
+        }
+      },
+      "ph_gamma": {
+        "n_modes": 21,
+        "freqs_cm1": [
+          42.24,
+          51.84,
+          51.84,
+          93.42,
+          93.42,
+          185.84,
+          185.84,
+          205.77,
+          205.77,
+          250.44,
+          298.55,
+          341.34,
+          341.34,
+          429.56,
+          443.3,
+          443.3,
+          526.66,
+          543.99,
+          543.99,
+          606.32,
+          729.59
+        ],
+        "acoustic_modes": [
+          1,
+          2,
+          3
+        ],
+        "lowest6_com_align": [
+          {
+            "mode": 1,
+            "freq_cm1": 42.24,
+            "com_align": 1.0
+          },
+          {
+            "mode": 2,
+            "freq_cm1": 51.84,
+            "com_align": 1.0
+          },
+          {
+            "mode": 3,
+            "freq_cm1": 51.84,
+            "com_align": 1.0
+          },
+          {
+            "mode": 4,
+            "freq_cm1": 93.42,
+            "com_align": 0.083
+          },
+          {
+            "mode": 5,
+            "freq_cm1": 93.42,
+            "com_align": 0.083
+          },
+          {
+            "mode": 6,
+            "freq_cm1": 185.84,
+            "com_align": 0.075
+          }
+        ],
+        "min_optical_cm1": 93.42,
+        "max_freq_cm1": 729.59,
+        "imaginary_optical_modes": [],
+        "dynamically_stable_at_gamma": true,
+        "elph_by_sigma_Ry": {
+          "0.005": {
+            "dos_states_spin_Ry_cell": 8.146,
+            "sum_opt_lambda_pos": 22.5599,
+            "gamma_omega_log_K": 748.9,
+            "top_modes": [
+              {
+                "mode": 18,
+                "freq_cm1": 544.0,
+                "lambda": 10.236,
+                "gamma_GHz": 21177.2
+              },
+              {
+                "mode": 19,
+                "freq_cm1": 544.0,
+                "lambda": 10.236,
+                "gamma_GHz": 21177.2
+              },
+              {
+                "mode": 11,
+                "freq_cm1": 298.6,
+                "lambda": 1.0891,
+                "gamma_GHz": 678.7
+              },
+              {
+                "mode": 14,
+                "freq_cm1": 429.6,
+                "lambda": 0.7137,
+                "gamma_GHz": 920.8
+              },
+              {
+                "mode": 17,
+                "freq_cm1": 526.7,
+                "lambda": 0.1005,
+                "gamma_GHz": 194.9
+              },
+              {
+                "mode": 10,
+                "freq_cm1": 250.4,
+                "lambda": 0.0917,
+                "gamma_GHz": 40.2
+              }
+            ]
+          },
+          "0.010": {
+            "dos_states_spin_Ry_cell": 5.1219,
+            "sum_opt_lambda_pos": 10.9596,
+            "gamma_omega_log_K": 743.6,
+            "top_modes": [
+              {
+                "mode": 18,
+                "freq_cm1": 544.0,
+                "lambda": 4.8975,
+                "gamma_GHz": 6370.9
+              },
+              {
+                "mode": 19,
+                "freq_cm1": 544.0,
+                "lambda": 4.8975,
+                "gamma_GHz": 6370.9
+              },
+              {
+                "mode": 11,
+                "freq_cm1": 298.6,
+                "lambda": 0.6166,
+                "gamma_GHz": 241.6
+              },
+              {
+                "mode": 14,
+                "freq_cm1": 429.6,
+                "lambda": 0.3874,
+                "gamma_GHz": 314.2
+              },
+              {
+                "mode": 10,
+                "freq_cm1": 250.4,
+                "lambda": 0.0546,
+                "gamma_GHz": 15.1
+              },
+              {
+                "mode": 17,
+                "freq_cm1": 526.7,
+                "lambda": 0.0541,
+                "gamma_GHz": 66.0
+              }
+            ]
+          },
+          "0.015": {
+            "dos_states_spin_Ry_cell": 3.5218,
+            "sum_opt_lambda_pos": 10.7339,
+            "gamma_omega_log_K": 748.9,
+            "top_modes": [
+              {
+                "mode": 18,
+                "freq_cm1": 544.0,
+                "lambda": 4.8839,
+                "gamma_GHz": 4368.4
+              },
+              {
+                "mode": 19,
+                "freq_cm1": 544.0,
+                "lambda": 4.8839,
+                "gamma_GHz": 4368.4
+              },
+              {
+                "mode": 11,
+                "freq_cm1": 298.6,
+                "lambda": 0.4991,
+                "gamma_GHz": 134.5
+              },
+              {
+                "mode": 14,
+                "freq_cm1": 429.6,
+                "lambda": 0.3021,
+                "gamma_GHz": 168.5
+              },
+              {
+                "mode": 10,
+                "freq_cm1": 250.4,
+                "lambda": 0.0497,
+                "gamma_GHz": 9.4
+              },
+              {
+                "mode": 17,
+                "freq_cm1": 526.7,
+                "lambda": 0.0477,
+                "gamma_GHz": 40.0
+              }
+            ]
+          },
+          "0.020": {
+            "dos_states_spin_Ry_cell": 3.4274,
+            "sum_opt_lambda_pos": 9.3442,
+            "gamma_omega_log_K": 750.1,
+            "top_modes": [
+              {
+                "mode": 18,
+                "freq_cm1": 544.0,
+                "lambda": 4.2814,
+                "gamma_GHz": 3726.9
+              },
+              {
+                "mode": 19,
+                "freq_cm1": 544.0,
+                "lambda": 4.2814,
+                "gamma_GHz": 3726.9
+              },
+              {
+                "mode": 11,
+                "freq_cm1": 298.6,
+                "lambda": 0.3775,
+                "gamma_GHz": 99.0
+              },
+              {
+                "mode": 14,
+                "freq_cm1": 429.6,
+                "lambda": 0.2165,
+                "gamma_GHz": 117.5
+              },
+              {
+                "mode": 10,
+                "freq_cm1": 250.4,
+                "lambda": 0.0509,
+                "gamma_GHz": 9.4
+              },
+              {
+                "mode": 17,
+                "freq_cm1": 526.7,
+                "lambda": 0.0496,
+                "gamma_GHz": 40.5
+              }
+            ]
+          },
+          "0.025": {
+            "dos_states_spin_Ry_cell": 3.9508,
+            "sum_opt_lambda_pos": 6.9577,
+            "gamma_omega_log_K": 746.6,
+            "top_modes": [
+              {
+                "mode": 18,
+                "freq_cm1": 544.0,
+                "lambda": 3.1707,
+                "gamma_GHz": 3181.5
+              },
+              {
+                "mode": 19,
+                "freq_cm1": 544.0,
+                "lambda": 3.1707,
+                "gamma_GHz": 3181.5
+              },
+              {
+                "mode": 11,
+                "freq_cm1": 298.6,
+                "lambda": 0.2733,
+                "gamma_GHz": 82.6
+              },
+              {
+                "mode": 14,
+                "freq_cm1": 429.6,
+                "lambda": 0.1483,
+                "gamma_GHz": 92.8
+              },
+              {
+                "mode": 10,
+                "freq_cm1": 250.4,
+                "lambda": 0.0501,
+                "gamma_GHz": 10.7
+              },
+              {
+                "mode": 17,
+                "freq_cm1": 526.7,
+                "lambda": 0.0497,
+                "gamma_GHz": 46.7
+              }
+            ]
+          }
+        },
+        "status": "completed_accepted",
+        "wall_s": 589.8333,
+        "asr_crystal_freqs_cm1": [
+          -0.0,
+          -0.0,
+          0.0,
+          93.51,
+          93.51,
+          186.32,
+          186.32,
+          205.49,
+          205.49,
+          250.02,
+          299.26,
+          340.98,
+          340.98,
+          429.89,
+          442.89,
+          442.89,
+          526.66,
+          543.99,
+          543.99,
+          606.31,
+          729.59
+        ],
+        "asr_crystal_imaginary_modes": [],
+        "asr_crystal_min_optical_cm1": 93.51,
+        "asr_crystal_dynamically_stable": true
+      },
+      "cold_dir": "results/t386-s2-NaMgAlO2B2_S2_cold",
+      "cold_prefix": "t386_s2_NaMgAlO2B2_S2_cold",
+      "relaxed_cell": [
+        [
+          3.012281757,
+          -0.0,
+          -0.0
+        ],
+        [
+          -1.506140879,
+          2.608712525,
+          -0.0
+        ],
+        [
+          -0.0,
+          -0.0,
+          9.420748421
+        ]
+      ],
+      "relaxed_positions": [
+        [
+          1.5061408786,
+          0.8695708417,
+          9.5650756602
+        ],
+        [
+          0.0,
+          0.0,
+          8.7392804051
+        ],
+        [
+          0.0,
+          1.7391416834,
+          1.2982407488
+        ],
+        [
+          0.0,
+          0.0,
+          6.4224082603
+        ],
+        [
+          0.0,
+          1.7391416834,
+          4.438435759
+        ],
+        [
+          1.5061408786,
+          0.8695708417,
+          4.4183706983
+        ],
+        [
+          0.0,
+          0.0,
+          2.8106028992
+        ]
+      ],
+      "relaxed_symbols": [
+        "Al",
+        "O",
+        "O",
+        "Na",
+        "B",
+        "B",
+        "Mg"
+      ],
+      "nspin2_fm": {
+        "status": "completed_accepted",
+        "dF_minus_nm_meV_at": 0.023,
+        "total_mag_muB": 3.084467073374734e-06,
+        "absolute_mag_muB": 9.44532647341761e-05
+      }
+    }
+  },
+  "ga_controls": {
+    "NaMgGaO2B2_S2": {
+      "tag": "NaMgGaO2B2_S2",
+      "status": "completed_accepted",
+      "nat": 7,
+      "composition": {
+        "Ga": 1,
+        "O": 2,
+        "Na": 1,
+        "B": 2,
+        "Mg": 1
+      },
+      "bonding": {
+        "spacegroup": "P3m1 (156)",
+        "volume_A3": 77.82,
+        "cellpar": [
+          3.0753,
+          3.0753,
+          9.5011,
+          90.0,
+          90.0,
+          120.0
+        ],
+        "min_bonds_A": {
+          "B-B": 1.7757,
+          "B-Ga": 4.3175,
+          "B-Mg": 2.4156,
+          "B-Na": 2.6551,
+          "B-O": 3.0736,
+          "Ga-Mg": 3.2145,
+          "Ga-Na": 3.6508,
+          "Ga-O": 1.987,
+          "Mg-Na": 3.6315,
+          "Mg-O": 2.2712,
+          "Na-O": 2.298,
+          "O-O": 2.7926
+        },
+        "B2_honeycomb_intact": true
+      },
+      "vc_wall_s": 403.3273,
+      "cold_wall_s": 35.4038,
+      "bfgs_converged": true,
+      "F_cell_Ha": -320.3169184686776,
+      "F_per_atom_eV": -1245.18106,
+      "dE_S2_minus_O1_meV_per_atom": null,
+      "max_force_eV_A": 0.007235897385598235,
+      "max_abs_stress_GPa": null,
+      "dos": {
+        "fermi_energy_eV": 9.1269,
+        "nspin": 1,
+        "N_EF_per_cell": 0.3096,
+        "N_EF_per_atom": 0.04423,
+        "fermi_crossing_bands": [
+          24,
+          25
+        ]
+      },
+      "hull": null,
+      "ph_gamma": {
+        "n_modes": 21,
+        "freqs_cm1": [
+          53.88,
+          53.88,
+          65.8,
+          107.83,
+          107.83,
+          144.66,
+          144.66,
+          192.24,
+          192.24,
+          240.24,
+          305.65,
+          319.94,
+          319.94,
+          364.59,
+          366.32,
+          366.32,
+          459.6,
+          504.96,
+          605.03,
+          605.03,
+          715.75
+        ],
+        "acoustic_modes": [
+          1,
+          2,
+          3
+        ],
+        "lowest6_com_align": [
+          {
+            "mode": 1,
+            "freq_cm1": 53.88,
+            "com_align": 0.98
+          },
+          {
+            "mode": 2,
+            "freq_cm1": 53.88,
+            "com_align": 0.98
+          },
+          {
+            "mode": 3,
+            "freq_cm1": 65.8,
+            "com_align": 1.0
+          },
+          {
+            "mode": 4,
+            "freq_cm1": 107.83,
+            "com_align": 0.291
+          },
+          {
+            "mode": 5,
+            "freq_cm1": 107.83,
+            "com_align": 0.291
+          },
+          {
+            "mode": 6,
+            "freq_cm1": 144.66,
+            "com_align": 0.436
+          }
+        ],
+        "min_optical_cm1": 107.83,
+        "max_freq_cm1": 715.75,
+        "imaginary_optical_modes": [],
+        "dynamically_stable_at_gamma": true,
+        "elph_by_sigma_Ry": {
+          "0.005": {
+            "dos_states_spin_Ry_cell": 5.9371,
+            "sum_opt_lambda_pos": 17.2974,
+            "gamma_omega_log_K": 811.9,
+            "top_modes": [
+              {
+                "mode": 19,
+                "freq_cm1": 605.0,
+                "lambda": 7.6946,
+                "gamma_GHz": 14352.6
+              },
+              {
+                "mode": 20,
+                "freq_cm1": 605.0,
+                "lambda": 7.6946,
+                "gamma_GHz": 14352.6
+              },
+              {
+                "mode": 14,
+                "freq_cm1": 364.6,
+                "lambda": 0.7993,
+                "gamma_GHz": 541.4
+              },
+              {
+                "mode": 11,
+                "freq_cm1": 305.6,
+                "lambda": 0.5356,
+                "gamma_GHz": 255.0
+              },
+              {
+                "mode": 17,
+                "freq_cm1": 459.6,
+                "lambda": 0.1911,
+                "gamma_GHz": 205.6
+              },
+              {
+                "mode": 10,
+                "freq_cm1": 240.2,
+                "lambda": 0.1089,
+                "gamma_GHz": 32.0
+              }
+            ]
+          },
+          "0.010": {
+            "dos_states_spin_Ry_cell": 3.7893,
+            "sum_opt_lambda_pos": 7.4565,
+            "gamma_omega_log_K": 775.2,
+            "top_modes": [
+              {
+                "mode": 19,
+                "freq_cm1": 605.0,
+                "lambda": 3.0693,
+                "gamma_GHz": 3653.9
+              },
+              {
+                "mode": 20,
+                "freq_cm1": 605.0,
+                "lambda": 3.0693,
+                "gamma_GHz": 3653.9
+              },
+              {
+                "mode": 14,
+                "freq_cm1": 364.6,
+                "lambda": 0.591,
+                "gamma_GHz": 255.5
+              },
+              {
+                "mode": 11,
+                "freq_cm1": 305.6,
+                "lambda": 0.3967,
+                "gamma_GHz": 120.5
+              },
+              {
+                "mode": 18,
+                "freq_cm1": 505.0,
+                "lambda": 0.0728,
+                "gamma_GHz": 60.4
+              },
+              {
+                "mode": 17,
+                "freq_cm1": 459.6,
+                "lambda": 0.0707,
+                "gamma_GHz": 48.6
+              }
+            ]
+          },
+          "0.015": {
+            "dos_states_spin_Ry_cell": 4.3175,
+            "sum_opt_lambda_pos": 5.2369,
+            "gamma_omega_log_K": 762.6,
+            "top_modes": [
+              {
+                "mode": 19,
+                "freq_cm1": 605.0,
+                "lambda": 2.1105,
+                "gamma_GHz": 2862.7
+              },
+              {
+                "mode": 20,
+                "freq_cm1": 605.0,
+                "lambda": 2.1105,
+                "gamma_GHz": 2862.7
+              },
+              {
+                "mode": 14,
+                "freq_cm1": 364.6,
+                "lambda": 0.4568,
+                "gamma_GHz": 225.0
+              },
+              {
+                "mode": 11,
+                "freq_cm1": 305.6,
+                "lambda": 0.3096,
+                "gamma_GHz": 107.2
+              },
+              {
+                "mode": 18,
+                "freq_cm1": 505.0,
+                "lambda": 0.0562,
+                "gamma_GHz": 53.1
+              },
+              {
+                "mode": 4,
+                "freq_cm1": 107.8,
+                "lambda": 0.0535,
+                "gamma_GHz": 2.3
+              }
+            ]
+          },
+          "0.020": {
+            "dos_states_spin_Ry_cell": 4.6407,
+            "sum_opt_lambda_pos": 4.5855,
+            "gamma_omega_log_K": 772.7,
+            "top_modes": [
+              {
+                "mode": 19,
+                "freq_cm1": 605.0,
+                "lambda": 1.9019,
+                "gamma_GHz": 2772.9
+              },
+              {
+                "mode": 20,
+                "freq_cm1": 605.0,
+                "lambda": 1.9019,
+                "gamma_GHz": 2772.9
+              },
+              {
+                "mode": 14,
+                "freq_cm1": 364.6,
+                "lambda": 0.3449,
+                "gamma_GHz": 182.6
+              },
+              {
+                "mode": 11,
+                "freq_cm1": 305.6,
+                "lambda": 0.2311,
+                "gamma_GHz": 86.0
+              },
+              {
+                "mode": 4,
+                "freq_cm1": 107.8,
+                "lambda": 0.0469,
+                "gamma_GHz": 2.2
+              },
+              {
+                "mode": 5,
+                "freq_cm1": 107.8,
+                "lambda": 0.0469,
+                "gamma_GHz": 2.2
+              }
+            ]
+          },
+          "0.025": {
+            "dos_states_spin_Ry_cell": 4.4788,
+            "sum_opt_lambda_pos": 4.3558,
+            "gamma_omega_log_K": 781.4,
+            "top_modes": [
+              {
+                "mode": 19,
+                "freq_cm1": 605.0,
+                "lambda": 1.8461,
+                "gamma_GHz": 2597.7
+              },
+              {
+                "mode": 20,
+                "freq_cm1": 605.0,
+                "lambda": 1.8461,
+                "gamma_GHz": 2597.7
+              },
+              {
+                "mode": 14,
+                "freq_cm1": 364.6,
+                "lambda": 0.2887,
+                "gamma_GHz": 147.5
+              },
+              {
+                "mode": 11,
+                "freq_cm1": 305.6,
+                "lambda": 0.1902,
+                "gamma_GHz": 68.3
+              },
+              {
+                "mode": 4,
+                "freq_cm1": 107.8,
+                "lambda": 0.0428,
+                "gamma_GHz": 1.9
+              },
+              {
+                "mode": 5,
+                "freq_cm1": 107.8,
+                "lambda": 0.0428,
+                "gamma_GHz": 1.9
+              }
+            ]
+          }
+        },
+        "status": "completed_accepted",
+        "wall_s": 1098.9237,
+        "asr_crystal_freqs_cm1": [
+          -0.0,
+          -0.0,
+          0.0,
+          106.62,
+          106.62,
+          149.48,
+          149.48,
+          190.81,
+          190.81,
+          243.2,
+          306.3,
+          321.71,
+          321.71,
+          367.94,
+          367.94,
+          368.27,
+          459.56,
+          505.71,
+          605.03,
+          605.03,
+          715.75
+        ],
+        "asr_crystal_imaginary_modes": [],
+        "asr_crystal_min_optical_cm1": 106.62,
+        "asr_crystal_dynamically_stable": true
+      },
+      "cold_dir": "results/t386-s2-NaMgGaO2B2_S2_cold",
+      "cold_prefix": "t386_s2_NaMgGaO2B2_S2_cold",
+      "relaxed_cell": [
+        [
+          3.075343227,
+          -0.0,
+          -0.0
+        ],
+        [
+          -1.537671613,
+          2.66332536,
+          -0.0
+        ],
+        [
+          -0.0,
+          -0.0,
+          9.501080801
+        ]
+      ],
+      "relaxed_positions": [
+        [
+          1.5376716133,
+          0.8877751199,
+          9.6432111396
+        ],
+        [
+          0.0,
+          0.0,
+          8.7512444328
+        ],
+        [
+          0.0,
+          1.7755502397,
+          1.4055757341
+        ],
+        [
+          0.0,
+          0.0,
+          6.4532179858
+        ],
+        [
+          0.0,
+          1.7755502397,
+          4.4791696946
+        ],
+        [
+          1.5376716133,
+          0.8877751199,
+          4.459637551
+        ],
+        [
+          0.0,
+          0.0,
+          2.8217677463
+        ]
+      ],
+      "relaxed_symbols": [
+        "Ga",
+        "O",
+        "O",
+        "Na",
+        "B",
+        "B",
+        "Mg"
+      ]
+    },
+    "LiMgGaO2B2_S2": {
+      "tag": "LiMgGaO2B2_S2",
+      "status": "completed_accepted",
+      "nat": 7,
+      "composition": {
+        "Ga": 1,
+        "O": 2,
+        "Li": 1,
+        "B": 2,
+        "Mg": 1
+      },
+      "bonding": {
+        "spacegroup": "P3m1 (156)",
+        "volume_A3": 69.56,
+        "cellpar": [
+          3.045,
+          3.045,
+          8.663,
+          90.0,
+          90.0,
+          120.0
+        ],
+        "min_bonds_A": {
+          "B-B": 1.7581,
+          "B-Ga": 4.3152,
+          "B-Li": 2.2827,
+          "B-Mg": 2.4183,
+          "B-O": 3.0863,
+          "Ga-Li": 3.3406,
+          "Ga-Mg": 3.2111,
+          "Ga-O": 1.965,
+          "Li-Mg": 3.1352,
+          "Li-O": 1.9627,
+          "Mg-O": 2.2518,
+          "O-O": 2.7834
+        },
+        "B2_honeycomb_intact": true
+      },
+      "vc_wall_s": 247.027,
+      "cold_wall_s": 30.3714,
+      "bfgs_converged": true,
+      "F_cell_Ha": -279.9194454685721,
+      "F_per_atom_eV": -1088.14231,
+      "dE_S2_minus_O1_meV_per_atom": null,
+      "max_force_eV_A": 0.006963282545116623,
+      "max_abs_stress_GPa": null,
+      "dos": {
+        "fermi_energy_eV": 9.3472,
+        "nspin": 1,
+        "N_EF_per_cell": 0.2306,
+        "N_EF_per_atom": 0.03294,
+        "fermi_crossing_bands": [
+          21,
+          22
+        ]
+      },
+      "hull": null,
+      "ph_gamma": {
+        "n_modes": 21,
+        "freqs_cm1": [
+          15.11,
+          47.98,
+          47.98,
+          124.09,
+          124.09,
+          151.17,
+          151.17,
+          253.78,
+          273.21,
+          273.21,
+          370.48,
+          402.17,
+          402.17,
+          428.88,
+          439.37,
+          439.37,
+          481.23,
+          481.23,
+          517.19,
+          552.88,
+          729.35
+        ],
+        "acoustic_modes": [
+          1,
+          2,
+          3
+        ],
+        "lowest6_com_align": [
+          {
+            "mode": 1,
+            "freq_cm1": 15.11,
+            "com_align": 1.0
+          },
+          {
+            "mode": 2,
+            "freq_cm1": 47.98,
+            "com_align": 1.0
+          },
+          {
+            "mode": 3,
+            "freq_cm1": 47.98,
+            "com_align": 1.0
+          },
+          {
+            "mode": 4,
+            "freq_cm1": 124.09,
+            "com_align": 0.271
+          },
+          {
+            "mode": 5,
+            "freq_cm1": 124.09,
+            "com_align": 0.271
+          },
+          {
+            "mode": 6,
+            "freq_cm1": 151.17,
+            "com_align": 0.213
+          }
+        ],
+        "min_optical_cm1": 124.09,
+        "max_freq_cm1": 729.35,
+        "imaginary_optical_modes": [],
+        "dynamically_stable_at_gamma": true,
+        "elph_by_sigma_Ry": {
+          "0.005": {
+            "dos_states_spin_Ry_cell": 5.3948,
+            "sum_opt_lambda_pos": 24.0312,
+            "gamma_omega_log_K": 674.5,
+            "top_modes": [
+              {
+                "mode": 17,
+                "freq_cm1": 481.2,
+                "lambda": 10.5648,
+                "gamma_GHz": 11327.9
+              },
+              {
+                "mode": 18,
+                "freq_cm1": 481.2,
+                "lambda": 10.5648,
+                "gamma_GHz": 11327.9
+              },
+              {
+                "mode": 11,
+                "freq_cm1": 370.5,
+                "lambda": 1.5109,
+                "gamma_GHz": 960.2
+              },
+              {
+                "mode": 20,
+                "freq_cm1": 552.9,
+                "lambda": 0.796,
+                "gamma_GHz": 1126.6
+              },
+              {
+                "mode": 14,
+                "freq_cm1": 428.9,
+                "lambda": 0.1613,
+                "gamma_GHz": 137.4
+              },
+              {
+                "mode": 19,
+                "freq_cm1": 517.2,
+                "lambda": 0.0928,
+                "gamma_GHz": 114.9
+              }
+            ]
+          },
+          "0.010": {
+            "dos_states_spin_Ry_cell": 3.495,
+            "sum_opt_lambda_pos": 15.2148,
+            "gamma_omega_log_K": 673.0,
+            "top_modes": [
+              {
+                "mode": 17,
+                "freq_cm1": 481.2,
+                "lambda": 6.7167,
+                "gamma_GHz": 4665.8
+              },
+              {
+                "mode": 18,
+                "freq_cm1": 481.2,
+                "lambda": 6.7167,
+                "gamma_GHz": 4665.8
+              },
+              {
+                "mode": 11,
+                "freq_cm1": 370.5,
+                "lambda": 0.9478,
+                "gamma_GHz": 390.2
+              },
+              {
+                "mode": 20,
+                "freq_cm1": 552.9,
+                "lambda": 0.453,
+                "gamma_GHz": 415.4
+              },
+              {
+                "mode": 14,
+                "freq_cm1": 428.9,
+                "lambda": 0.087,
+                "gamma_GHz": 48.0
+              },
+              {
+                "mode": 4,
+                "freq_cm1": 124.1,
+                "lambda": 0.0602,
+                "gamma_GHz": 2.8
+              }
+            ]
+          },
+          "0.015": {
+            "dos_states_spin_Ry_cell": 2.772,
+            "sum_opt_lambda_pos": 17.7307,
+            "gamma_omega_log_K": 677.6,
+            "top_modes": [
+              {
+                "mode": 17,
+                "freq_cm1": 481.2,
+                "lambda": 8.1844,
+                "gamma_GHz": 4509.1
+              },
+              {
+                "mode": 18,
+                "freq_cm1": 481.2,
+                "lambda": 8.1844,
+                "gamma_GHz": 4509.1
+              },
+              {
+                "mode": 11,
+                "freq_cm1": 370.5,
+                "lambda": 0.6778,
+                "gamma_GHz": 221.3
+              },
+              {
+                "mode": 20,
+                "freq_cm1": 552.9,
+                "lambda": 0.3197,
+                "gamma_GHz": 232.5
+              },
+              {
+                "mode": 14,
+                "freq_cm1": 428.9,
+                "lambda": 0.0609,
+                "gamma_GHz": 26.7
+              },
+              {
+                "mode": 4,
+                "freq_cm1": 124.1,
+                "lambda": 0.0593,
+                "gamma_GHz": 2.2
+              }
+            ]
+          },
+          "0.020": {
+            "dos_states_spin_Ry_cell": 2.8505,
+            "sum_opt_lambda_pos": 14.8113,
+            "gamma_omega_log_K": 677.7,
+            "top_modes": [
+              {
+                "mode": 17,
+                "freq_cm1": 481.2,
+                "lambda": 6.8717,
+                "gamma_GHz": 3893.2
+              },
+              {
+                "mode": 18,
+                "freq_cm1": 481.2,
+                "lambda": 6.8717,
+                "gamma_GHz": 3893.2
+              },
+              {
+                "mode": 11,
+                "freq_cm1": 370.5,
+                "lambda": 0.5124,
+                "gamma_GHz": 172.1
+              },
+              {
+                "mode": 20,
+                "freq_cm1": 552.9,
+                "lambda": 0.245,
+                "gamma_GHz": 183.2
+              },
+              {
+                "mode": 4,
+                "freq_cm1": 124.1,
+                "lambda": 0.0521,
+                "gamma_GHz": 2.0
+              },
+              {
+                "mode": 5,
+                "freq_cm1": 124.1,
+                "lambda": 0.0521,
+                "gamma_GHz": 2.0
+              }
+            ]
+          },
+          "0.025": {
+            "dos_states_spin_Ry_cell": 3.155,
+            "sum_opt_lambda_pos": 10.7675,
+            "gamma_omega_log_K": 676.3,
+            "top_modes": [
+              {
+                "mode": 17,
+                "freq_cm1": 481.2,
+                "lambda": 4.9726,
+                "gamma_GHz": 3118.2
+              },
+              {
+                "mode": 18,
+                "freq_cm1": 481.2,
+                "lambda": 4.9726,
+                "gamma_GHz": 3118.2
+              },
+              {
+                "mode": 11,
+                "freq_cm1": 370.5,
+                "lambda": 0.3832,
+                "gamma_GHz": 142.4
+              },
+              {
+                "mode": 20,
+                "freq_cm1": 552.9,
+                "lambda": 0.1877,
+                "gamma_GHz": 155.4
+              },
+              {
+                "mode": 4,
+                "freq_cm1": 124.1,
+                "lambda": 0.0435,
+                "gamma_GHz": 1.8
+              },
+              {
+                "mode": 5,
+                "freq_cm1": 124.1,
+                "lambda": 0.0435,
+                "gamma_GHz": 1.8
+              }
+            ]
+          }
+        },
+        "status": "completed_accepted",
+        "wall_s": 877.1215,
+        "asr_crystal_freqs_cm1": [
+          -0.0,
+          -0.0,
+          0.0,
+          123.38,
+          123.38,
+          165.16,
+          165.16,
+          256.29,
+          273.93,
+          273.93,
+          370.85,
+          402.9,
+          402.9,
+          428.55,
+          439.55,
+          439.55,
+          481.23,
+          481.23,
+          516.55,
+          552.17,
+          729.35
+        ],
+        "asr_crystal_imaginary_modes": [],
+        "asr_crystal_min_optical_cm1": 123.38,
+        "asr_crystal_dynamically_stable": true
+      },
+      "cold_dir": "results/t386-s2-LiMgGaO2B2_S2_cold",
+      "cold_prefix": "t386_s2_LiMgGaO2B2_S2_cold",
+      "relaxed_cell": [
+        [
+          3.044951803,
+          0.0,
+          -0.0
+        ],
+        [
+          -1.522475902,
+          2.637005615,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          8.663004668
+        ]
+      ],
+      "relaxed_positions": [
+        [
+          1.5224759016,
+          0.8790018717,
+          8.621434912
+        ],
+        [
+          0.0,
+          0.0,
+          7.7434827701
+        ],
+        [
+          0.0,
+          1.7580037433,
+          1.238487356
+        ],
+        [
+          0.0,
+          0.0,
+          5.7807767522
+        ],
+        [
+          0.0,
+          1.7580037433,
+          4.3247528612
+        ],
+        [
+          1.5224759016,
+          0.8790018717,
+          4.3061991701
+        ],
+        [
+          0.0,
+          0.0,
+          2.6455478552
+        ]
+      ],
+      "relaxed_symbols": [
+        "Ga",
+        "O",
+        "O",
+        "Li",
+        "B",
+        "B",
+        "Mg"
+      ]
+    },
+    "Li2GaO2B2_S2": {
+      "tag": "Li2GaO2B2_S2",
+      "status": "completed_accepted",
+      "nat": 7,
+      "composition": {
+        "Ga": 1,
+        "O": 2,
+        "Li": 2,
+        "B": 2
+      },
+      "bonding": {
+        "spacegroup": "P3m1 (156)",
+        "volume_A3": 67.474,
+        "cellpar": [
+          2.967,
+          2.967,
+          8.8503,
+          90.0,
+          90.0,
+          120.0
+        ],
+        "min_bonds_A": {
+          "B-B": 1.713,
+          "B-Ga": 4.3508,
+          "B-Li": 2.3907,
+          "B-O": 3.1821,
+          "Ga-Li": 2.9157,
+          "Ga-O": 1.9797,
+          "Li-Li": 3.6591,
+          "Li-O": 1.8394,
+          "O-O": 2.7552
+        },
+        "B2_honeycomb_intact": true
+      },
+      "vc_wall_s": 362.9429,
+      "cold_wall_s": 40.4517,
+      "bfgs_converged": true,
+      "F_cell_Ha": -270.333166114785,
+      "F_per_atom_eV": -1050.87717,
+      "dE_S2_minus_O1_meV_per_atom": null,
+      "max_force_eV_A": 0.015694956828142627,
+      "max_abs_stress_GPa": null,
+      "dos": {
+        "fermi_energy_eV": 6.7388,
+        "nspin": 1,
+        "N_EF_per_cell": 0.7741,
+        "N_EF_per_atom": 0.11059,
+        "fermi_crossing_bands": [
+          21,
+          22
+        ]
+      },
+      "hull": null,
+      "ph_gamma": {
+        "n_modes": 21,
+        "freqs_cm1": [
+          49.25,
+          78.15,
+          78.15,
+          134.86,
+          134.86,
+          228.45,
+          228.45,
+          230.98,
+          291.65,
+          291.65,
+          331.84,
+          331.84,
+          363.9,
+          363.9,
+          429.18,
+          472.91,
+          495.38,
+          495.38,
+          535.97,
+          626.48,
+          679.91
+        ],
+        "acoustic_modes": [
+          1,
+          2,
+          3
+        ],
+        "lowest6_com_align": [
+          {
+            "mode": 1,
+            "freq_cm1": 49.25,
+            "com_align": 1.0
+          },
+          {
+            "mode": 2,
+            "freq_cm1": 78.15,
+            "com_align": 1.0
+          },
+          {
+            "mode": 3,
+            "freq_cm1": 78.15,
+            "com_align": 1.0
+          },
+          {
+            "mode": 4,
+            "freq_cm1": 134.86,
+            "com_align": 0.59
+          },
+          {
+            "mode": 5,
+            "freq_cm1": 134.86,
+            "com_align": 0.59
+          },
+          {
+            "mode": 6,
+            "freq_cm1": 228.45,
+            "com_align": 0.382
+          }
+        ],
+        "min_optical_cm1": 134.86,
+        "max_freq_cm1": 679.91,
+        "imaginary_optical_modes": [],
+        "dynamically_stable_at_gamma": true,
+        "elph_by_sigma_Ry": {
+          "0.005": {
+            "dos_states_spin_Ry_cell": 7.3098,
+            "sum_opt_lambda_pos": 9.8986,
+            "gamma_omega_log_K": 695.4,
+            "top_modes": [
+              {
+                "mode": 17,
+                "freq_cm1": 495.4,
+                "lambda": 4.7092,
+                "gamma_GHz": 7250.1
+              },
+              {
+                "mode": 18,
+                "freq_cm1": 495.4,
+                "lambda": 4.7092,
+                "gamma_GHz": 7250.1
+              },
+              {
+                "mode": 9,
+                "freq_cm1": 291.6,
+                "lambda": 0.1099,
+                "gamma_GHz": 58.7
+              },
+              {
+                "mode": 10,
+                "freq_cm1": 291.6,
+                "lambda": 0.1099,
+                "gamma_GHz": 58.7
+              },
+              {
+                "mode": 6,
+                "freq_cm1": 228.4,
+                "lambda": 0.0388,
+                "gamma_GHz": 12.7
+              },
+              {
+                "mode": 7,
+                "freq_cm1": 228.4,
+                "lambda": 0.0388,
+                "gamma_GHz": 12.7
+              }
+            ]
+          },
+          "0.010": {
+            "dos_states_spin_Ry_cell": 10.8366,
+            "sum_opt_lambda_pos": 6.1527,
+            "gamma_omega_log_K": 704.6,
+            "top_modes": [
+              {
+                "mode": 17,
+                "freq_cm1": 495.4,
+                "lambda": 2.9962,
+                "gamma_GHz": 6838.4
+              },
+              {
+                "mode": 18,
+                "freq_cm1": 495.4,
+                "lambda": 2.9962,
+                "gamma_GHz": 6838.4
+              },
+              {
+                "mode": 9,
+                "freq_cm1": 291.6,
+                "lambda": 0.0295,
+                "gamma_GHz": 23.3
+              },
+              {
+                "mode": 10,
+                "freq_cm1": 291.6,
+                "lambda": 0.0295,
+                "gamma_GHz": 23.3
+              },
+              {
+                "mode": 21,
+                "freq_cm1": 679.9,
+                "lambda": 0.0167,
+                "gamma_GHz": 71.9
+              },
+              {
+                "mode": 16,
+                "freq_cm1": 472.9,
+                "lambda": 0.0158,
+                "gamma_GHz": 33.0
+              }
+            ]
+          },
+          "0.015": {
+            "dos_states_spin_Ry_cell": 12.3638,
+            "sum_opt_lambda_pos": 4.2348,
+            "gamma_omega_log_K": 706.0,
+            "top_modes": [
+              {
+                "mode": 17,
+                "freq_cm1": 495.4,
+                "lambda": 2.0685,
+                "gamma_GHz": 5386.3
+              },
+              {
+                "mode": 18,
+                "freq_cm1": 495.4,
+                "lambda": 2.0685,
+                "gamma_GHz": 5386.3
+              },
+              {
+                "mode": 9,
+                "freq_cm1": 291.6,
+                "lambda": 0.0159,
+                "gamma_GHz": 14.4
+              },
+              {
+                "mode": 10,
+                "freq_cm1": 291.6,
+                "lambda": 0.0159,
+                "gamma_GHz": 14.4
+              },
+              {
+                "mode": 21,
+                "freq_cm1": 679.9,
+                "lambda": 0.0124,
+                "gamma_GHz": 60.7
+              },
+              {
+                "mode": 16,
+                "freq_cm1": 472.9,
+                "lambda": 0.0117,
+                "gamma_GHz": 27.9
+              }
+            ]
+          },
+          "0.020": {
+            "dos_states_spin_Ry_cell": 11.4635,
+            "sum_opt_lambda_pos": 3.2348,
+            "gamma_omega_log_K": 706.2,
+            "top_modes": [
+              {
+                "mode": 17,
+                "freq_cm1": 495.4,
+                "lambda": 1.5805,
+                "gamma_GHz": 3815.8
+              },
+              {
+                "mode": 18,
+                "freq_cm1": 495.4,
+                "lambda": 1.5805,
+                "gamma_GHz": 3815.8
+              },
+              {
+                "mode": 9,
+                "freq_cm1": 291.6,
+                "lambda": 0.0114,
+                "gamma_GHz": 9.5
+              },
+              {
+                "mode": 10,
+                "freq_cm1": 291.6,
+                "lambda": 0.0114,
+                "gamma_GHz": 9.5
+              },
+              {
+                "mode": 21,
+                "freq_cm1": 679.9,
+                "lambda": 0.0098,
+                "gamma_GHz": 44.4
+              },
+              {
+                "mode": 16,
+                "freq_cm1": 472.9,
+                "lambda": 0.0095,
+                "gamma_GHz": 20.8
+              }
+            ]
+          },
+          "0.025": {
+            "dos_states_spin_Ry_cell": 10.3908,
+            "sum_opt_lambda_pos": 2.6279,
+            "gamma_omega_log_K": 706.1,
+            "top_modes": [
+              {
+                "mode": 17,
+                "freq_cm1": 495.4,
+                "lambda": 1.284,
+                "gamma_GHz": 2809.9
+              },
+              {
+                "mode": 18,
+                "freq_cm1": 495.4,
+                "lambda": 1.284,
+                "gamma_GHz": 2809.9
+              },
+              {
+                "mode": 9,
+                "freq_cm1": 291.6,
+                "lambda": 0.0091,
+                "gamma_GHz": 6.9
+              },
+              {
+                "mode": 10,
+                "freq_cm1": 291.6,
+                "lambda": 0.0091,
+                "gamma_GHz": 6.9
+              },
+              {
+                "mode": 21,
+                "freq_cm1": 679.9,
+                "lambda": 0.008,
+                "gamma_GHz": 32.8
+              },
+              {
+                "mode": 16,
+                "freq_cm1": 472.9,
+                "lambda": 0.0079,
+                "gamma_GHz": 15.7
+              }
+            ]
+          }
+        },
+        "status": "completed_accepted",
+        "wall_s": 756.1085,
+        "asr_crystal_freqs_cm1": [
+          -0.0,
+          -0.0,
+          0.0,
+          147.09,
+          147.09,
+          237.83,
+          238.67,
+          238.67,
+          291.95,
+          291.95,
+          332.03,
+          332.03,
+          366.71,
+          366.71,
+          426.64,
+          473.06,
+          495.37,
+          495.37,
+          536.39,
+          626.48,
+          680.11
+        ],
+        "asr_crystal_imaginary_modes": [],
+        "asr_crystal_min_optical_cm1": 147.09,
+        "asr_crystal_dynamically_stable": true
+      },
+      "cold_dir": "results/t386-s2-Li2GaO2B2_S2_cold",
+      "cold_prefix": "t386_s2_Li2GaO2B2_S2_cold",
+      "relaxed_cell": [
+        [
+          2.967034234,
+          0.0,
+          -0.0
+        ],
+        [
+          -1.483517117,
+          2.56952702,
+          0.0
+        ],
+        [
+          -0.0,
+          0.0,
+          8.850347365
+        ]
+      ],
+      "relaxed_positions": [
+        [
+          1.4835171169,
+          0.8565090068,
+          8.9160933471
+        ],
+        [
+          0.0,
+          0.0,
+          7.9236587724
+        ],
+        [
+          0.0,
+          1.7130180135,
+          1.2312391351
+        ],
+        [
+          0.0,
+          0.0,
+          6.0842383038
+        ],
+        [
+          0.0,
+          1.7130180135,
+          4.4132987907
+        ],
+        [
+          1.4835171169,
+          0.8565090068,
+          4.4165758644
+        ],
+        [
+          0.0,
+          0.0,
+          2.4251355952
+        ]
+      ],
+      "relaxed_symbols": [
+        "Ga",
+        "O",
+        "O",
+        "Li",
+        "B",
+        "B",
+        "Li"
+      ]
+    }
+  },
+  "bz_qgrid": {
+    "NaMgAlO2B2_S2": {
+      "status": "attempt_incomplete_or_failed",
+      "wall_s": 584.7997,
+      "q_points_freqs": {
+        "q1": [
+          42.24,
+          51.84,
+          51.84,
+          93.42,
+          93.42,
+          185.84,
+          185.84,
+          205.77,
+          205.77,
+          250.44,
+          298.55,
+          341.34,
+          341.34,
+          429.56,
+          443.3,
+          443.3,
+          526.66,
+          543.99,
+          543.99,
+          606.32,
+          729.59
+        ]
+      },
+      "matdyn_elph": {},
+      "min_non_gamma_acoustic_or_opt_cm1": 93.42
+    }
+  },
+  "completed_utc": "2026-12-02T13:18:24.452106+00:00",
+  "li2ga_completed_utc": "2026-12-02T15:43:19.838334+00:00"
+}

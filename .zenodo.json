@@ -1,0 +1,29 @@
+{
+  "title": "From Strong-Bond Metallization to LiMgAlO2B2: Frozen First-Principles Dataset, Structures, Protocols, and Verification Scripts (v1.0)",
+  "upload_type": "dataset",
+  "description": "Public archival dataset and reproducible software bundle supporting the manuscript 'From Strong-Bond Metallization to LiMgAlO2B2: Mechanistic Large Language Model and Lightweight DFT Co-Design of Polar Aluminum-Oxyboride Superconductor Candidates' (target journal: Scientific Reports). Includes relaxed PBE-SSSP and PBEsol-ONCVPSP crystal structures (CIF), 3D 3x3x2 and zone-boundary DFPT+EPC results, MgB2-calibrated two-gap Eliashberg sensitivity tables, 38-phase convex hull and 0-30 GPa enthalpy curves, defect/disorder audits, XRD/Raman/isotope anti-MgB2 fingerprints, a sanitized 765-run Mac mini M4 Pro compute ledger, transferable GOAL.md v5 and Strategy v6 closed-loop protocols, and zero-dependency verification and figure-generation scripts.",
+  "creators": [
+    {
+      "name": "Zhou, Jian",
+      "affiliation": "JZ Institute of Science"
+    }
+  ],
+  "keywords": [
+    "superconductivity",
+    "strong-bond metallization",
+    "LiMgAlO2B2",
+    "polar aluminum oxyboride",
+    "DFT",
+    "DFPT",
+    "electron-phonon coupling",
+    "large language models",
+    "closed-loop materials discovery",
+    "Quantum ESPRESSO",
+    "reproducibility"
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "language": "eng",
+  "version": "1.0.0",
+  "notes": "Frozen research data snapshot as of 2026-12-03T04:55Z. Code in scripts/ is additionally licensed under MIT."
+}

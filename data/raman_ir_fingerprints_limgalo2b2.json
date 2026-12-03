@@ -1,0 +1,190 @@
+{
+  "material": "LiMgAlO2B2_S2 (P3m1 #156, C3v point group -> ALL 18 optical modes A1 + E are BOTH Raman & IR active!)",
+  "gamma_12x12x4_E2g_softened_cm1": 489.8,
+  "gamma_12x12x4_E2g_linewidth_GHz_0005_0010_0015Ry": [
+    22271,
+    8144,
+    5971
+  ],
+  "gamma_12x12x4_E2g_FWHM_cm1_est": [
+    1485.8,
+    543.3,
+    398.3
+  ],
+  "modes": [
+    {
+      "mode": 4,
+      "freq_cm1": 113.66,
+      "symmetry_C3v": "E (in-plane, Raman+IR)",
+      "atomic_weights": {
+        "B": 0.35,
+        "O": 0.226,
+        "Mg": 0.153,
+        "Al": 0.145,
+        "Li": 0.126
+      }
+    },
+    {
+      "mode": 5,
+      "freq_cm1": 113.66,
+      "symmetry_C3v": "E (in-plane, Raman+IR)",
+      "atomic_weights": {
+        "B": 0.35,
+        "O": 0.226,
+        "Mg": 0.153,
+        "Al": 0.145,
+        "Li": 0.126
+      }
+    },
+    {
+      "mode": 6,
+      "freq_cm1": 211.97,
+      "symmetry_C3v": "E (in-plane, Raman+IR)",
+      "atomic_weights": {
+        "O": 0.829,
+        "Al": 0.13
+      }
+    },
+    {
+      "mode": 7,
+      "freq_cm1": 211.97,
+      "symmetry_C3v": "E (in-plane, Raman+IR)",
+      "atomic_weights": {
+        "O": 0.829,
+        "Al": 0.13
+      }
+    },
+    {
+      "mode": 8,
+      "freq_cm1": 284.09,
+      "symmetry_C3v": "A1 (out-of-plane, Raman+IR)",
+      "atomic_weights": {
+        "B": 0.415,
+        "O": 0.278,
+        "Mg": 0.144,
+        "Al": 0.108,
+        "Li": 0.055
+      }
+    },
+    {
+      "mode": 9,
+      "freq_cm1": 290.6,
+      "symmetry_C3v": "E (in-plane, Raman+IR)",
+      "atomic_weights": {
+        "Li": 0.465,
+        "Mg": 0.268,
+        "B": 0.251
+      }
+    },
+    {
+      "mode": 10,
+      "freq_cm1": 290.6,
+      "symmetry_C3v": "E (in-plane, Raman+IR)",
+      "atomic_weights": {
+        "Li": 0.465,
+        "Mg": 0.268,
+        "B": 0.251
+      }
+    },
+    {
+      "mode": 11,
+      "freq_cm1": 423.92,
+      "symmetry_C3v": "A1 (out-of-plane, Raman+IR)",
+      "atomic_weights": {
+        "B": 0.56,
+        "Mg": 0.309,
+        "O": 0.055
+      }
+    },
+    {
+      "mode": 12,
+      "freq_cm1": 457.09,
+      "symmetry_C3v": "E (in-plane, Raman+IR)",
+      "atomic_weights": {
+        "Li": 0.716,
+        "B": 0.265
+      }
+    },
+    {
+      "mode": 13,
+      "freq_cm1": 457.09,
+      "symmetry_C3v": "E (in-plane, Raman+IR)",
+      "atomic_weights": {
+        "Li": 0.716,
+        "B": 0.265
+      }
+    },
+    {
+      "mode": 14,
+      "freq_cm1": 470.88,
+      "symmetry_C3v": "A1 (out-of-plane, Raman+IR)",
+      "atomic_weights": {
+        "Li": 0.626,
+        "O": 0.319
+      }
+    },
+    {
+      "mode": 15,
+      "freq_cm1": 484.49,
+      "symmetry_C3v": "E (in-plane, Raman+IR)",
+      "atomic_weights": {
+        "O": 0.755,
+        "Al": 0.19
+      }
+    },
+    {
+      "mode": 16,
+      "freq_cm1": 484.49,
+      "symmetry_C3v": "E (in-plane, Raman+IR)",
+      "atomic_weights": {
+        "O": 0.755,
+        "Al": 0.19
+      }
+    },
+    {
+      "mode": 17,
+      "freq_cm1": 489.78,
+      "symmetry_C3v": "E (in-plane, Raman+IR)",
+      "atomic_weights": {
+        "B": 0.992
+      }
+    },
+    {
+      "mode": 18,
+      "freq_cm1": 489.78,
+      "symmetry_C3v": "E (in-plane, Raman+IR)",
+      "atomic_weights": {
+        "B": 0.992
+      }
+    },
+    {
+      "mode": 19,
+      "freq_cm1": 600.42,
+      "symmetry_C3v": "A1 (out-of-plane, Raman+IR)",
+      "atomic_weights": {
+        "Li": 0.63,
+        "O": 0.304,
+        "B": 0.06
+      }
+    },
+    {
+      "mode": 20,
+      "freq_cm1": 638.43,
+      "symmetry_C3v": "A1 (out-of-plane, Raman+IR)",
+      "atomic_weights": {
+        "O": 0.453,
+        "Al": 0.27,
+        "Li": 0.137,
+        "B": 0.105
+      }
+    },
+    {
+      "mode": 21,
+      "freq_cm1": 741.33,
+      "symmetry_C3v": "A1 (out-of-plane, Raman+IR)",
+      "atomic_weights": {
+        "B": 0.998
+      }
+    }
+  ]
+}

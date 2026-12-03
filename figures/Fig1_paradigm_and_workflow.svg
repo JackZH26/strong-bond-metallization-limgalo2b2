@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620">
+<rect width="1200" height="620" fill="#FFFFFF"/>
+<defs>
+<marker id="arr_navy" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 0 1.2 L 9.5 5 L 0 8.8 z" fill="#3C5488"/></marker>
+<marker id="arr_coral" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 0 1.2 L 9.5 5 L 0 8.8 z" fill="#E64B35"/></marker>
+<marker id="arr_teal" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 0 1.2 L 9.5 5 L 0 8.8 z" fill="#00A087"/></marker>
+</defs>
+<text x="22.00" y="28.00" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="bold" fill="#000000" text-anchor="start">a</text>
+<text x="39.00" y="28.00" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" fill="#111827" text-anchor="start">Strong-bond-metallization-guided LLM–DFT closed-loop methodology</text>
+<rect x="22.00" y="42.00" width="690.00" height="555.00" rx="8" fill="#FAFAFC" stroke="#D1D5DB" stroke-width="1.0"/>
+<rect x="45.00" y="62.00" width="644.00" height="68.00" rx="6" fill="#EEF2FA" stroke="#3C5488" stroke-width="1.5"/>
+<text x="367.00" y="84.00" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" fill="#3C5488" text-anchor="middle">1. Physical Design Principle: Strong-Bond Electron Metallization (Tao Xiang)</text>
+<text x="367.00" y="103.00" font-family="Arial, Helvetica, sans-serif" font-size="10.2" font-weight="normal" fill="#111827" text-anchor="middle">Route A: direct metallization of host Al–O bonds  |  Route B: rigid polar [AlO2]- spacer activating covalent B2 / NiO2 layers</text>
+<text x="367.00" y="119.00" font-family="Arial, Helvetica, sans-serif" font-size="9.6" font-weight="normal" fill="#4B5563" text-anchor="middle">Prior constraint replaces blind compositional enumeration; separates structure, metallicity, host role, and pairing.</text>
+<line x1="367.00" y1="130.00" x2="367.00" y2="152.00" stroke="#3C5488" stroke-width="1.8" marker-end="url(#arr_navy)"/>
+<rect x="45.00" y="154.00" width="644.00" height="92.00" rx="6" fill="#E6F5F2" stroke="#00A087" stroke-width="1.5"/>
+<text x="367.00" y="175.00" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="bold" fill="#006D5B" text-anchor="middle">2. Mechanistic LLM + Governance Harness (Proxy-Free: No ML Potentials or ML Tc Models)</text>
+<rect x="60.00" y="184.00" width="196.00" height="54.00" rx="4" fill="#FFFFFF" stroke="#00A087" stroke-width="0.9"/>
+<text x="158.00" y="198.00" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="bold" fill="#006D5B" text-anchor="middle">Prompt Contract</text>
+<text x="158.00" y="211.00" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" fill="#111827" text-anchor="middle">GOAL.md v5 &amp; AGENTS.md</text>
+<text x="158.00" y="223.00" font-family="Arial, Helvetica, sans-serif" font-size="8.8" font-weight="normal" fill="#4B5563" text-anchor="middle">Originality-first, 3-tier gates</text>
+<text x="158.00" y="234.00" font-family="Arial, Helvetica, sans-serif" font-size="8.8" font-weight="normal" fill="#4B5563" text-anchor="middle">3-question strategy audit</text>
+<rect x="268.00" y="184.00" width="196.00" height="54.00" rx="4" fill="#FFFFFF" stroke="#00A087" stroke-width="0.9"/>
+<text x="366.00" y="198.00" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="bold" fill="#006D5B" text-anchor="middle">Execution Harness</text>
+<text x="366.00" y="211.00" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" fill="#111827" text-anchor="middle">Codex -&gt; Cindy + engine_v6</text>
+<text x="366.00" y="223.00" font-family="Arial, Helvetica, sans-serif" font-size="8.8" font-weight="normal" fill="#4B5563" text-anchor="middle">4-MPI k-pool, L0/L1/L2</text>
+<text x="366.00" y="234.00" font-family="Arial, Helvetica, sans-serif" font-size="8.8" font-weight="normal" fill="#4B5563" text-anchor="middle">SHA-256 provenance guard</text>
+<rect x="476.00" y="184.00" width="196.00" height="54.00" rx="4" fill="#FFFFFF" stroke="#00A087" stroke-width="0.9"/>
+<text x="574.00" y="198.00" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="bold" fill="#006D5B" text-anchor="middle">General-Purpose LLM</text>
+<text x="574.00" y="211.00" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" fill="#111827" text-anchor="middle">GPT-Astra6 -&gt; Gemini 4</text>
+<text x="574.00" y="223.00" font-family="Arial, Helvetica, sans-serif" font-size="8.8" font-weight="normal" fill="#4B5563" text-anchor="middle">Propose mechanisms, controls,</text>
+<text x="574.00" y="234.00" font-family="Arial, Helvetica, sans-serif" font-size="8.8" font-weight="normal" fill="#4B5563" text-anchor="middle">competing hypotheses &amp; pivots</text>
+<line x1="367.00" y1="246.00" x2="367.00" y2="268.00" stroke="#3C5488" stroke-width="1.8" marker-end="url(#arr_navy)"/>
+<rect x="45.00" y="270.00" width="644.00" height="196.00" rx="6" fill="#FFFFFF" stroke="#3C5488" stroke-width="1.4"/>
+<text x="367.00" y="290.00" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="bold" fill="#3C5488" text-anchor="middle">3. Four-Gate Progressive DFT / DFPT Falsification Funnel (1x Apple M4 Pro Mac mini)</text>
+<rect x="87.00" y="302.00" width="560.00" height="31.00" rx="4" fill="#8491B4" stroke="none" stroke-width="1" opacity="0.14"/>
+<rect x="87.00" y="302.00" width="5.00" height="31.00" rx="2" fill="#8491B4" stroke="none" stroke-width="1"/>
+<text x="100.00" y="315.00" font-family="Arial, Helvetica, sans-serif" font-size="9.8" font-weight="bold" fill="#111827" text-anchor="start">Gate 0: Originality</text>
+<text x="100.00" y="328.00" font-family="Arial, Helvetica, sans-serif" font-size="8.6" font-weight="normal" fill="#4B5563" text-anchor="start">5-DB prior-art audit (Alexandria/MP/MC3D/JARVIS/NOMAD) + spglib + bond check</text>
+<rect x="122.00" y="340.00" width="490.00" height="31.00" rx="4" fill="#4DBBD5" stroke="none" stroke-width="1" opacity="0.14"/>
+<rect x="122.00" y="340.00" width="5.00" height="31.00" rx="2" fill="#4DBBD5" stroke="none" stroke-width="1"/>
+<text x="135.00" y="353.00" font-family="Arial, Helvetica, sans-serif" font-size="9.8" font-weight="bold" fill="#111827" text-anchor="start">Tier-1: Retention</text>
+<text x="135.00" y="366.00" font-family="Arial, Helvetica, sans-serif" font-size="8.6" font-weight="normal" fill="#4B5563" text-anchor="start">vc-relax -&gt; cold SCF (F&lt;=0.02 eV/A, |s|&lt;=0.05 GPa) + dynmat ASR Gamma + nspin=2</text>
+<rect x="157.00" y="378.00" width="420.00" height="31.00" rx="4" fill="#3C5488" stroke="none" stroke-width="1" opacity="0.14"/>
+<rect x="157.00" y="378.00" width="5.00" height="31.00" rx="2" fill="#3C5488" stroke="none" stroke-width="1"/>
+<text x="170.00" y="391.00" font-family="Arial, Helvetica, sans-serif" font-size="9.8" font-weight="bold" fill="#111827" text-anchor="start">Tier-2: Pairing</text>
+<text x="170.00" y="404.00" font-family="Arial, Helvetica, sans-serif" font-size="8.6" font-weight="normal" fill="#4B5563" text-anchor="start">BZ q-grid DFPT+EPC anchored to MgB2/AlB2 + matched isostructural Al-&gt;Ga control</text>
+<rect x="192.00" y="416.00" width="350.00" height="31.00" rx="4" fill="#00A087" stroke="none" stroke-width="1" opacity="0.14"/>
+<rect x="192.00" y="416.00" width="5.00" height="31.00" rx="2" fill="#00A087" stroke="none" stroke-width="1"/>
+<text x="205.00" y="429.00" font-family="Arial, Helvetica, sans-serif" font-size="9.8" font-weight="bold" fill="#111827" text-anchor="start">Tier-3: Replication</text>
+<text x="205.00" y="442.00" font-family="Arial, Helvetica, sans-serif" font-size="8.6" font-weight="normal" fill="#4B5563" text-anchor="start">Cross-XC/PP (PBEsol-ONCV) + 3D q332 + A/M DFPT + 38-phase hull + defects + exp. veto</text>
+<line x1="689.00" y1="368.00" x2="703.00" y2="368.00" stroke="#E64B35" stroke-width="1.8"/>
+<line x1="703.00" y1="368.00" x2="703.00" y2="196.00" stroke="#E64B35" stroke-width="1.8"/>
+<line x1="703.00" y1="196.00" x2="691.00" y2="196.00" stroke="#E64B35" stroke-width="1.8" marker-end="url(#arr_coral)"/>
+<text x="699.00" y="285.00" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="bold" fill="#E64B35" text-anchor="middle" transform="rotate(-90 699.00 285.00)">Falsification -&gt; Pivot</text>
+<line x1="367.00" y1="466.00" x2="367.00" y2="488.00" stroke="#00A087" stroke-width="1.8" marker-end="url(#arr_teal)"/>
+<rect x="45.00" y="490.00" width="644.00" height="92.00" rx="6" fill="#FEF6E6" stroke="#E69F00" stroke-width="1.5"/>
+<text x="367.00" y="511.00" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="bold" fill="#92400E" text-anchor="middle">4. Frozen Theoretical Discovery Milestone (GOAL.md v5: discovery_goal_met = true)</text>
+<text x="367.00" y="530.00" font-family="Arial, Helvetica, sans-serif" font-size="9.8" font-weight="normal" fill="#111827" text-anchor="middle">Tier-3 (1): LiMgAlO2B2-S2 (P3m1 #156) — 10/10 direct DFPT positive (PBE &amp; PBEsol), 3D 3x3x2 0/14,007 neg modes</text>
+<text x="367.00" y="546.00" font-family="Arial, Helvetica, sans-serif" font-size="9.8" font-weight="normal" fill="#111827" text-anchor="middle">Isotropic 3D Tc = 42.3 / 34.0 K  |  MgB2-calibrated two-gap Tc = 41.1–55.9 K (center 49.8 K)  |  Al-&gt;Ga +94% N(EF)</text>
+<text x="367.00" y="563.00" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" fill="#4B5563" text-anchor="middle">Intercepted Tier-2 (1): Li2AlO2B2-S2 (M-point -257.8 cm^-1 soft mode)  |  Tier-1 (2): NaMgAlO2B2-S2, Al8O8CN</text>
+<text x="736.00" y="28.00" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="bold" fill="#000000" text-anchor="start">b</text>
+<text x="753.00" y="28.00" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" fill="#111827" text-anchor="start">Desktop compute audit (765 QE runs, 132.6 wall-h)</text>
+<rect x="778.00" y="62.00" width="395.00" height="195.00" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<text x="778.00" y="56.00" font-family="Arial, Helvetica, sans-serif" font-size="9.8" font-weight="bold" fill="#4B5563" text-anchor="start">Phase I (14 d: GPT-Astra6 / v1–v5) vs Phase II (3.5 d: Gemini 4 / v6)</text>
+<rect x="983.00" y="66.00" width="11.00" height="11.00" rx="2" fill="#8491B4" stroke="none" stroke-width="1"/>
+<text x="999.00" y="75.00" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" fill="#111827" text-anchor="start">Phase I (R001–R379)</text>
+<rect x="983.00" y="82.00" width="11.00" height="11.00" rx="2" fill="#00A087" stroke="none" stroke-width="1"/>
+<text x="999.00" y="91.00" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" fill="#111827" text-anchor="start">Phase II (R380–T387)</text>
+<text x="772.00" y="119.00" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="normal" fill="#111827" text-anchor="end">DFT runs</text>
+<rect x="782.00" y="106.00" width="202.58" height="11.00" rx="2" fill="#8491B4" stroke="none" stroke-width="1"/>
+<text x="988.58" y="115.00" font-family="Arial, Helvetica, sans-serif" font-size="8.6" font-weight="normal" fill="#4B5563" text-anchor="start">344</text>
+<rect x="782.00" y="119.00" width="247.92" height="11.00" rx="2" fill="#00A087" stroke="none" stroke-width="1"/>
+<text x="1033.92" y="128.00" font-family="Arial, Helvetica, sans-serif" font-size="8.8" font-weight="bold" fill="#006D5B" text-anchor="start">421</text>
+<text x="772.00" y="149.00" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="normal" fill="#111827" text-anchor="end">Wall time (h)</text>
+<rect x="782.00" y="136.00" width="245.52" height="11.00" rx="2" fill="#8491B4" stroke="none" stroke-width="1"/>
+<text x="1031.52" y="145.00" font-family="Arial, Helvetica, sans-serif" font-size="8.6" font-weight="normal" fill="#4B5563" text-anchor="start">92.7h</text>
+<rect x="782.00" y="149.00" width="105.90" height="11.00" rx="2" fill="#00A087" stroke="none" stroke-width="1"/>
+<text x="891.90" y="158.00" font-family="Arial, Helvetica, sans-serif" font-size="8.8" font-weight="bold" fill="#006D5B" text-anchor="start">40.0h</text>
+<text x="772.00" y="179.00" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="normal" fill="#111827" text-anchor="end">Core-hours</text>
+<rect x="782.00" y="166.00" width="136.40" height="11.00" rx="2" fill="#8491B4" stroke="none" stroke-width="1"/>
+<text x="922.40" y="175.00" font-family="Arial, Helvetica, sans-serif" font-size="8.6" font-weight="normal" fill="#4B5563" text-anchor="start">92.7</text>
+<rect x="782.00" y="179.00" width="235.26" height="11.00" rx="2" fill="#00A087" stroke="none" stroke-width="1"/>
+<text x="1021.26" y="188.00" font-family="Arial, Helvetica, sans-serif" font-size="8.8" font-weight="bold" fill="#006D5B" text-anchor="start">159.8</text>
+<text x="772.00" y="209.00" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="normal" fill="#111827" text-anchor="end">ph.x DFPT runs</text>
+<rect x="782.00" y="196.00" width="2.00" height="11.00" rx="2" fill="#8491B4" stroke="none" stroke-width="1"/>
+<text x="788.00" y="205.00" font-family="Arial, Helvetica, sans-serif" font-size="8.6" font-weight="normal" fill="#4B5563" text-anchor="start">0</text>
+<rect x="782.00" y="209.00" width="222.60" height="11.00" rx="2" fill="#00A087" stroke="none" stroke-width="1"/>
+<text x="1008.60" y="218.00" font-family="Arial, Helvetica, sans-serif" font-size="8.8" font-weight="bold" fill="#006D5B" text-anchor="start">42</text>
+<text x="772.00" y="239.00" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="normal" fill="#111827" text-anchor="end">Accepted tiers*</text>
+<rect x="782.00" y="226.00" width="2.00" height="11.00" rx="2" fill="#8491B4" stroke="none" stroke-width="1"/>
+<text x="788.00" y="235.00" font-family="Arial, Helvetica, sans-serif" font-size="8.6" font-weight="normal" fill="#4B5563" text-anchor="start">0</text>
+<rect x="782.00" y="239.00" width="212.00" height="11.00" rx="2" fill="#00A087" stroke="none" stroke-width="1"/>
+<text x="998.00" y="248.00" font-family="Arial, Helvetica, sans-serif" font-size="8.8" font-weight="bold" fill="#006D5B" text-anchor="start">4</text>
+<line x1="782.00" y1="102.00" x2="782.00" y2="257.00" stroke="#1F2937" stroke-width="1.1"/>
+<text x="778.00" y="274.00" font-family="Arial, Helvetica, sans-serif" font-size="8.4" font-weight="normal" fill="#4B5563" text-anchor="start">*Total distinct candidates reaching &gt;=Tier-1 (Phase I: 0/0/0; Phase II: 2 T1, 1 T2, 1 T3).</text>
+<text x="778.00" y="287.00" font-family="Arial, Helvetica, sans-serif" font-size="8.4" font-weight="normal" fill="#E64B35" text-anchor="start" font-style="italic">Note: Model switch and Strategy v6 harness upgrade co-varied (not a controlled ablation).</text>
+<text x="736.00" y="318.00" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="bold" fill="#000000" text-anchor="start">c</text>
+<text x="753.00" y="318.00" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" fill="#111827" text-anchor="start">Phase II breakdown by milestone stage (39.96 wall-h)</text>
+<line x1="903.00" y1="350.00" x2="903.00" y2="532.00" stroke="#E5E7EB" stroke-width="0.9"/>
+<text x="903.00" y="547.00" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" fill="#4B5563" text-anchor="middle">0</text>
+<line x1="960.50" y1="350.00" x2="960.50" y2="532.00" stroke="#E5E7EB" stroke-width="0.9"/>
+<text x="960.50" y="547.00" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" fill="#4B5563" text-anchor="middle">5</text>
+<line x1="1018.00" y1="350.00" x2="1018.00" y2="532.00" stroke="#E5E7EB" stroke-width="0.9"/>
+<text x="1018.00" y="547.00" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" fill="#4B5563" text-anchor="middle">10</text>
+<line x1="1075.50" y1="350.00" x2="1075.50" y2="532.00" stroke="#E5E7EB" stroke-width="0.9"/>
+<text x="1075.50" y="547.00" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" fill="#4B5563" text-anchor="middle">15</text>
+<line x1="1133.00" y1="350.00" x2="1133.00" y2="532.00" stroke="#E5E7EB" stroke-width="0.9"/>
+<text x="1133.00" y="547.00" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" fill="#4B5563" text-anchor="middle">20</text>
+<line x1="903.00" y1="532.00" x2="1133.00" y2="532.00" stroke="#1F2937" stroke-width="1.1"/>
+<line x1="903.00" y1="350.00" x2="903.00" y2="532.00" stroke="#1F2937" stroke-width="1.1"/>
+<text x="1018.00" y="565.00" font-family="Arial, Helvetica, sans-serif" font-size="9.4" font-weight="normal" fill="#111827" text-anchor="middle">Wall time on Mac mini M4 Pro (hours; 4-MPI = 4x core-h)</text>
+<text x="897.00" y="375.00" font-family="Arial, Helvetica, sans-serif" font-size="9.4" font-weight="normal" fill="#111827" text-anchor="end">R380–R382 (Al8O8CN T1)</text>
+<rect x="903.00" y="362.00" width="50.98" height="20.00" rx="3" fill="#3C5488" stroke="none" stroke-width="1" opacity="0.88"/>
+<text x="959.98" y="375.00" font-family="Arial, Helvetica, sans-serif" font-size="8.6" font-weight="bold" fill="#111827" text-anchor="start">4.4h (55r, 1ph)</text>
+<text x="897.00" y="409.00" font-family="Arial, Helvetica, sans-serif" font-size="9.4" font-weight="normal" fill="#111827" text-anchor="end">R383–R385 (Interfaces)</text>
+<rect x="903.00" y="396.00" width="65.68" height="20.00" rx="3" fill="#8491B4" stroke="none" stroke-width="1" opacity="0.88"/>
+<text x="974.68" y="409.00" font-family="Arial, Helvetica, sans-serif" font-size="8.6" font-weight="bold" fill="#111827" text-anchor="start">5.7h (53r, 0ph)</text>
+<text x="897.00" y="443.00" font-family="Arial, Helvetica, sans-serif" font-size="9.4" font-weight="normal" fill="#111827" text-anchor="end">Plan63 (6 Tracks)</text>
+<rect x="903.00" y="430.00" width="75.09" height="20.00" rx="3" fill="#4DBBD5" stroke="none" stroke-width="1" opacity="0.88"/>
+<text x="984.10" y="443.00" font-family="Arial, Helvetica, sans-serif" font-size="8.6" font-weight="bold" fill="#111827" text-anchor="start">6.5h (58r, 14ph)</text>
+<text x="897.00" y="477.00" font-family="Arial, Helvetica, sans-serif" font-size="9.4" font-weight="normal" fill="#111827" text-anchor="end">T386 (P3m1-S2 T2)</text>
+<rect x="903.00" y="464.00" width="147.72" height="20.00" rx="3" fill="#E69F00" stroke="none" stroke-width="1" opacity="0.88"/>
+<text x="1056.72" y="477.00" font-family="Arial, Helvetica, sans-serif" font-size="8.6" font-weight="bold" fill="#111827" text-anchor="start">12.8h (81r, 16ph)</text>
+<text x="897.00" y="511.00" font-family="Arial, Helvetica, sans-serif" font-size="9.4" font-weight="normal" fill="#111827" text-anchor="end">T387 (Tier-3 Audit)</text>
+<rect x="903.00" y="498.00" width="120.07" height="20.00" rx="3" fill="#00A087" stroke="none" stroke-width="1" opacity="0.88"/>
+<text x="1029.07" y="511.00" font-family="Arial, Helvetica, sans-serif" font-size="8.6" font-weight="bold" fill="#111827" text-anchor="start">10.4h (174r, 11ph)</text>
+</svg>

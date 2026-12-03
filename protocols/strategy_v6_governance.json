@@ -1,0 +1,98 @@
+{
+  "schema": "al-o-material-decision-stage/6",
+  "stage_id": "strategy-v6-20261130-funnel-and-parallel-closure",
+  "approved_by_pi": true,
+  "approved_at_local": "2026-11-30T11:08:14+08:00",
+  "strategy_report": "docs/60-strategy-optimization-v6-2026-11-30.md",
+  "inherits_goal_and_scientific_tiers_from": "GOAL.md",
+  "scientific_goal_changed": false,
+  "tier_acceptance_changed": false,
+  "scwiki_priority_preserved": true,
+  "storage_lifecycle_policy": {
+    "L0_permanent_provenance": [
+      "input.in",
+      "stdout.txt",
+      "stderr-and-time.txt",
+      "data-file-schema.xml",
+      "*.UPF",
+      "run_metadata.json",
+      "accepted-snapshots/**",
+      "logs/**",
+      "evidence/**"
+    ],
+    "L1_active_and_reference_cache_max_gib": 25,
+    "L2_closed_scratch_binaries": "hash_to_manifest_then_unlink",
+    "disk_free_hard_floor_gib": 30,
+    "disk_free_target_gib": 100
+  },
+  "compute_resource_policy": {
+    "max_concurrent_heavy_qe_jobs": 1,
+    "mpi_ranks_allowed": [
+      1,
+      2,
+      4
+    ],
+    "k_pool_parallelism_preferred": true,
+    "omp_threads": 1,
+    "blas_threads": 1,
+    "process_nice": 10,
+    "sampled_rss_limit_standard_gib": 12,
+    "sampled_rss_limit_large_cell_gib": 16,
+    "admission_gate": {
+      "no_active_qe_processes": true,
+      "scwiki_cpu_percent_max": 10.0,
+      "cpu_idle_percent_min_two_samples": 45.0,
+      "system_free_plus_inactive_min_gib": 14.0,
+      "disk_free_min_gib": 30.0,
+      "legacy_macos_load1_hard_gate_removed": true
+    },
+    "runtime_guards": {
+      "system_free_plus_inactive_floor_gib": 8.0,
+      "sampling_interval_initial_s": 0.5,
+      "sampling_interval_steady_s": 5.0
+    }
+  },
+  "engineering_governance": {
+    "canonical_engine_library": "scripts/engine_v6",
+    "per_round_wrapper_cloning_prohibited": true,
+    "stage_in_one_execution": true,
+    "target_dft_active_round_ratio_min": 0.75
+  },
+  "four_gate_scientific_funnel": {
+    "Gate0_offline_admission": {
+      "max_minutes": 3,
+      "checks": [
+        "scoped_prior_art_and_prototype_equivalence",
+        "bond_distance_and_spglib_symmetry_audit",
+        "balanced_isodesmic_or_oxide_exchange_reaction",
+        "falsifiable_Al_role_and_pairing_track_declaration"
+      ]
+    },
+    "Gate1_coarse_triage": {
+      "ecutwfc_ry": 50,
+      "symmetry_enabled": true,
+      "max_relax_steps": 15,
+      "reject_if_decomp_above_mev_per_atom": 150.0,
+      "reject_if_uncompensated_bandgap_above_ev": 0.5
+    },
+    "Gate2_tier1_stationarity_closure": {
+      "warm_start_from_verified_endpoint_allowed": true,
+      "symmetry_enabled_unless_broken_mode_tested": true,
+      "nspin1_allowed_when_zero_moment_verified": true,
+      "max_bfgs_steps_per_window": 35,
+      "controlled_checkpoint_continuations_max": 1,
+      "mandatory_final_fixed_basis_cold_scf": {
+        "ecutwfc_ry": 60,
+        "ecutrho_ry": 480,
+        "conv_thr_ry": 1e-09,
+        "max_force_ev_per_angstrom": 0.02057,
+        "max_principal_stress_gpa_3d": 0.05,
+        "spin_stability_recheck_required": true
+      }
+    },
+    "Gate3_tier2_pairing_tracks": {
+      "conventional_epc_track": "ph.x + q2r.x + matdyn.x dynamical stability and lambda/Tc calibrated against local MgB2/AlB2 anchors",
+      "unconventional_correlated_track": "matched J_ij, t_perp/t_par, crystal-field splitting and chi0(q) relative to Al-free/Ga-substituted controls and experimental parent benchmark"
+    }
+  }
+}

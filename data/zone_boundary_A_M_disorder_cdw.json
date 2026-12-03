@@ -1,0 +1,315 @@
+{
+  "zone_boundary_A_check": {
+    "started_utc": "2026-12-02T23:41:19.840933+00:00",
+    "checks": {
+      "Li2AlO2B2_S2_pbe": {
+        "label": "Li2AlO2B2_S2_pbe",
+        "mode": "pbe",
+        "a_ang": 2.89835,
+        "c_ang": 8.74638,
+        "qz_cart_2pi_over_a": 0.165688,
+        "status": "completed_accepted",
+        "wall_s": 257.2,
+        "min_freq_cm1": 81.76,
+        "stable_at_A": true,
+        "all_freqs_cm1": [
+          81.76,
+          81.76,
+          97.8,
+          97.8,
+          129.73,
+          208.66,
+          303.34,
+          303.34,
+          332.15,
+          332.15,
+          339.76,
+          339.76,
+          437.29,
+          452.95,
+          452.95,
+          518.31,
+          550.42,
+          550.42,
+          593.18,
+          682.54,
+          718.32
+        ]
+      },
+      "Li2AlO2B2_S2_pbesol": {
+        "label": "Li2AlO2B2_S2_pbesol",
+        "mode": "pbesol",
+        "a_ang": 2.88153,
+        "c_ang": 8.67286,
+        "qz_cart_2pi_over_a": 0.166124,
+        "status": "completed_accepted",
+        "wall_s": 237.1,
+        "min_freq_cm1": -31.32,
+        "stable_at_A": false,
+        "all_freqs_cm1": [
+          -31.32,
+          -31.32,
+          71.65,
+          71.65,
+          128.58,
+          209.51,
+          267.77,
+          267.77,
+          328.5,
+          328.5,
+          364.35,
+          364.35,
+          453.52,
+          470.4,
+          470.4,
+          524.04,
+          581.14,
+          680.58,
+          680.58,
+          691.82,
+          731.05
+        ]
+      },
+      "LiMgAlO2B2_S2_pbe": {
+        "label": "LiMgAlO2B2_S2_pbe",
+        "mode": "pbe",
+        "a_ang": 2.98306,
+        "c_ang": 8.54075,
+        "qz_cart_2pi_over_a": 0.174637,
+        "status": "completed_accepted",
+        "wall_s": 287.4,
+        "min_freq_cm1": 62.58,
+        "stable_at_A": true,
+        "all_freqs_cm1": [
+          62.58,
+          62.58,
+          97.5,
+          97.5,
+          136.99,
+          212.39,
+          212.39,
+          229.15,
+          294.34,
+          294.34,
+          399.78,
+          457.44,
+          457.44,
+          485.74,
+          485.74,
+          510.74,
+          609.76,
+          631.46,
+          631.52,
+          631.52,
+          738.13
+        ]
+      }
+    },
+    "updated_utc": "2026-12-02T23:55:12.254841+00:00"
+  },
+  "wave3a_highsym_A_M": {
+    "started_utc": "2026-12-03T00:42:17.117318+00:00",
+    "high_sym_dfpt": {
+      "LiMgAlO2B2_S2_A_pbesol": {
+        "label": "LiMgAlO2B2_S2_A_pbesol",
+        "mode": "pbesol",
+        "q_cart_2pi_over_a": [
+          0.0,
+          0.0,
+          0.175104
+        ],
+        "status": "completed_accepted",
+        "wall_s": 322.7,
+        "min_freq_cm1": 47.97,
+        "stable": true,
+        "all_freqs_cm1": [
+          47.97,
+          47.97,
+          85.39,
+          85.39,
+          142.63,
+          228.25,
+          241.42,
+          241.42,
+          310.43,
+          310.43,
+          412.23,
+          463.29,
+          463.29,
+          504.34,
+          504.34,
+          518.88,
+          595.83,
+          595.83,
+          625.47,
+          639.24,
+          735.45
+        ]
+      },
+      "Li2AlO2B2_S2_M_pbe": {
+        "label": "Li2AlO2B2_S2_M_pbe",
+        "mode": "pbe",
+        "q_cart_2pi_over_a": [
+          0.5,
+          0.288675,
+          0.0
+        ],
+        "status": "completed_accepted",
+        "wall_s": 559.6,
+        "min_freq_cm1": -257.8,
+        "stable": false,
+        "all_freqs_cm1": [
+          -257.8,
+          278.44,
+          281.75,
+          313.87,
+          333.51,
+          335.9,
+          355.98,
+          358.34,
+          367.0,
+          387.46,
+          410.48,
+          433.11,
+          446.07,
+          488.26,
+          520.39,
+          523.8,
+          591.55,
+          624.25,
+          646.33,
+          834.7,
+          846.41
+        ]
+      },
+      "LiMgAlO2B2_S2_M_pbe": {
+        "label": "LiMgAlO2B2_S2_M_pbe",
+        "mode": "pbe",
+        "q_cart_2pi_over_a": [
+          0.5,
+          0.288675,
+          0.0
+        ],
+        "status": "completed_accepted",
+        "wall_s": 569.7,
+        "min_freq_cm1": 180.74,
+        "stable": true,
+        "all_freqs_cm1": [
+          180.74,
+          248.95,
+          263.53,
+          272.58,
+          279.75,
+          332.06,
+          371.44,
+          391.63,
+          416.23,
+          431.45,
+          465.88,
+          497.28,
+          500.29,
+          537.05,
+          555.87,
+          567.19,
+          578.51,
+          617.57,
+          847.02,
+          862.89,
+          876.91
+        ]
+      }
+    },
+    "pbesol_2c_well_depth": {},
+    "updated_utc": "2026-12-03T01:07:26.059379+00:00"
+  },
+  "wave3b_M_pbesol_disorder_cdw": {
+    "started_utc": "2026-12-03T01:09:36.864727+00:00",
+    "LiMgAlO2B2_S2_M_pbesol": {
+      "label": "LiMgAlO2B2_S2_M_pbesol",
+      "mode": "pbesol",
+      "q_cart_2pi_over_a": [
+        0.5,
+        0.288675,
+        0.0
+      ],
+      "status": "completed_accepted",
+      "wall_s": 791.5,
+      "min_freq_cm1": 190.42,
+      "stable": true,
+      "all_freqs_cm1": [
+        190.42,
+        260.15,
+        281.26,
+        287.26,
+        288.06,
+        334.87,
+        374.9,
+        399.01,
+        421.48,
+        433.65,
+        474.1,
+        496.33,
+        515.22,
+        542.12,
+        565.71,
+        572.52,
+        583.25,
+        622.56,
+        849.69,
+        886.71,
+        911.83
+      ]
+    },
+    "updated_utc": "2026-12-03T01:57:07.056241+00:00",
+    "pbesol_al_vs_ga_dos": {
+      "LiMgAlO2B2_S2": {
+        "N_EF_per_B2": 0.4667,
+        "Ef_eV": 9.8002,
+        "crossing_bands": [
+          16,
+          17,
+          18
+        ]
+      },
+      "LiMgGaO2B2_S2": {
+        "N_EF_per_B2": 0.2398,
+        "Ef_eV": 10.2057,
+        "crossing_bands": [
+          22,
+          23
+        ]
+      },
+      "Al_boost_pct": 94.62
+    },
+    "LiMgAlO2B2_50_50_mixed_2x1x1": {
+      "status": "attempt_incomplete_or_failed",
+      "dE_mixed_minus_ordered_meV_per_atom": -3.934,
+      "N_EF_per_B2_ordered": 0.4466,
+      "N_EF_per_B2_mixed50": 0.3473,
+      "B_B_bond_lengths_ang": [
+        1.6952,
+        1.723,
+        1.723,
+        1.7268
+      ],
+      "B2_honeycomb_intact": true,
+      "metallic_preserved": true,
+      "wall_s": 1204.8
+    },
+    "Li2AlO2B2_M_CDW_downhill_2x1x1": {
+      "status": "completed_accepted",
+      "dE_CDW_minus_S2_meV_per_atom": -0.667,
+      "N_EF_per_B2_S2": 0.4999,
+      "N_EF_per_B2_CDW": 0.3545,
+      "B_B_bond_lengths_ang": [
+        1.6638,
+        1.666,
+        1.6699,
+        1.6954
+      ],
+      "CDW_peierls_distortion_confirmed": false,
+      "still_metallic_after_CDW": true,
+      "wall_s": 584.6
+    }
+  }
+}

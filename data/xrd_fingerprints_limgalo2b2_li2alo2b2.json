@@ -1,0 +1,709 @@
+{
+  "Li2AlO2B2_S2": {
+    "a_ang": 2.8983,
+    "c_ang": 8.7464,
+    "density_g_cm3": 2.466,
+    "top_peaks": [
+      {
+        "two_theta_deg": 10.113,
+        "intensity": 100.0,
+        "d_spacing_ang": 8.7464,
+        "hkls": [
+          [
+            0,
+            0,
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "two_theta_deg": 20.307,
+        "intensity": 37.9,
+        "d_spacing_ang": 4.3732,
+        "hkls": [
+          [
+            0,
+            0,
+            0,
+            2
+          ]
+        ]
+      },
+      {
+        "two_theta_deg": 41.48,
+        "intensity": 32.6,
+        "d_spacing_ang": 2.1769,
+        "hkls": [
+          [
+            1,
+            0,
+            -1,
+            2
+          ]
+        ]
+      },
+      {
+        "two_theta_deg": 47.817,
+        "intensity": 20.3,
+        "d_spacing_ang": 1.9022,
+        "hkls": [
+          [
+            1,
+            0,
+            -1,
+            3
+          ]
+        ]
+      },
+      {
+        "two_theta_deg": 64.278,
+        "intensity": 14.3,
+        "d_spacing_ang": 1.4492,
+        "hkls": [
+          [
+            2,
+            -1,
+            -1,
+            0
+          ]
+        ]
+      },
+      {
+        "two_theta_deg": 55.755,
+        "intensity": 13.4,
+        "d_spacing_ang": 1.6487,
+        "hkls": [
+          [
+            1,
+            0,
+            -1,
+            4
+          ]
+        ]
+      },
+      {
+        "two_theta_deg": 37.269,
+        "intensity": 13.3,
+        "d_spacing_ang": 2.4127,
+        "hkls": [
+          [
+            1,
+            0,
+            -1,
+            1
+          ]
+        ]
+      },
+      {
+        "two_theta_deg": 64.983,
+        "intensity": 8.0,
+        "d_spacing_ang": 1.4351,
+        "hkls": [
+          [
+            1,
+            0,
+            -1,
+            5
+          ]
+        ]
+      },
+      {
+        "two_theta_deg": 75.406,
+        "intensity": 5.4,
+        "d_spacing_ang": 1.2606,
+        "hkls": [
+          [
+            1,
+            0,
+            -1,
+            6
+          ]
+        ]
+      }
+    ],
+    "low_angle_basal_001_002": [
+      {
+        "two_theta_deg": 10.113,
+        "intensity": 100.0,
+        "d_spacing_ang": 8.7464,
+        "hkls": [
+          [
+            0,
+            0,
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "two_theta_deg": 20.307,
+        "intensity": 37.9,
+        "d_spacing_ang": 4.3732,
+        "hkls": [
+          [
+            0,
+            0,
+            0,
+            2
+          ]
+        ]
+      }
+    ]
+  },
+  "LiMgAlO2B2_S2": {
+    "a_ang": 2.9831,
+    "c_ang": 8.5408,
+    "density_g_cm3": 2.822,
+    "top_peaks": [
+      {
+        "two_theta_deg": 10.358,
+        "intensity": 100.0,
+        "d_spacing_ang": 8.5408,
+        "hkls": [
+          [
+            0,
+            0,
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "two_theta_deg": 40.824,
+        "intensity": 73.8,
+        "d_spacing_ang": 2.2104,
+        "hkls": [
+          [
+            1,
+            0,
+            -1,
+            2
+          ]
+        ]
+      },
+      {
+        "two_theta_deg": 47.527,
+        "intensity": 35.9,
+        "d_spacing_ang": 1.9131,
+        "hkls": [
+          [
+            1,
+            0,
+            -1,
+            3
+          ]
+        ]
+      },
+      {
+        "two_theta_deg": 62.244,
+        "intensity": 28.3,
+        "d_spacing_ang": 1.4915,
+        "hkls": [
+          [
+            2,
+            -1,
+            -1,
+            0
+          ]
+        ]
+      },
+      {
+        "two_theta_deg": 20.801,
+        "intensity": 22.0,
+        "d_spacing_ang": 4.2704,
+        "hkls": [
+          [
+            0,
+            0,
+            0,
+            2
+          ]
+        ]
+      },
+      {
+        "two_theta_deg": 55.863,
+        "intensity": 16.9,
+        "d_spacing_ang": 1.6458,
+        "hkls": [
+          [
+            1,
+            0,
+            -1,
+            4
+          ]
+        ]
+      },
+      {
+        "two_theta_deg": 65.511,
+        "intensity": 14.5,
+        "d_spacing_ang": 1.4249,
+        "hkls": [
+          [
+            1,
+            0,
+            -1,
+            5
+          ]
+        ]
+      },
+      {
+        "two_theta_deg": 36.331,
+        "intensity": 12.6,
+        "d_spacing_ang": 2.4728,
+        "hkls": [
+          [
+            1,
+            0,
+            -1,
+            1
+          ]
+        ]
+      },
+      {
+        "two_theta_deg": 77.149,
+        "intensity": 9.3,
+        "d_spacing_ang": 1.2364,
+        "hkls": [
+          [
+            2,
+            0,
+            -2,
+            2
+          ]
+        ]
+      },
+      {
+        "two_theta_deg": 34.725,
+        "intensity": 6.6,
+        "d_spacing_ang": 2.5834,
+        "hkls": [
+          [
+            1,
+            0,
+            -1,
+            0
+          ]
+        ]
+      }
+    ],
+    "low_angle_basal_001_002": [
+      {
+        "two_theta_deg": 10.358,
+        "intensity": 100.0,
+        "d_spacing_ang": 8.5408,
+        "hkls": [
+          [
+            0,
+            0,
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "two_theta_deg": 20.801,
+        "intensity": 22.0,
+        "d_spacing_ang": 4.2704,
+        "hkls": [
+          [
+            0,
+            0,
+            0,
+            2
+          ]
+        ]
+      },
+      {
+        "two_theta_deg": 31.423,
+        "intensity": 5.7,
+        "d_spacing_ang": 2.8469,
+        "hkls": [
+          [
+            0,
+            0,
+            0,
+            3
+          ]
+        ]
+      },
+      {
+        "two_theta_deg": 34.725,
+        "intensity": 6.6,
+        "d_spacing_ang": 2.5834,
+        "hkls": [
+          [
+            1,
+            0,
+            -1,
+            0
+          ]
+        ]
+      }
+    ]
+  },
+  "NaMgAlO2B2_S2": {
+    "a_ang": 3.0123,
+    "c_ang": 9.4207,
+    "density_g_cm3": 2.869,
+    "top_peaks": [
+      {
+        "two_theta_deg": 39.487,
+        "intensity": 100.0,
+        "d_spacing_ang": 2.2821,
+        "hkls": [
+          [
+            1,
+            0,
+            -1,
+            2
+          ]
+        ]
+      },
+      {
+        "two_theta_deg": 45.186,
+        "intensity": 98.4,
+        "d_spacing_ang": 2.0066,
+        "hkls": [
+          [
+            1,
+            0,
+            -1,
+            3
+          ]
+        ]
+      },
+      {
+        "two_theta_deg": 9.388,
+        "intensity": 97.7,
+        "d_spacing_ang": 9.4207,
+        "hkls": [
+          [
+            0,
+            0,
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "two_theta_deg": 61.574,
+        "intensity": 55.7,
+        "d_spacing_ang": 1.5061,
+        "hkls": [
+          [
+            2,
+            -1,
+            -1,
+            0
+          ]
+        ]
+      },
+      {
+        "two_theta_deg": 60.626,
+        "intensity": 40.5,
+        "d_spacing_ang": 1.5274,
+        "hkls": [
+          [
+            1,
+            0,
+            -1,
+            5
+          ]
+        ]
+      },
+      {
+        "two_theta_deg": 34.377,
+        "intensity": 34.3,
+        "d_spacing_ang": 2.6087,
+        "hkls": [
+          [
+            1,
+            0,
+            -1,
+            0
+          ]
+        ]
+      },
+      {
+        "two_theta_deg": 35.714,
+        "intensity": 28.2,
+        "d_spacing_ang": 2.5141,
+        "hkls": [
+          [
+            1,
+            0,
+            -1,
+            1
+          ]
+        ]
+      },
+      {
+        "two_theta_deg": 28.422,
+        "intensity": 25.4,
+        "d_spacing_ang": 3.1402,
+        "hkls": [
+          [
+            0,
+            0,
+            0,
+            3
+          ]
+        ]
+      },
+      {
+        "two_theta_deg": 52.334,
+        "intensity": 20.3,
+        "d_spacing_ang": 1.7481,
+        "hkls": [
+          [
+            1,
+            0,
+            -1,
+            4
+          ]
+        ]
+      },
+      {
+        "two_theta_deg": 79.583,
+        "intensity": 14.1,
+        "d_spacing_ang": 1.2046,
+        "hkls": [
+          [
+            2,
+            0,
+            -2,
+            3
+          ]
+        ]
+      }
+    ],
+    "low_angle_basal_001_002": [
+      {
+        "two_theta_deg": 9.388,
+        "intensity": 97.7,
+        "d_spacing_ang": 9.4207,
+        "hkls": [
+          [
+            0,
+            0,
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "two_theta_deg": 18.839,
+        "intensity": 11.6,
+        "d_spacing_ang": 4.7104,
+        "hkls": [
+          [
+            0,
+            0,
+            0,
+            2
+          ]
+        ]
+      },
+      {
+        "two_theta_deg": 28.422,
+        "intensity": 25.4,
+        "d_spacing_ang": 3.1402,
+        "hkls": [
+          [
+            0,
+            0,
+            0,
+            3
+          ]
+        ]
+      },
+      {
+        "two_theta_deg": 34.377,
+        "intensity": 34.3,
+        "d_spacing_ang": 2.6087,
+        "hkls": [
+          [
+            1,
+            0,
+            -1,
+            0
+          ]
+        ]
+      },
+      {
+        "two_theta_deg": 35.714,
+        "intensity": 28.2,
+        "d_spacing_ang": 2.5141,
+        "hkls": [
+          [
+            1,
+            0,
+            -1,
+            1
+          ]
+        ]
+      }
+    ]
+  },
+  "MgB2_ref": {
+    "density_g_cm3": 2.647,
+    "top_peaks": [
+      {
+        "two_theta_deg": 42.584,
+        "intensity": 100.0,
+        "d_spacing_ang": 2.123
+      },
+      {
+        "two_theta_deg": 33.575,
+        "intensity": 27.7,
+        "d_spacing_ang": 2.6692
+      },
+      {
+        "two_theta_deg": 60.034,
+        "intensity": 24.1,
+        "d_spacing_ang": 1.5411
+      },
+      {
+        "two_theta_deg": 76.363,
+        "intensity": 15.6,
+        "d_spacing_ang": 1.2471
+      }
+    ]
+  },
+  "gamma_LiAlO2_ref": {
+    "density_g_cm3": 2.53,
+    "top_peaks": [
+      {
+        "two_theta_deg": 22.051,
+        "intensity": 100.0,
+        "d_spacing_ang": 4.0311
+      },
+      {
+        "two_theta_deg": 34.291,
+        "intensity": 78.3,
+        "d_spacing_ang": 2.6151
+      },
+      {
+        "two_theta_deg": 33.095,
+        "intensity": 69.8,
+        "d_spacing_ang": 2.7068
+      },
+      {
+        "two_theta_deg": 60.65,
+        "intensity": 46.2,
+        "d_spacing_ang": 1.5269
+      },
+      {
+        "two_theta_deg": 27.945,
+        "intensity": 23.3,
+        "d_spacing_ang": 3.1928
+      },
+      {
+        "two_theta_deg": 71.559,
+        "intensity": 22.1,
+        "d_spacing_ang": 1.3186
+      }
+    ]
+  },
+  "alpha_LiAlO2_ref": {
+    "density_g_cm3": 3.295,
+    "top_peaks": [
+      {
+        "two_theta_deg": 44.767,
+        "intensity": 100.0,
+        "d_spacing_ang": 2.0245
+      },
+      {
+        "two_theta_deg": 18.5,
+        "intensity": 86.6,
+        "d_spacing_ang": 4.7961
+      },
+      {
+        "two_theta_deg": 66.075,
+        "intensity": 27.0,
+        "d_spacing_ang": 1.414
+      },
+      {
+        "two_theta_deg": 64.254,
+        "intensity": 25.4,
+        "d_spacing_ang": 1.4496
+      },
+      {
+        "two_theta_deg": 37.24,
+        "intensity": 17.0,
+        "d_spacing_ang": 2.4145
+      }
+    ]
+  },
+  "LiB_ref": {
+    "density_g_cm3": 1.36,
+    "top_peaks": [
+      {
+        "two_theta_deg": 25.684,
+        "intensity": 100.0,
+        "d_spacing_ang": 3.4685
+      },
+      {
+        "two_theta_deg": 45.284,
+        "intensity": 74.1,
+        "d_spacing_ang": 2.0026
+      },
+      {
+        "two_theta_deg": 38.824,
+        "intensity": 29.7,
+        "d_spacing_ang": 2.3195
+      },
+      {
+        "two_theta_deg": 65.627,
+        "intensity": 26.4,
+        "d_spacing_ang": 1.4226
+      }
+    ]
+  },
+  "LiB3_ref": {
+    "density_g_cm3": 1.756,
+    "top_peaks": [
+      {
+        "two_theta_deg": 21.006,
+        "intensity": 100.0,
+        "d_spacing_ang": 4.2292
+      },
+      {
+        "two_theta_deg": 21.346,
+        "intensity": 25.8,
+        "d_spacing_ang": 4.1625
+      },
+      {
+        "two_theta_deg": 53.193,
+        "intensity": 16.3,
+        "d_spacing_ang": 1.7219
+      }
+    ]
+  },
+  "AlB2_ref": {
+    "density_g_cm3": 3.143,
+    "top_peaks": [
+      {
+        "two_theta_deg": 44.415,
+        "intensity": 100.0,
+        "d_spacing_ang": 2.0397
+      },
+      {
+        "two_theta_deg": 34.481,
+        "intensity": 31.8,
+        "d_spacing_ang": 2.6011
+      },
+      {
+        "two_theta_deg": 61.774,
+        "intensity": 25.4,
+        "d_spacing_ang": 1.5017
+      },
+      {
+        "two_theta_deg": 79.209,
+        "intensity": 17.3,
+        "d_spacing_ang": 1.2093
+      }
+    ]
+  }
+}
