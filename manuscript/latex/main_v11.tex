@@ -1,0 +1,45 @@
+\PassOptionsToPackage{hyphens}{url}
+\documentclass[fleqn,10pt]{wlscirep}
+
+\usepackage[T1]{fontenc}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{threeparttable}
+\usepackage{ragged2e}
+
+% Clean URL/filename breaking at punctuation only (never mid-DOI number)
+\urlstyle{tt}
+\def\UrlBreaks{\do\/\do-\do_\do.\do:\do=}
+\setlength{\emergencystretch}{2em}
+% All journal titles in references.bib already use verified Nature ISO-4 abbreviations;
+% prevent jabbrv from mis-abbreviating "Nature" to "Nat."
+\renewcommand{\JournalTitle}[1]{#1}
+\newcolumntype{L}[1]{>{\RaggedRight\arraybackslash}p{#1}}
+\newcolumntype{C}[1]{>{\Centering\arraybackslash}p{#1}}
+\newcolumntype{Y}{>{\RaggedRight\arraybackslash}X}
+
+% Subtle Nature-blue link styling consistent with Scientific Reports PDFs
+\hypersetup{
+  colorlinks=true,
+  linkcolor=[RGB]{0,70,139},
+  citecolor=[RGB]{0,70,139},
+  urlcolor=[RGB]{0,70,139},
+  pdftitle={From Strong-Bond Metallization to LiMgAlO2B2: Mechanistic Large Language Model and Lightweight DFT Co-Design of Polar Aluminum-Oxyboride Superconductor Candidates},
+  pdfauthor={Jian Zhou}
+}
+
+\title{From Strong-Bond Metallization to $\mathrm{LiMgAlO_2B_2}$: Mechanistic Large Language Model and Lightweight DFT Co-Design of Polar Aluminum-Oxyboride Superconductor Candidates}
+
+\author[1,*]{Jian Zhou}
+\affil[1]{Principal Investigator, JZ Institute of Science (\url{https://jzis.org/})}
+\affil[*]{jack@jzis.org}
+
+\begin{abstract}
+Inspired by Tao Xiang's strong-bond electron metallization principle, we develop a mechanism-constrained materials workflow combining large language models with density functional theory and density functional perturbation theory on one desktop workstation. A search spanning aluminum--oxygen networks and cooperative spacer architectures yields the polar layered candidate $\mathrm{LiMgAlO_2B_2}$--S2. Full electronic bands, atomic-orbital projections and reconstructed Fermi surfaces identify substantial boron in-plane character at the Fermi level. Three-dimensional PBE phonon sampling and independent PBEsol checks support harmonic stability on the tested grids, whereas direct zone-boundary calculations reject the related $\mathrm{Li_2AlO_2B_2}$--S2 structure. At the stated numerical settings, the candidate has electron--phonon coupling $\lambda=0.8021$ and logarithmic phonon frequency 860.2 K, giving isotropic Allen--Dynes estimates of 34.0--42.3 K for Coulomb pseudopotentials 0.13--0.10. Broadening and interpolation sensitivity, a finite-pool metastability of 134.13 meV per atom, and favorable cation exchange limit this prediction. We provide continuous phonon and Eliashberg spectra, reproducible figures, competing-phase energies and explicit unresolved tests. The result is a testable theoretical candidate and an auditable small-compute methodology; synthesis and superconductivity remain experimentally unverified.
+\end{abstract}
+\begin{document}
+\flushbottom
+\maketitle
+\thispagestyle{empty}
+\input{main_v11_body.tex}
+\end{document}

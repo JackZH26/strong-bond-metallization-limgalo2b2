@@ -48,9 +48,9 @@ def verify_sanitization() -> None:
     leaks = []
     cjk_hits = []
     for fp in sorted(ROOT.rglob("*")):
-        if fp.is_dir() or ".git" in fp.parts or fp.name == "verify_frozen_data.py":
+        if fp.is_dir() or ".git" in fp.parts or "__pycache__" in fp.parts or fp.name == "verify_frozen_data.py":
             continue
-        if fp.suffix.lower() in {".png", ".pdf", ".zip"}:
+        if fp.suffix.lower() in {".png", ".pdf", ".zip", ".npz", ".pyc"}:
             continue
         txt = fp.read_text(encoding="utf-8", errors="ignore")
         for bad in FORBIDDEN_STRINGS:
@@ -117,7 +117,7 @@ def verify_headline_numbers() -> None:
     assert comp["phase_comparison"]["Phase_I_Pre_v6_R001_R379"]["runs"] == 344
     assert comp["phase_comparison"]["Phase_II_v6_R380_T387"]["runs"] == 421
 
-    print("[OK] All headline manuscript numbers cross-checked against frozen JSON datasets.")
+    print("[OK] Legacy v1.0 archival values verified; this does not validate superseded interpretations. See v1.1 audit.")
 
 
 if __name__ == "__main__":

@@ -1,0 +1,3 @@
+&input
+ fildyn='ref_MgB2.dyn', flfrc='force.fc', zasr='crystal', la2F=.true., el_ph_nsigma=6
+/

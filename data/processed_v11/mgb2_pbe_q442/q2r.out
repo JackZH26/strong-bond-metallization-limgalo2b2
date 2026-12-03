@@ -1,0 +1,118 @@
+
+     Program Q2R v.7.5 starts on  3Dec2026 at 17:34:41 
+
+     This program is part of the open-source Quantum ESPRESSO suite
+     for quantum simulation of materials; please cite
+         "P. Giannozzi et al., J. Phys.:Condens. Matter 21 395502 (2009);
+         "P. Giannozzi et al., J. Phys.:Condens. Matter 29 465901 (2017);
+         "P. Giannozzi et al., J. Chem. Phys. 152 154105 (2020);
+          URL http://www.quantum-espresso.org", 
+     in publications or presentations arising from this work. More details at
+     http://www.quantum-espresso.org/quote
+
+     Parallel version (MPI & OpenMP), running on      14 processor cores
+     Number of MPI processes:                 1
+     Threads/MPI process:                    14
+
+     MPI processes distributed on     1 nodes
+     0 MiB available memory on the printing compute node when the environment starts
+
+
+  reading grid info from file ref_MgB2.dyn0    
+
+  reading force constants from file ref_MgB2.dyn1
+  Dielectric Tensor not found
+  nqs=            1
+ q=   0.00000000  0.00000000  0.00000000
+  reading force constants from file ref_MgB2.dyn2
+  nqs=            1
+ q=   0.00000000  0.00000000 -0.43797033
+  reading force constants from file ref_MgB2.dyn3
+  nqs=            6
+ q=   0.00000000  0.28867513  0.00000000
+ q=   0.00000000 -0.28867513  0.00000000
+ q=  -0.25000000 -0.14433757  0.00000000
+ q=   0.25000000 -0.14433757  0.00000000
+ q=  -0.25000000  0.14433757  0.00000000
+ q=   0.25000000  0.14433757  0.00000000
+  reading force constants from file ref_MgB2.dyn4
+  nqs=            6
+ q=   0.00000000  0.28867513 -0.43797033
+ q=   0.00000000 -0.28867513  0.43797033
+ q=  -0.25000000 -0.14433757  0.43797033
+ q=   0.25000000 -0.14433757  0.43797033
+ q=  -0.25000000  0.14433757  0.43797033
+ q=   0.25000000  0.14433757  0.43797033
+  reading force constants from file ref_MgB2.dyn5
+  nqs=            3
+ q=   0.00000000 -0.57735027  0.00000000
+ q=   0.50000000  0.28867513  0.00000000
+ q=  -0.50000000  0.28867514  0.00000000
+  reading force constants from file ref_MgB2.dyn6
+  nqs=            3
+ q=   0.00000000 -0.57735027 -0.43797033
+ q=   0.50000000  0.28867513  0.43797033
+ q=  -0.50000000  0.28867514  0.43797033
+  reading force constants from file ref_MgB2.dyn7
+  nqs=            6
+ q=   0.25000000  0.43301270  0.00000000
+ q=  -0.25000000 -0.43301270  0.00000000
+ q=   0.25000000 -0.43301270  0.00000000
+ q=   0.50000000 -0.00000000  0.00000000
+ q=  -0.50000000  0.00000000  0.00000000
+ q=  -0.25000000  0.43301270  0.00000000
+  reading force constants from file ref_MgB2.dyn8
+  nqs=            6
+ q=   0.25000000  0.43301270 -0.43797033
+ q=  -0.25000000 -0.43301270  0.43797033
+ q=   0.25000000 -0.43301270 -0.43797033
+ q=   0.50000000 -0.00000000  0.43797033
+ q=  -0.50000000  0.00000000  0.43797033
+ q=  -0.25000000  0.43301270  0.43797033
+
+      q-space grid ok, #points =   32
+
+      fft-check warning: sum of imaginary terms = 2.000000E-08
+
+   Preparing gamma for a2F 
+
+
+ Broadening =      0.005
+      q-space grid ok, #points =   32
+
+      fft-check warning: sum of imaginary terms = 1.600000E-07
+
+ Broadening =      0.010
+      q-space grid ok, #points =   32
+
+      fft-check warning: sum of imaginary terms = 8.000000E-08
+
+ Broadening =      0.015
+      q-space grid ok, #points =   32
+
+      fft-check warning: sum of imaginary terms = 6.000000E-08
+
+ Broadening =      0.020
+      q-space grid ok, #points =   32
+
+      fft-check warning: sum of imaginary terms = 8.000000E-08
+
+ Broadening =      0.025
+      q-space grid ok, #points =   32
+
+      fft-check warning: sum of imaginary terms = 8.000000E-08
+
+ Broadening =      0.030
+      q-space grid ok, #points =   32
+
+      fft-check warning: sum of imaginary terms = 8.000000E-08
+
+     Q2R          :      0.06s CPU      0.11s WALL
+
+
+   This run was terminated on:  17:34:42   3Dec2026            
+
+=------------------------------------------------------------------------------=
+   JOB DONE.
+=------------------------------------------------------------------------------=
+

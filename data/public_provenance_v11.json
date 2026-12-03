@@ -1,0 +1,429 @@
+{
+  "note": "Original numerical output retained. Only private pseudopotential-directory strings are normalized to ./pseudo/. Inputs scf.in/bands.in were exported with that same directory normalization.",
+  "files": {
+    "data/electronic_raw_v11/ref_MgB2/path.json": {
+      "received_sha256": "70a0769c067b8a6273b31f3ca3adc6a00ec7be8a7624dbb41846c7e6d67f1a00",
+      "distributed_sha256": "70a0769c067b8a6273b31f3ca3adc6a00ec7be8a7624dbb41846c7e6d67f1a00",
+      "path_normalized": false
+    },
+    "data/electronic_raw_v11/ref_MgB2/pdos.pdos_atm#3(B)_wfc#1(s)": {
+      "received_sha256": "7d4385c9ba5fd29e1477cc650065563cd415f2bdbf2016c29764a2752029c353",
+      "distributed_sha256": "7d4385c9ba5fd29e1477cc650065563cd415f2bdbf2016c29764a2752029c353",
+      "path_normalized": false
+    },
+    "data/electronic_raw_v11/ref_MgB2/bands.in": {
+      "received_sha256": "eaace051c31dd214d21177a64825bf70eda2fe2d3af37986d5aacfbfcf2a0f5c",
+      "distributed_sha256": "eaace051c31dd214d21177a64825bf70eda2fe2d3af37986d5aacfbfcf2a0f5c",
+      "path_normalized": false
+    },
+    "data/electronic_raw_v11/ref_MgB2/pdos.pdos_atm#2(B)_wfc#2(p)": {
+      "received_sha256": "700a95c581b958df3538e033299801433f93da2d339b00f4acb481d5c4d54077",
+      "distributed_sha256": "700a95c581b958df3538e033299801433f93da2d339b00f4acb481d5c4d54077",
+      "path_normalized": false
+    },
+    "data/electronic_raw_v11/ref_MgB2/pdos.pdos_atm#1(Mg)_wfc#1(s)": {
+      "received_sha256": "d5b6dbd8dc1b265e8153d4b4e4bd41ab40cc3fe2054dcc43c9f9871ca523ea60",
+      "distributed_sha256": "d5b6dbd8dc1b265e8153d4b4e4bd41ab40cc3fe2054dcc43c9f9871ca523ea60",
+      "path_normalized": false
+    },
+    "data/electronic_raw_v11/ref_MgB2/projwfc_receipt.json": {
+      "received_sha256": "4ad563edbe159b46e8a2ec15349e216b361b8f9fd155cf40442d00eda4b34482",
+      "distributed_sha256": "4ad563edbe159b46e8a2ec15349e216b361b8f9fd155cf40442d00eda4b34482",
+      "path_normalized": false
+    },
+    "data/electronic_raw_v11/ref_MgB2/bands.out": {
+      "received_sha256": "9103a1d036ff02d5d1eaacb9665ba279fc4ac9dc359f4fb02d6569e300982a7c",
+      "distributed_sha256": "f44e7056b26212d8d4cf64c6fd7571c6997d28d361a9fabf82eb50894e96a2f5",
+      "path_normalized": true
+    },
+    "data/electronic_raw_v11/ref_MgB2/pdos.pdos_tot": {
+      "received_sha256": "5b4baa9370ac5ae9c0a06ce0b0408e8e64fed37bd973ba41ce0857686fd19f4c",
+      "distributed_sha256": "5b4baa9370ac5ae9c0a06ce0b0408e8e64fed37bd973ba41ce0857686fd19f4c",
+      "path_normalized": false
+    },
+    "data/electronic_raw_v11/ref_MgB2/pdos.pdos_atm#2(B)_wfc#1(s)": {
+      "received_sha256": "7d4385c9ba5fd29e1477cc650065563cd415f2bdbf2016c29764a2752029c353",
+      "distributed_sha256": "7d4385c9ba5fd29e1477cc650065563cd415f2bdbf2016c29764a2752029c353",
+      "path_normalized": false
+    },
+    "data/electronic_raw_v11/ref_MgB2/pdos.pdos_atm#1(Mg)_wfc#2(p)": {
+      "received_sha256": "167809a3c262b16d22381a0ef19c88dc3948a9bd3d95e7b938fc27698663e89d",
+      "distributed_sha256": "167809a3c262b16d22381a0ef19c88dc3948a9bd3d95e7b938fc27698663e89d",
+      "path_normalized": false
+    },
+    "data/electronic_raw_v11/ref_MgB2/projwfc.in": {
+      "received_sha256": "074cede4d82ee05edc528713f072a27826f54a0901ad04ae25db1439f96034cf",
+      "distributed_sha256": "074cede4d82ee05edc528713f072a27826f54a0901ad04ae25db1439f96034cf",
+      "path_normalized": false
+    },
+    "data/electronic_raw_v11/ref_MgB2/scf.out": {
+      "received_sha256": "224620355e2857f1433e3dc5fb8e1d0fdd4c93f077c58bb1fd8cd6f30082feaf",
+      "distributed_sha256": "395f8a3c8fb6971351b4242941cec853c1b479d89509e1c32631cf25ab95bed4",
+      "path_normalized": true
+    },
+    "data/electronic_raw_v11/ref_MgB2/bands.xml": {
+      "received_sha256": "e9fd9250d1c4a34b0926b4d66a4efa6ba9b7081f23a9a7141a07f2091c8b6e56",
+      "distributed_sha256": "87167f0f3105e576d390bc543062d2fb75902aecec823e2e2c37f9886f19bb91",
+      "path_normalized": true
+    },
+    "data/electronic_raw_v11/ref_MgB2/pdos.pdos_atm#3(B)_wfc#2(p)": {
+      "received_sha256": "700a95c581b958df3538e033299801433f93da2d339b00f4acb481d5c4d54077",
+      "distributed_sha256": "700a95c581b958df3538e033299801433f93da2d339b00f4acb481d5c4d54077",
+      "path_normalized": false
+    },
+    "data/electronic_raw_v11/ref_MgB2/scf.xml": {
+      "received_sha256": "f7c09f4b77e8bcc7412e386527aaa8a1702677cd09123b76e8f27a7776a43d9d",
+      "distributed_sha256": "1112fad40e08ccdc808f6a8ea49d8d104daf8b18db131a5764a9224bdebd6e32",
+      "path_normalized": true
+    },
+    "data/electronic_raw_v11/ref_MgB2/scf.in": {
+      "received_sha256": "02b5967b7c600618d24138eb3837d918b27226071e51dd27eb7efed4b215a5e8",
+      "distributed_sha256": "02b5967b7c600618d24138eb3837d918b27226071e51dd27eb7efed4b215a5e8",
+      "path_normalized": false
+    },
+    "data/electronic_raw_v11/ref_MgB2/projwfc.out": {
+      "received_sha256": "b178a1915cd163ae30c3c49d29a323a09e211797a5c127e5213a149b2b40927a",
+      "distributed_sha256": "b178a1915cd163ae30c3c49d29a323a09e211797a5c127e5213a149b2b40927a",
+      "path_normalized": false
+    },
+    "data/electronic_raw_v11/LiMgAlO2B2_S2/path.json": {
+      "received_sha256": "f47a628948aaa5a850b19e99ef8e6cc088c8c1ee250d1c53aa0ae3ceb53f8a0e",
+      "distributed_sha256": "f47a628948aaa5a850b19e99ef8e6cc088c8c1ee250d1c53aa0ae3ceb53f8a0e",
+      "path_normalized": false
+    },
+    "data/electronic_raw_v11/LiMgAlO2B2_S2/pdos.pdos_atm#1(Al)_wfc#2(p)": {
+      "received_sha256": "9fcb7126770b4fdc99bbe9165092d8773a735b5890cf0881f4f08897dbd2bfcd",
+      "distributed_sha256": "9fcb7126770b4fdc99bbe9165092d8773a735b5890cf0881f4f08897dbd2bfcd",
+      "path_normalized": false
+    },
+    "data/electronic_raw_v11/LiMgAlO2B2_S2/pdos.pdos_atm#4(Li)_wfc#2(s)": {
+      "received_sha256": "b8f2ed43abcb6ad2e17b9f1ed02f2f0afbf9223d2ada83253d5388eca1ec2489",
+      "distributed_sha256": "b8f2ed43abcb6ad2e17b9f1ed02f2f0afbf9223d2ada83253d5388eca1ec2489",
+      "path_normalized": false
+    },
+    "data/electronic_raw_v11/LiMgAlO2B2_S2/pdos.pdos_atm#6(B)_wfc#1(s)": {
+      "received_sha256": "9ba8fb9b1985f82d2d526f14f6a611de799c9b321dd9595eb00800c165e72602",
+      "distributed_sha256": "9ba8fb9b1985f82d2d526f14f6a611de799c9b321dd9595eb00800c165e72602",
+      "path_normalized": false
+    },
+    "data/electronic_raw_v11/LiMgAlO2B2_S2/bands.in": {
+      "received_sha256": "9bece684cf3be9936f80ac6425417a96bb55f8fc491a53b59b9ed4a0f3aede49",
+      "distributed_sha256": "9bece684cf3be9936f80ac6425417a96bb55f8fc491a53b59b9ed4a0f3aede49",
+      "path_normalized": false
+    },
+    "data/electronic_raw_v11/LiMgAlO2B2_S2/pdos.pdos_atm#4(Li)_wfc#3(p)": {
+      "received_sha256": "cbc698e0ea8a1ea82c0e445431870ebb199202acdd62c1bdabcffce16a48fb38",
+      "distributed_sha256": "cbc698e0ea8a1ea82c0e445431870ebb199202acdd62c1bdabcffce16a48fb38",
+      "path_normalized": false
+    },
+    "data/electronic_raw_v11/LiMgAlO2B2_S2/pdos.pdos_atm#3(O)_wfc#1(s)": {
+      "received_sha256": "c4fcb59e83499dcb76a23f3fee255acbd0f2d5e63a08ac46501969cd62b6786a",
+      "distributed_sha256": "c4fcb59e83499dcb76a23f3fee255acbd0f2d5e63a08ac46501969cd62b6786a",
+      "path_normalized": false
+    },
+    "data/electronic_raw_v11/LiMgAlO2B2_S2/pdos.pdos_atm#7(Mg)_wfc#1(s)": {
+      "received_sha256": "ce3bc4c72e69d0379b0ce78b3ca4d40458a62c90999de277da2088e405b8e8da",
+      "distributed_sha256": "ce3bc4c72e69d0379b0ce78b3ca4d40458a62c90999de277da2088e405b8e8da",
+      "path_normalized": false
+    },
+    "data/electronic_raw_v11/LiMgAlO2B2_S2/pdos.pdos_atm#5(B)_wfc#1(s)": {
+      "received_sha256": "365a73b846e506f127424661a50e5d37faca53e0f2d554eaa23f4a51cc8c2355",
+      "distributed_sha256": "365a73b846e506f127424661a50e5d37faca53e0f2d554eaa23f4a51cc8c2355",
+      "path_normalized": false
+    },
+    "data/electronic_raw_v11/LiMgAlO2B2_S2/pdos.pdos_atm#2(O)_wfc#2(p)": {
+      "received_sha256": "6538d01a448d34c08f297beb7b55c9cd51260d76baf985902dbff630117be075",
+      "distributed_sha256": "6538d01a448d34c08f297beb7b55c9cd51260d76baf985902dbff630117be075",
+      "path_normalized": false
+    },
+    "data/electronic_raw_v11/LiMgAlO2B2_S2/projwfc_receipt.json": {
+      "received_sha256": "267e53af89c21d8bbcf6a026bb391df7e7bbd8bb00c989a3b6576f6bef4b4a56",
+      "distributed_sha256": "267e53af89c21d8bbcf6a026bb391df7e7bbd8bb00c989a3b6576f6bef4b4a56",
+      "path_normalized": false
+    },
+    "data/electronic_raw_v11/LiMgAlO2B2_S2/pdos.pdos_atm#2(O)_wfc#1(s)": {
+      "received_sha256": "ff4039f58b7ad607a8b706b5c762cbec5e7b345f0bf59d6d7b4ca63b8d38bbbf",
+      "distributed_sha256": "ff4039f58b7ad607a8b706b5c762cbec5e7b345f0bf59d6d7b4ca63b8d38bbbf",
+      "path_normalized": false
+    },
+    "data/electronic_raw_v11/LiMgAlO2B2_S2/bands.out": {
+      "received_sha256": "8312a72299ae61f1b383d5610a982143952ab908e82fcae173f2de2e5f9c072b",
+      "distributed_sha256": "f95170a062adc286683e19dd2aa0b789a3afdf820fcf2ef8e41c1cca31307b5b",
+      "path_normalized": true
+    },
+    "data/electronic_raw_v11/LiMgAlO2B2_S2/pdos.pdos_atm#5(B)_wfc#2(p)": {
+      "received_sha256": "37523099a16e5d2d06999ca2ffae1452bec14e531b7703f1282efce5c1578af8",
+      "distributed_sha256": "37523099a16e5d2d06999ca2ffae1452bec14e531b7703f1282efce5c1578af8",
+      "path_normalized": false
+    },
+    "data/electronic_raw_v11/LiMgAlO2B2_S2/pdos.pdos_tot": {
+      "received_sha256": "d28c2c07801bbaada7327306e08a75e76a83e28f4776dfb654a3183fd2e7e3e9",
+      "distributed_sha256": "d28c2c07801bbaada7327306e08a75e76a83e28f4776dfb654a3183fd2e7e3e9",
+      "path_normalized": false
+    },
+    "data/electronic_raw_v11/LiMgAlO2B2_S2/projwfc.in": {
+      "received_sha256": "db3d66991f62ee3c0eeb8e85420f32a5f6276712bebd1111ec54336bc843953b",
+      "distributed_sha256": "db3d66991f62ee3c0eeb8e85420f32a5f6276712bebd1111ec54336bc843953b",
+      "path_normalized": false
+    },
+    "data/electronic_raw_v11/LiMgAlO2B2_S2/scf.out": {
+      "received_sha256": "029439b99f41c994511ba4a6b7f14158f9c531704069d8760f064dd9f6a367db",
+      "distributed_sha256": "1681390abbacd1218425268b26a72e2c31628d55d2ec54cab1fb605ad68298cb",
+      "path_normalized": true
+    },
+    "data/electronic_raw_v11/LiMgAlO2B2_S2/pdos.pdos_atm#7(Mg)_wfc#2(p)": {
+      "received_sha256": "f009205ec11321f90bcbcbc702ce0f183cdb22d2fa22b8cb96a9037cbcdf8b99",
+      "distributed_sha256": "f009205ec11321f90bcbcbc702ce0f183cdb22d2fa22b8cb96a9037cbcdf8b99",
+      "path_normalized": false
+    },
+    "data/electronic_raw_v11/LiMgAlO2B2_S2/bands.xml": {
+      "received_sha256": "b1876908bdc5289cd3b2e02fc8beb154d988d2fdd5a8e70741cc1f72d690ac0c",
+      "distributed_sha256": "b69ba7a5e1263f7101ac2142b106d31479ff320d90a6267de07ce77f18ecce4c",
+      "path_normalized": true
+    },
+    "data/electronic_raw_v11/LiMgAlO2B2_S2/pdos.pdos_atm#3(O)_wfc#2(p)": {
+      "received_sha256": "822d74012cbb2dd71d0692e0b494294749b7cbf8b00c3f03b895c3dc47c6de32",
+      "distributed_sha256": "822d74012cbb2dd71d0692e0b494294749b7cbf8b00c3f03b895c3dc47c6de32",
+      "path_normalized": false
+    },
+    "data/electronic_raw_v11/LiMgAlO2B2_S2/pdos.pdos_atm#1(Al)_wfc#1(s)": {
+      "received_sha256": "344fc8b8acb31735b790a8af76fabb8fe9a927a5563c94ee04865c0ede608feb",
+      "distributed_sha256": "344fc8b8acb31735b790a8af76fabb8fe9a927a5563c94ee04865c0ede608feb",
+      "path_normalized": false
+    },
+    "data/electronic_raw_v11/LiMgAlO2B2_S2/scf.xml": {
+      "received_sha256": "b03eb0c3b6f2b2964394f35e031368113244834da92f3a906a91f29d51c6eb29",
+      "distributed_sha256": "18f523d01f31d130b0d50fc757b910f318fbd913414ff7ca42b9e19f5294e6f5",
+      "path_normalized": true
+    },
+    "data/electronic_raw_v11/LiMgAlO2B2_S2/scf.in": {
+      "received_sha256": "5cee0b5bd94c1eeb20109df6dc031952d8b672aacf85aa7caf558cf09428624d",
+      "distributed_sha256": "5cee0b5bd94c1eeb20109df6dc031952d8b672aacf85aa7caf558cf09428624d",
+      "path_normalized": false
+    },
+    "data/electronic_raw_v11/LiMgAlO2B2_S2/pdos.pdos_atm#6(B)_wfc#2(p)": {
+      "received_sha256": "b9734ebcf3c3e0b52000c3190cdfcfbc3a4d81185d9848aec5c6b40c1f3df83c",
+      "distributed_sha256": "b9734ebcf3c3e0b52000c3190cdfcfbc3a4d81185d9848aec5c6b40c1f3df83c",
+      "path_normalized": false
+    },
+    "data/electronic_raw_v11/LiMgAlO2B2_S2/pdos.pdos_atm#4(Li)_wfc#1(s)": {
+      "received_sha256": "f28682f4b69ea8ec96f82d1a29a9d692841397e273f18a6ae10c159f767a8044",
+      "distributed_sha256": "f28682f4b69ea8ec96f82d1a29a9d692841397e273f18a6ae10c159f767a8044",
+      "path_normalized": false
+    },
+    "data/electronic_raw_v11/LiMgAlO2B2_S2/projwfc.out": {
+      "received_sha256": "cfccae60ea867d9697921f54e97eb12fa053022a51300269ee24a4c67cf7d601",
+      "distributed_sha256": "cfccae60ea867d9697921f54e97eb12fa053022a51300269ee24a4c67cf7d601",
+      "path_normalized": false
+    },
+    "data/electronic_raw_v11/Li2AlO2B2_S2/path.json": {
+      "received_sha256": "538c2a9ff026ec929b7718fea4fcdad99f8fdfbc73704df188bb17c064595f57",
+      "distributed_sha256": "538c2a9ff026ec929b7718fea4fcdad99f8fdfbc73704df188bb17c064595f57",
+      "path_normalized": false
+    },
+    "data/electronic_raw_v11/Li2AlO2B2_S2/pdos.pdos_atm#1(Al)_wfc#2(p)": {
+      "received_sha256": "c6f8fe1ffa933f493d71dbcf91ff6772bc09ff588e4db21dd546dfd427c81f6e",
+      "distributed_sha256": "c6f8fe1ffa933f493d71dbcf91ff6772bc09ff588e4db21dd546dfd427c81f6e",
+      "path_normalized": false
+    },
+    "data/electronic_raw_v11/Li2AlO2B2_S2/pdos.pdos_atm#4(Li)_wfc#2(s)": {
+      "received_sha256": "db772b21f747b523d874cab78bdf9c8c83c9bdc26eabae28b9ac354c4156bf79",
+      "distributed_sha256": "db772b21f747b523d874cab78bdf9c8c83c9bdc26eabae28b9ac354c4156bf79",
+      "path_normalized": false
+    },
+    "data/electronic_raw_v11/Li2AlO2B2_S2/pdos.pdos_atm#6(B)_wfc#1(s)": {
+      "received_sha256": "828d4c32d00b45f15bd1d72a38c3ddbce8aa78ee0b4ab4ceb5992b49e4dfdc99",
+      "distributed_sha256": "828d4c32d00b45f15bd1d72a38c3ddbce8aa78ee0b4ab4ceb5992b49e4dfdc99",
+      "path_normalized": false
+    },
+    "data/electronic_raw_v11/Li2AlO2B2_S2/bands.in": {
+      "received_sha256": "16cf2e79d4b6ba7b3a5bcda05c9d8a803ca12cbc58260d27240283aa8dec8c61",
+      "distributed_sha256": "16cf2e79d4b6ba7b3a5bcda05c9d8a803ca12cbc58260d27240283aa8dec8c61",
+      "path_normalized": false
+    },
+    "data/electronic_raw_v11/Li2AlO2B2_S2/pdos.pdos_atm#4(Li)_wfc#3(p)": {
+      "received_sha256": "f77f06e0f440cece1cd197874baa93326177224507f62a01ef4927edb43ce4e3",
+      "distributed_sha256": "f77f06e0f440cece1cd197874baa93326177224507f62a01ef4927edb43ce4e3",
+      "path_normalized": false
+    },
+    "data/electronic_raw_v11/Li2AlO2B2_S2/pdos.pdos_atm#3(O)_wfc#1(s)": {
+      "received_sha256": "74c7801b9f372267482ef841d49888807516ed6df032057fddcff4111147e618",
+      "distributed_sha256": "74c7801b9f372267482ef841d49888807516ed6df032057fddcff4111147e618",
+      "path_normalized": false
+    },
+    "data/electronic_raw_v11/Li2AlO2B2_S2/pdos.pdos_atm#7(Li)_wfc#1(s)": {
+      "received_sha256": "dc8afe5afad81b76e4a7182642bdd7962442c1b5a58d9c9200c07d182ff05abd",
+      "distributed_sha256": "dc8afe5afad81b76e4a7182642bdd7962442c1b5a58d9c9200c07d182ff05abd",
+      "path_normalized": false
+    },
+    "data/electronic_raw_v11/Li2AlO2B2_S2/pdos.pdos_atm#5(B)_wfc#1(s)": {
+      "received_sha256": "e3b83676fd8577c81c57f9349f6cbfe879444e18cffb98029306dcd9ee6ae75a",
+      "distributed_sha256": "e3b83676fd8577c81c57f9349f6cbfe879444e18cffb98029306dcd9ee6ae75a",
+      "path_normalized": false
+    },
+    "data/electronic_raw_v11/Li2AlO2B2_S2/pdos.pdos_atm#2(O)_wfc#2(p)": {
+      "received_sha256": "77b6f4d4bec81f5715575628053806c42d4c992b5227ed17ad9188619fd42f9b",
+      "distributed_sha256": "77b6f4d4bec81f5715575628053806c42d4c992b5227ed17ad9188619fd42f9b",
+      "path_normalized": false
+    },
+    "data/electronic_raw_v11/Li2AlO2B2_S2/projwfc_receipt.json": {
+      "received_sha256": "72a8f934435de7042ad7c8ba9d7c2de292b363a8fdfa6062ce31e56bbb8b6428",
+      "distributed_sha256": "72a8f934435de7042ad7c8ba9d7c2de292b363a8fdfa6062ce31e56bbb8b6428",
+      "path_normalized": false
+    },
+    "data/electronic_raw_v11/Li2AlO2B2_S2/pdos.pdos_atm#2(O)_wfc#1(s)": {
+      "received_sha256": "a6a227a7cd5633ec79db2b9df7b577fbbd260fbe5b3cab4bacc14c3d872a35b9",
+      "distributed_sha256": "a6a227a7cd5633ec79db2b9df7b577fbbd260fbe5b3cab4bacc14c3d872a35b9",
+      "path_normalized": false
+    },
+    "data/electronic_raw_v11/Li2AlO2B2_S2/bands.out": {
+      "received_sha256": "1beee2e20bcfa2b6ccf6b9b046b473cb6fe29d2d6741a8e967db275fd0f70bb8",
+      "distributed_sha256": "af3a2ecf7082c8535801771657166818c6ce9738c2c26e5f157a80d07bf6eb67",
+      "path_normalized": true
+    },
+    "data/electronic_raw_v11/Li2AlO2B2_S2/pdos.pdos_atm#5(B)_wfc#2(p)": {
+      "received_sha256": "44bab8e953de211a32206ec3132c28085b0d2834c28b3b70770e1d4202cf60bf",
+      "distributed_sha256": "44bab8e953de211a32206ec3132c28085b0d2834c28b3b70770e1d4202cf60bf",
+      "path_normalized": false
+    },
+    "data/electronic_raw_v11/Li2AlO2B2_S2/pdos.pdos_tot": {
+      "received_sha256": "a242a5887dc94e16dfcf202b9a142fc672577d1ee4edc761487d6978fac116ed",
+      "distributed_sha256": "a242a5887dc94e16dfcf202b9a142fc672577d1ee4edc761487d6978fac116ed",
+      "path_normalized": false
+    },
+    "data/electronic_raw_v11/Li2AlO2B2_S2/projwfc.in": {
+      "received_sha256": "cc65f49f4521251840296a099250899b6f3b3ebf8ca4eb9b150e6aff3d19ba2d",
+      "distributed_sha256": "cc65f49f4521251840296a099250899b6f3b3ebf8ca4eb9b150e6aff3d19ba2d",
+      "path_normalized": false
+    },
+    "data/electronic_raw_v11/Li2AlO2B2_S2/scf.out": {
+      "received_sha256": "54ed501d6314f23077e3c3356f5bf9318a98100a333079f5b733ee94228a0ce6",
+      "distributed_sha256": "65f20090f303f164309e541d123452238f9856c6f9cd2e79b03169a16ad6f364",
+      "path_normalized": true
+    },
+    "data/electronic_raw_v11/Li2AlO2B2_S2/bands.xml": {
+      "received_sha256": "8bd30b69a91eebf8c62d29f657faa090d29bec954bd380552931c120fea8b8d5",
+      "distributed_sha256": "1107ea4d7eaa13d3bd971aa842a1be9b159a992c2937e28e3fc6021290ef968c",
+      "path_normalized": true
+    },
+    "data/electronic_raw_v11/Li2AlO2B2_S2/pdos.pdos_atm#3(O)_wfc#2(p)": {
+      "received_sha256": "8ef7599711a7f8f22e3ff66a626d43f7a3192ae3997222b48f89bad9057b9b40",
+      "distributed_sha256": "8ef7599711a7f8f22e3ff66a626d43f7a3192ae3997222b48f89bad9057b9b40",
+      "path_normalized": false
+    },
+    "data/electronic_raw_v11/Li2AlO2B2_S2/pdos.pdos_atm#7(Li)_wfc#2(s)": {
+      "received_sha256": "a0617a3358164491ae2d7297485701391ae553f9951469c796420c60bef281bd",
+      "distributed_sha256": "a0617a3358164491ae2d7297485701391ae553f9951469c796420c60bef281bd",
+      "path_normalized": false
+    },
+    "data/electronic_raw_v11/Li2AlO2B2_S2/pdos.pdos_atm#1(Al)_wfc#1(s)": {
+      "received_sha256": "f0063eda0e6a572cdf6c72b46dd31913b171754abf927b70f05cf26bb8eebb21",
+      "distributed_sha256": "f0063eda0e6a572cdf6c72b46dd31913b171754abf927b70f05cf26bb8eebb21",
+      "path_normalized": false
+    },
+    "data/electronic_raw_v11/Li2AlO2B2_S2/scf.xml": {
+      "received_sha256": "aab6033af986330baf5136b1a7082e98b3d8371cd62776965e5fa49de413b3be",
+      "distributed_sha256": "e4e9fdebb0180034f25a8c975266b6dfb2b3c57f6995b8a7ebcdcc9528d2cc53",
+      "path_normalized": true
+    },
+    "data/electronic_raw_v11/Li2AlO2B2_S2/scf.in": {
+      "received_sha256": "a031dee5b66d23c0cf0cca069dcfe2a848cb53948c596816a57b66393a2d0766",
+      "distributed_sha256": "a031dee5b66d23c0cf0cca069dcfe2a848cb53948c596816a57b66393a2d0766",
+      "path_normalized": false
+    },
+    "data/electronic_raw_v11/Li2AlO2B2_S2/pdos.pdos_atm#6(B)_wfc#2(p)": {
+      "received_sha256": "d5255a3ab322f9681ddef8b778cab5a2fae4c2ab81fe4e9d81c5cef48bf5429f",
+      "distributed_sha256": "d5255a3ab322f9681ddef8b778cab5a2fae4c2ab81fe4e9d81c5cef48bf5429f",
+      "path_normalized": false
+    },
+    "data/electronic_raw_v11/Li2AlO2B2_S2/pdos.pdos_atm#4(Li)_wfc#1(s)": {
+      "received_sha256": "6633252443e28d909031ec43238cb9779dd9fe22f0fdb466fb3b8068ef0690f3",
+      "distributed_sha256": "6633252443e28d909031ec43238cb9779dd9fe22f0fdb466fb3b8068ef0690f3",
+      "path_normalized": false
+    },
+    "data/electronic_raw_v11/Li2AlO2B2_S2/pdos.pdos_atm#7(Li)_wfc#3(p)": {
+      "received_sha256": "9b113d4746c19698c930a8bb605547582df1553f01b1953106690488285dba92",
+      "distributed_sha256": "9b113d4746c19698c930a8bb605547582df1553f01b1953106690488285dba92",
+      "path_normalized": false
+    },
+    "data/electronic_raw_v11/Li2AlO2B2_S2/projwfc.out": {
+      "received_sha256": "58cf538b19847088d20f9d473d3301204bff695851e534c90f536d9f1c3616d6",
+      "distributed_sha256": "58cf538b19847088d20f9d473d3301204bff695851e534c90f536d9f1c3616d6",
+      "path_normalized": false
+    },
+    "data/gamma_raw_v11/LiMgAlO2B2_S2.dynG": {
+      "received_sha256": "82896f9cbbca757b1d870d4c0c0eee662580144543b8efb6c5b14c6145ee26f8",
+      "distributed_sha256": "82896f9cbbca757b1d870d4c0c0eee662580144543b8efb6c5b14c6145ee26f8",
+      "path_normalized": false
+    },
+    "data/gamma_raw_v11/stdout.txt": {
+      "received_sha256": "7640772136b1e28f2e4a4f33c89659c13b497fa9ed54f14820b8a023f027a5db",
+      "distributed_sha256": "f385574de2f0c55362b2ccb5e4b5dea6c4457adb8c8ea26f5f834f623bce2b3b",
+      "path_normalized": true
+    },
+    "data/gamma_raw_v11/LiMgAlO2B2_S2.asr_crystal.out": {
+      "received_sha256": "2158ee646bc887c91ba768bb8c9d323954a570332e668856f2e54e6cbedfa2a5",
+      "distributed_sha256": "2158ee646bc887c91ba768bb8c9d323954a570332e668856f2e54e6cbedfa2a5",
+      "path_normalized": false
+    },
+    "data/gamma_raw_v11/input.in": {
+      "received_sha256": "52b310483c0b673dfcef6c4b0fc16c43af1baf078f7ed4a0e75fcda56f2b5cd0",
+      "distributed_sha256": "52b310483c0b673dfcef6c4b0fc16c43af1baf078f7ed4a0e75fcda56f2b5cd0",
+      "path_normalized": false
+    },
+    "data/hull_controls_raw_v11/mixed/input.in": {
+      "received_sha256": "10a7cb7f0b6539bf4dcb315a6815730980dc225d05fb78ccc6ce93c6e006aa32",
+      "distributed_sha256": "f6ae0ecb112330f9c17cc86682bd6b6749093e9e40165b87accade0730d4e8d7",
+      "path_normalized": true,
+      "source_run": "t388-v11-limg_mix50_211_cold"
+    },
+    "data/hull_controls_raw_v11/mixed/stdout.txt": {
+      "received_sha256": "1c61c6b2e15d1bc011b0778212cf2ffcfc6c4fb235a6bde9343cfdc4241c2339",
+      "distributed_sha256": "ab9f1bd9c49cdef1c5cdec8b75a3fbe76bd726d1e316c9d556c2c5e8b1ba6357",
+      "path_normalized": true,
+      "source_run": "t388-v11-limg_mix50_211_cold"
+    },
+    "data/hull_controls_raw_v11/mixed/scf.xml": {
+      "received_sha256": "70f760aa20040c9520a3125f69b8d345db4ceb0f4c0388e79f99e6ea9388148c",
+      "distributed_sha256": "ce08c7bc3cf0b599099aa2630203e25debcb76399fe45f34c02fb15c7b82bcd2",
+      "path_normalized": true,
+      "source_run": "t388-v11-limg_mix50_211_cold"
+    },
+    "data/hull_controls_raw_v11/ordered/input.in": {
+      "received_sha256": "f63bd767ac4cbe3e27218dc3e23029eb928a42ea6aaf5858616fdd8b4830562b",
+      "distributed_sha256": "febaf5bbc4974b9a96823d2adf755752ab740f1d0d0813401e6c374f4da1920e",
+      "path_normalized": true,
+      "source_run": "t387-w3b-limg_ord_211"
+    },
+    "data/hull_controls_raw_v11/ordered/stdout.txt": {
+      "received_sha256": "722e86bcaace958cf9b5425bfc769eadb203287b279a6b2a60341911424ff862",
+      "distributed_sha256": "e6fd33e4f059873624992211f1e656698105d2dfae91a4064aa0f19f667e7666",
+      "path_normalized": true,
+      "source_run": "t387-w3b-limg_ord_211"
+    },
+    "data/hull_controls_raw_v11/ordered/scf.xml": {
+      "received_sha256": "f4a5394a47ab6109ce8073562f1a0905f2f651c211217b5417da0480e3055056",
+      "distributed_sha256": "87d92eb998ff3b9dc7dbd85744a6da49227b21883ead4bd59584459a22efdaf2",
+      "path_normalized": true,
+      "source_run": "t387-w3b-limg_ord_211"
+    },
+    "data/hull_controls_raw_v11/Li3BO3/input.in": {
+      "received_sha256": "8626144c5f1bc0a90a5bf06ee3a84d617eedba289833ed0f1c8356d333db081e",
+      "distributed_sha256": "87e211857b97aa2f8f85a45b23b505fe509d10f7722ed6df8d52dd702698a936",
+      "path_normalized": true,
+      "source_run": "t388-v11-Li3BO3_P21c_cold"
+    },
+    "data/hull_controls_raw_v11/Li3BO3/stdout.txt": {
+      "received_sha256": "cb95d8e9bdbdad691eb64ed68a11895c290c01bf5823285e240a497519e1d1dd",
+      "distributed_sha256": "bd16b5ce006d96d96ffff9b82beb29ef5c724a4ec47d82a7213994990b194f7f",
+      "path_normalized": true,
+      "source_run": "t388-v11-Li3BO3_P21c_cold"
+    },
+    "data/hull_controls_raw_v11/Li3BO3/scf.xml": {
+      "received_sha256": "0c01d489998e4fba7591955f11a02df276a1e095e464f0337b8862eccfb00712",
+      "distributed_sha256": "246efa0193b9cd87ff7576e6c643ff28c6d0df5576b9f09f8cb23de485491caa",
+      "path_normalized": true,
+      "source_run": "t388-v11-Li3BO3_P21c_cold"
+    }
+  }
+}

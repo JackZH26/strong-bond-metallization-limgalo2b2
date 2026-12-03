@@ -7,3 +7,8 @@ __pycache__/
 scratch/
 *.tmp
 *.log
+
+manuscript/latex/*.aux
+manuscript/latex/*.blg
+manuscript/latex/*.out
+manuscript/latex/*_v11.pdf

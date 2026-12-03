@@ -31,3 +31,24 @@ This document describes every frozen dataset, structure file, protocol artifact,
 ## 3. Protocols (`protocols/`) & Scripts (`scripts/`)
 - `GOAL_v5_scientific_contract.md`, `strategy_v6_governance.json`, `agent_execution_contract_public.md`, `mechanism_design_card_template.json` — Complete transferable prompt and governance stack.
 - `verify_frozen_data.py`, `reproduce_twogap_eliashberg.py`, `reproduce_s2_seed_generator.py`, `generate_figures.py`, and `qe_reference_inputs/` — Zero-dependency verification, figure generation, and QE reference templates.
+
+## v1.1 additions and corrected interpretation
+
+The v1.1 review draft supersedes the interpretation of the legacy selected-band fraction, calibrated two-gap estimate, elemental isotope model and phase-pool counts; original files are retained for provenance. See `manuscript/FIGURE_AUDIT_v11.md`.
+
+| File / directory | Meaning |
+|---|---|
+| `electronic_raw_v11/` | SCF/path inputs, XML eigenvalues, stdout, actual projwfc output, orbital DOS, path metadata and projection receipts for three systems. |
+| `electronic_spectra_v11.json` | Bands relative to the uniform-mesh Fermi level, actual orbital DOS, both-spin units, projection fractions and mesh reconstruction checks. |
+| `*_full_kmesh_v11.npz` | Symmetry-completed eigenvalues relative to EF; axes are fractional uniform-mesh indices, plus mesh and real-cell arrays. |
+| `raw_v11/` | Original dyn/elph files for four phonon pipelines and source-run hashes. |
+| `processed_v11/` | Native q2r/matdyn inputs, outputs, path frequencies, DOS and a2F.dos3; no spectral renormalization. |
+| `phonon_spectra_v11.json` | Interpolated paths, projected phonon DOS, alpha2F, native and trapezoid integrals. All spectra use sigma=0.015 Ry, 500 frequency bins. Planar-grid limitations remain. |
+| `pairing_v11.json` | Direct-star moments, Allen–Dynes parameter sweeps, raw per-mode coupling and displacement participation; constrained phenomenological two-band scenarios. |
+| `hull_reference_v11.json` | 38 finite-pool entries, candidate energies, LP results and matched ordered/mixed DOS. 27 references are compatible with the LiMg quinary composition. |
+| `gamma_raw_v11/`, `gamma_optical_v11.json` | Original 12×12×4 Gamma calculation; symmetry labels, ASR optical frequencies and local mode lambda at 0.015 Ry. These local values are not BZ averages. |
+| `crystal_coordinates_v11.json` | PBE and PBEsol cell vectors and fractional positions. Wyckoff labels use the explicitly stated CIF origin, not a silently shifted origin. |
+| `public_provenance_v11.json` | Received/distributed hashes and private-path normalization records for new electronic/Gamma files. |
+| `figures/v11/manifest.json` | Source-file checksums for every revised figure. |
+
+The matched mixed/ordered DOS uses a Fermi–Dirac derivative width of 0.015 Ry; the plotted orbital PDOS uses a 0.12 eV Gaussian. They are different kernels. In the phonon data, displacement participation weights are not unique element-resolved EPC matrix elements or isotope derivatives. The mixed-cell Gamma calculation is incomplete and supplies no positive stability result.

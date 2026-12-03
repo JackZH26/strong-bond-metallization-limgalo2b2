@@ -1,0 +1,5 @@
+&PROJWFC
+ prefix='Li2AlO2B2_S2', outdir='../scratch', filpdos='pdos',
+ Emin=-18, Emax=15, DeltaE=0.025, ngauss=0, degauss=0.008819836,
+ lsym=.true.,
+/

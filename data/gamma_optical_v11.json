@@ -1,0 +1,121 @@
+{
+  "source_run": "t386-s2-LiMgAlO2B2_S2_phG",
+  "k_mesh": [
+    12,
+    12,
+    4
+  ],
+  "EPC_scheme": "simple",
+  "electronic_broadening_Ry": 0.015,
+  "note": "Gamma-local coupling; not a BZ average. Frequencies after crystal ASR; mode indices matched to raw output.",
+  "modes": [
+    {
+      "mode": 4,
+      "freq_cm1": 113.661591,
+      "lambda_gamma": 0.121,
+      "symmetry": "E"
+    },
+    {
+      "mode": 5,
+      "freq_cm1": 113.661591,
+      "lambda_gamma": 0.121,
+      "symmetry": "E"
+    },
+    {
+      "mode": 6,
+      "freq_cm1": 211.966135,
+      "lambda_gamma": 0.055,
+      "symmetry": "E"
+    },
+    {
+      "mode": 7,
+      "freq_cm1": 211.966135,
+      "lambda_gamma": 0.055,
+      "symmetry": "E"
+    },
+    {
+      "mode": 8,
+      "freq_cm1": 284.086955,
+      "lambda_gamma": 0.0395,
+      "symmetry": "A1"
+    },
+    {
+      "mode": 9,
+      "freq_cm1": 290.599543,
+      "lambda_gamma": 0.024,
+      "symmetry": "E"
+    },
+    {
+      "mode": 10,
+      "freq_cm1": 290.599543,
+      "lambda_gamma": 0.024,
+      "symmetry": "E"
+    },
+    {
+      "mode": 11,
+      "freq_cm1": 423.924716,
+      "lambda_gamma": 0.2201,
+      "symmetry": "A1"
+    },
+    {
+      "mode": 12,
+      "freq_cm1": 457.086396,
+      "lambda_gamma": 0.0152,
+      "symmetry": "E"
+    },
+    {
+      "mode": 13,
+      "freq_cm1": 457.086396,
+      "lambda_gamma": 0.0152,
+      "symmetry": "E"
+    },
+    {
+      "mode": 14,
+      "freq_cm1": 470.876705,
+      "lambda_gamma": 0.018,
+      "symmetry": "A1"
+    },
+    {
+      "mode": 15,
+      "freq_cm1": 484.492026,
+      "lambda_gamma": 0.0053,
+      "symmetry": "E"
+    },
+    {
+      "mode": 16,
+      "freq_cm1": 484.492026,
+      "lambda_gamma": 0.0053,
+      "symmetry": "E"
+    },
+    {
+      "mode": 17,
+      "freq_cm1": 489.778586,
+      "lambda_gamma": 4.2396,
+      "symmetry": "E"
+    },
+    {
+      "mode": 18,
+      "freq_cm1": 489.778586,
+      "lambda_gamma": 4.2396,
+      "symmetry": "E"
+    },
+    {
+      "mode": 19,
+      "freq_cm1": 600.422099,
+      "lambda_gamma": 0.1131,
+      "symmetry": "A1"
+    },
+    {
+      "mode": 20,
+      "freq_cm1": 638.428531,
+      "lambda_gamma": 0.0093,
+      "symmetry": "A1"
+    },
+    {
+      "mode": 21,
+      "freq_cm1": 741.329598,
+      "lambda_gamma": 0.0056,
+      "symmetry": "A1"
+    }
+  ]
+}

@@ -1,0 +1,364 @@
+\PassOptionsToPackage{hyphens}{url}
+\documentclass[fleqn,10pt]{wlscirep}
+
+\usepackage[T1]{fontenc}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{threeparttable}
+\usepackage{ragged2e}
+
+% Clean URL/filename breaking at punctuation only (never mid-DOI number)
+\urlstyle{tt}
+\def\UrlBreaks{\do\/\do-\do_\do.\do:\do=}
+\setlength{\emergencystretch}{2em}
+% All journal titles in references.bib already use verified Nature ISO-4 abbreviations;
+% prevent jabbrv from mis-abbreviating "Nature" to "Nat."
+\renewcommand{\JournalTitle}[1]{#1}
+\newcolumntype{L}[1]{>{\RaggedRight\arraybackslash}p{#1}}
+\newcolumntype{C}[1]{>{\Centering\arraybackslash}p{#1}}
+\newcolumntype{Y}{>{\RaggedRight\arraybackslash}X}
+
+% Subtle Nature-blue link styling consistent with Scientific Reports PDFs
+\hypersetup{
+  colorlinks=true,
+  linkcolor=[RGB]{0,70,139},
+  citecolor=[RGB]{0,70,139},
+  urlcolor=[RGB]{0,70,139},
+  pdftitle={From Strong-Bond Metallization to LiMgAlO2B2: Mechanistic Large Language Model and Lightweight DFT Co-Design of Polar Aluminum-Oxyboride Superconductor Candidates},
+  pdfauthor={Jian Zhou}
+}
+
+\title{From Strong-Bond Metallization to $\mathrm{LiMgAlO_2B_2}$: Mechanistic Large Language Model and Lightweight DFT Co-Design of Polar Aluminum-Oxyboride Superconductor Candidates}
+
+\author[1,*]{Jian Zhou}
+\affil[1]{Principal Investigator, JZ Institute of Science (\url{https://jzis.org/})}
+\affil[*]{jack@jzis.org}
+
+\begin{abstract}
+Inspired by Tao Xiang's strong-bond electron metallization principle, we develop a mechanism-constrained materials workflow combining large language models with density functional theory and density functional perturbation theory on one desktop workstation. A search spanning aluminum--oxygen networks and cooperative spacer architectures yields the polar layered candidate $\mathrm{LiMgAlO_2B_2}$--S2. Full electronic bands, atomic-orbital projections and reconstructed Fermi surfaces identify substantial boron in-plane character at the Fermi level. Three-dimensional PBE phonon sampling and independent PBEsol checks support harmonic stability on the tested grids, whereas direct zone-boundary calculations reject the related $\mathrm{Li_2AlO_2B_2}$--S2 structure. At the stated numerical settings, the candidate has electron--phonon coupling $\lambda=0.8021$ and logarithmic phonon frequency 860.2 K, giving isotropic Allen--Dynes estimates of 34.0--42.3 K for Coulomb pseudopotentials 0.13--0.10. Broadening and interpolation sensitivity, a finite-pool metastability of 134.13 meV per atom, and favorable cation exchange limit this prediction. We provide continuous phonon and Eliashberg spectra, reproducible figures, competing-phase energies and explicit unresolved tests. The result is a testable theoretical candidate and an auditable small-compute methodology; synthesis and superconductivity remain experimentally unverified.
+\end{abstract}
+\begin{document}
+\flushbottom
+\maketitle
+\thispagestyle{empty}
+\section*{Introduction}
+The discovery of superconductivity near 39 K in $\mathrm{MgB_2}$\cite{nagamatsu2001} established that light-element covalent networks can sustain a high phonon-mediated transition temperature. Its metallized boron bonding states and bond-stretching electron--phonon coupling provide a useful microscopic reference\cite{an2001,golubov2002,choi2002}. Tao Xiang's formulation of strong-bond electron metallization motivates a broader design question: which chemical architectures place strong-bond electrons near the Fermi level while retaining structural stability\cite{xiang2025,xiang_lecture}?
+
+For aluminum--oxygen materials, this question has two forms. Route A seeks carriers and pairing within an Al--O network. Route B uses an Al--O structural unit to modify a separate active network. The latter still requires a material-specific test of the aluminum-containing unit; placing a known superconductor on an inert oxide does not establish a new mechanism. Structure prediction and computational screening offer complementary ways to explore these choices\cite{oganov2019,gibson2026}. Here we examine a mechanism-constrained, small-compute workflow in which a general-purpose large language model (LLM) proposes hypotheses and calculations determine their status.
+
+An especially relevant precedent is the study by Hussain, Probert and co-workers of ordered, oxygen-free Li--Al--B compounds\cite{hussain2025}. Their electronic bands, orbital projections, Fermi surfaces, phonon dispersions and Eliashberg spectra establish an appropriate evidence standard for a boron-layer superconductor prediction. Our oxygen-containing architecture poses an additional problem: retaining a metallic boron network alongside an oxide spacer. We use the same categories of evidence, together with explicit competing-phase and disorder tests, to assess the polar $\mathrm{LiMgAlO_2B_2}$--S2 candidate. The proposed material has not been synthesized, and its calculated pairing scale is not an experimental transition temperature.
+
+\section*{Results}
+\subsection*{Mechanism-constrained search and desktop execution}
+The workflow separates a scientific contract, a proposal-generating LLM and a deterministic calculation harness (Fig.~\ref{fig:workflow}). The contract requires a reconstructable structure, the role of aluminum, a competing explanation and an observation capable of rejecting each proposal. Failed electronic convergence is recorded separately from a physical instability. Soft-mode following, matched substitutions and zone-boundary checks supply feedback to subsequent proposals. The public contract and hypothesis-card schema make this procedure transferable without assuming that a language model predicts energies or superconductivity directly.
+
+The original research ledger contains 765 Quantum ESPRESSO runs, totaling 132.611 accumulated job wall-hours and approximately 252.45 estimated core-hours on one M4 Pro Mac mini with 48 GiB memory. These are sums over jobs, not uninterrupted elapsed time. Phase I used the environment identifier \texttt{GPT-Astra6} with an early Codex harness; Phase II used \texttt{Gemini 4 Carbon} and \texttt{Gemini 4 Neon} with Cindy and a revised four-MPI-process execution harness. The identifiers are recorded environment labels, not independently verified provider model snapshots. Model, search history, parallelism and resource management changed together. The observed faster progress in Phase II therefore does not identify a causal model-performance advantage (Supplementary Table S7 and Fig. S2). The present revision adds three electronic SCF/path/projection sets and reanalysis of archived phonon data; those additions are excluded from the frozen 765-run count.
+
+Route-A tests encountered compensation, localized or weakly bond-coupled carriers, and structural instabilities. The subsequent Route-B search placed a boron honeycomb between cation and oxide layers. Following unstable distortions and relaxing the resulting structures produced the polar S2 family. The negative control $\mathrm{Li_2AlO_2B_2}$--S2 remains informative: its attractive coarse-grid coupling does not override its directly calculated zone-boundary instability.
+
+\begin{figure}[tbp]\centering
+\includegraphics[width=\linewidth]{figures_v11/Fig1_workflow.pdf}
+\caption{\textbf{Mechanism-constrained workflow and the frozen compute ledger.} \textbf{a}, Roles of the physical principle, LLM, calculation harness and evidence-based decision. \textbf{b,c}, Archived job counts and accumulated job wall time in two historical phases. These observational totals include changes in model, harness and search history and are not a controlled comparison of LLM capability. Revision calculations are excluded.}\label{fig:workflow}
+\end{figure}
+
+\subsection*{Crystal structure, electronic states and the aluminum-containing spacer}
+The ordered seven-atom S2 cell has space group $P3m1$ (No. 156). At the PBE-SSSP geometry, $a=2.98306$ \AA\ and $c=8.54075$ \AA; the boron network has B--B distances near 1.722 \AA\ (Fig.~\ref{fig:structure}). Supplementary Table S2 provides fractional coordinates and independently relaxed PBEsol-ONCVPSP parameters. Atomic coordinates are reported in the archived cell setting, with Wyckoff labels assigned consistently to that setting.
+
+The full $\Gamma$--M--K--$\Gamma$--A--L--H--A band path and genuine atomic-orbital projected DOS show metallic states with substantial B $p_x+p_y$ character (Fig.~\ref{fig:electronic}). With the same projection procedure and 0.12 eV Gaussian width, these orbitals contribute 55.9\% of the total DOS at $E_F$ for the LiMg candidate and 38.8\% for the $\mathrm{MgB_2}$ reference. Normalizing instead to the sum of projected orbitals gives 56.4\% and 39.2\%, respectively. The distinction records the incomplete atomic projection basis. The previously tabulated 83.9\% fraction counted selected band indices and is not an orbital-purity measurement. We do not use it as evidence for negligible $\sigma$--$\pi$ hybridization.
+
+The reconstructed Fermi surfaces provide a direct view of the sheet geometry (Fig.~\ref{fig:fermi}). They are isosurfaces of calculated eigenvalues on symmetry-completed uniform meshes, not geometric cylinders fitted to a qualitative expectation. The candidate exhibits weakly dispersive sheets along the stacking direction, while the reference displays its familiar more varied sheet topology. These plots do not determine superconducting gap amplitudes, interband impurity scattering or a quantitative nesting susceptibility.
+
+Matched relaxed Al/Ga substitutions in the original PBE calculations increase the candidate's $N(E_F)$ from about 0.231 to 0.447 states eV$^{-1}$ spin$^{-1}$ cell$^{-1}$ when the Ga spacer is replaced by Al; the corresponding PBEsol comparison has the same sign. The Li$_2$ analogue has the opposite DOS trend (Fig. S1). This supports a composition-dependent electronic role for the spacer. Because relaxation and chemical identity both change, the control does not isolate chemical compression from all other effects. The archived frozen B bond-stretching calculation gives a deformation-potential measure of 13.91 eV \AA$^{-1}$, compared with 12.52 eV \AA$^{-1}$ for the reference under the same displacement convention. This is evidence of bond sensitivity, not a substitute for an orbital projection.
+
+\begin{figure}[tbp]\centering
+\includegraphics[width=\linewidth]{figures_v11/Fig2_structure.pdf}
+\caption{\textbf{Ordered LiMgAlO$_2$B$_2$--S2 structure and reciprocal-space path.} \textbf{a}, Seven-atom PBE-SSSP cell; colors distinguish elements. \textbf{b}, Periodically repeated boron honeycomb viewed along $c$. \textbf{c}, First hexagonal Brillouin zone and the path used for electronic and phonon plots. Real-space axes are in \AA; reciprocal coordinates use $2\pi/a$.}\label{fig:structure}
+\end{figure}
+\begin{figure}[tbp]\centering
+\includegraphics[width=\linewidth]{figures_v11/Fig3_electronic.pdf}
+\caption{\textbf{Electronic bands and orbital-resolved DOS of LiMgAlO$_2$B$_2$--S2.} \textbf{a}, PBE-SSSP bands at 169 points, aligned to the Fermi energy of the $18\times18\times8$ SCF mesh. \textbf{b}, Total DOS and L\"owdin atomic projections from \texttt{projwfc.x}, with a 0.12 eV Gaussian width. DOS includes both spins. The displayed groups omit some small orbital terms; their sum need not equal the total DOS. Separate energy windows emphasize Fermi crossings and occupied orbital manifolds.}\label{fig:electronic}
+\end{figure}
+\begin{figure}[tbp]\centering
+\includegraphics[width=\linewidth]{figures_v11/Fig4_fermi_surfaces.pdf}
+\caption{\textbf{Calculated Fermi surfaces of the candidate and reference.} \textbf{a--c}, Individual sheets of LiMgAlO$_2$B$_2$--S2 from an $18\times18\times8$ mesh. \textbf{d--f}, Individual sheets of MgB$_2$ from a $24\times24\times16$ mesh. Separate panels prevent overlapping sheets from hiding one another. Colors identify energy-ordered bands, not orbital purity or superconducting gaps. Crystal symmetry and time reversal complete the meshes; trilinear interpolation and marching cubes render the $E=E_F$ surfaces within the first Brillouin zone. The visualization does not add electronic-structure resolution beyond the original meshes.}\label{fig:fermi}
+\end{figure}
+
+\subsection*{Phonons, electron--phonon coupling and the pairing scale}
+Figure~\ref{fig:phonon} supplies the continuous phonon dispersion, atom-projected phonon DOS, $\alpha^2F(\omega)$ and cumulative $\lambda(\omega)$ missing from the initial presentation. PBE dynamical matrices on a three-dimensional $3\times3\times2$ grid yield no appreciable negative frequencies on the displayed path or the archived dense interpolation. Direct M-point and independent PBEsol checks give additional evidence for harmonic stability (Supplementary Table S8). Such finite sampling supports stability on the tested grids; it is not a mathematical proof of stability at every wavevector. The PBEsol $3\times3\times1$ interpolation in Fig. S8 has limited information along $q_z$ and must be interpreted with its separate direct A-point calculation.
+
+At electronic broadening $\sigma=0.015$ Ry, direct star-weighted PBE mode sums give $\lambda=0.8021$, $\omega_{\log}=860.2$ K and $\omega_2=965.5$ K. The corresponding isotropic Allen--Dynes estimate is 42.3 K at $\mu^*=0.10$ and 34.0 K at $\mu^*=0.13$ (Fig.~\ref{fig:pairing}; Table~\ref{tab:pairing}). These are model estimates conditional on the chosen harmonic calculations and numerical settings, not rigorous bounds. The independently parameterized PBEsol calculation yields 38.9 and 30.7 K at the same two Coulomb pseudopotentials.
+
+The spectral integration is reported separately from the coarse-grid mode sum. Native tetrahedron interpolation on $24\times24\times12$ with 500 frequency bins yields $\lambda_{\rm int}=0.7644$ for PBE, about 4.7\% below the direct sum. The plotted spectrum is not rescaled to hide this difference. Strong dependence on electronic broadening remains (Fig. S7); the reference value 0.015 Ry is a comparison convention, not demonstrated joint $k/q$/broadening convergence. The isotropic reference calculation also underestimates the measured $\mathrm{MgB_2}$ transition, illustrating the limits of this approximation rather than supplying a universal correction factor.
+
+Mode displacement participation, weighted by each mode's coupling, associates most of the Li-weighted contribution with the 400--600 cm$^{-1}$ interval (Fig. S9). This quantity describes which atoms move in coupled modes. It does not uniquely partition the electron--phonon matrix element by element. Consequently, precise partial isotope exponents and anharmonic robustness are not inferred from these weights. Actual isotope derivatives require mass-dependent phonon calculations, and quantum anharmonic corrections remain uncomputed.
+
+The polar $C_{3v}$ structure lacks a horizontal mirror plane, allowing orbital mixing that cannot be excluded by the band topology alone. A constrained two-band matrix is therefore retained only as a phenomenological sensitivity exercise (Fig. S10). It preserves the specified DOS-weighted coupling and detailed balance without clipping a diagonal element. Its eigenvalue inserted into Allen--Dynes is not a solution of the frequency-dependent anisotropic Eliashberg equations. Neither the earlier calibrated 41--56 K interval nor its nominal central value is used as the primary prediction in this revision.
+
+\begin{figure}[tbp]\centering
+\includegraphics[width=\linewidth]{figures_v11/Fig5_phonon_epc.pdf}
+\caption{\textbf{Phonon and electron--phonon spectra of LiMgAlO$_2$B$_2$--S2.} \textbf{a}, Harmonic dispersion from PBE $3\times3\times2$ dynamical matrices with the crystal acoustic sum rule. \textbf{b}, Total and atom-projected phonon DOS. \textbf{c}, Native Eliashberg spectrum (solid blue, lower horizontal scale) and cumulative coupling (dashed orange, upper scale) for $\sigma=0.015$ Ry. DOS and spectral integration use a $24\times24\times12$ tetrahedron mesh and 500 frequency bins. The native integral 0.764 differs from the direct mode sum 0.802; neither curve has been renormalized.}\label{fig:phonon}
+\end{figure}
+\begin{figure}[tbp]\centering
+\includegraphics[width=\linewidth]{figures_v11/Fig6_pairing.pdf}
+\caption{\textbf{Isotropic pairing estimates and matched reference.} \textbf{a}, Allen--Dynes $T_c$ versus $\mu^*$ using direct mode-summed moments at $\sigma=0.015$ Ry. The horizontal line marks the experimental MgB$_2$ benchmark, not a prediction for the candidate. \textbf{b}, Corresponding coupling constants. PBE and PBEsol use different pseudopotential families and the indicated $q$ grids; this comparison does not isolate a single source of uncertainty.}\label{fig:pairing}
+\end{figure}
+\begin{table}[htbp]\centering
+\caption{Direct mode-summed harmonic pairing parameters at $\sigma=0.015$ Ry.}
+\label{tab:pairing}
+\small\renewcommand{\arraystretch}{1.18}\setlength{\tabcolsep}{4pt}
+\begin{tabularx}{\linewidth}{@{}Yccccc@{}}\toprule
+System & $q$ mesh & $\lambda$ & $\omega_{\log}$ (K) & $\omega_2$ (K) & $T_c$ (K): $\mu^*=0.10/0.12/0.13/0.15$ \\ \midrule
+LiMgAlO$_2$B$_2$ (PBE) & 3/3/2 & 0.8021 & 860.2 & 965.5 & 42.3 / 36.7 / 34.0 / 28.9 \\
+LiMgAlO$_2$B$_2$ (PBEsol) & 3/3/1 & 0.7642 & 877.1 & 991.0 & 38.9 / 33.4 / 30.7 / 25.8 \\
+MgB$_2$ reference (PBE) & 4/4/2 & 0.6600 & 774.6 & 818.0 & 23.9 / 19.7 / 17.7 / 14.1 \\
+\bottomrule\end{tabularx}
+\par\smallskip\raggedright\footnotesize $q$ mesh is written as $n_1/n_2/n_3$. Frequencies are expressed as equivalent temperatures. These are isotropic Allen--Dynes estimates with computed second moments, not Eliashberg solutions. Experimental MgB$_2$ has $T_c\simeq39$ K. Grid and broadening sensitivity are discussed in the text.
+\end{table}
+
+
+\subsection*{Metastability, disorder and experimental discrimination}
+The energy table exported for this revision contains 38 reference entries. Of these, 27 contain only Li, Mg, Al, O and B and can enter the candidate's closed-composition decomposition problem. Including the completed Li$_3$BO$_3$ static energy leaves the finite-pool distance at $+134.13$ meV atom$^{-1}$ (Fig.~\ref{fig:stability}; Supplementary Table S5). Earlier descriptions of a complete 38- or 39-phase quinary hull overstated the actual pool. Additional competing compounds, including untested aluminum borates, could increase the distance. The finite-pool value is not a synthesis guarantee.
+
+The separate pressure series increases the candidate's decomposition enthalpy to about 200.2 meV atom$^{-1}$ at 30 GPa. Its zero-pressure reference uses that series' own relaxed phase set and differs slightly from the expanded zero-pressure pool. Oxygen-vacancy formation energies are positive in the two archived chemical-potential endpoints, whereas Li/Mg and Li/Al antisite energies are negative. These tests motivate concern about cation order and do not demonstrate general immunity to self-compensation.
+
+The relaxed periodic 50/50 Li/Mg exchange configuration has an energy 4.36 meV atom$^{-1}$ below the ordered supercell. Recomputing both DOS values with the same $6\times12\times4$ mesh and Fermi--Dirac derivative width gives 0.2947 versus 0.3257 states eV$^{-1}$ spin$^{-1}$ per B$_2$, a reduction of 9.5\%. Comparing differently broadened values would exaggerate this change. The disordered-cell $\Gamma$ calculation reached its time limit before all perturbations finished; no complete phonon-stability result or disorder-specific coupling is claimed. A periodic exchanged cell is also not a model of random-alloy scattering. Metallic DOS retention alone cannot establish survival of two gaps or a particular $T_c$.
+
+The simulated low-angle (001) reflection near $2\theta=10.36^\circ$ and the $C_{3v}$-allowed optical-mode frequencies offer structural discriminants against the MgB$_2$ reference (Fig. S11; Supplementary Table S4). The vibrational plot contains frequency markers, not calculated Raman intensities. In a metal, free-carrier screening and the optical geometry affect observability; insulating-crystal LO--TO assumptions are inappropriate. Structural identification must be combined with magnetic and transport measurements and impurity controls to establish superconductivity.
+
+\begin{figure}[tbp]\centering
+\includegraphics[width=\linewidth]{figures_v11/Fig7_stability.pdf}
+\caption{\textbf{Thermodynamic and defect constraints.} \textbf{a}, Candidate distances from composition-compatible subsets of the exported zero-pressure reference pool. \textbf{b}, Separate pressure-series decomposition enthalpies, with their own internally matched phase references. \textbf{c}, Archived oxygen-vacancy endpoint energies and cation antisite energies for LiMgAlO$_2$B$_2$--S2. Antisite values do not depend on oxygen chemical potential, so their markers coincide. Positive finite-pool distances indicate metastability; no experimental stability is implied.}\label{fig:stability}
+\end{figure}
+
+\section*{Discussion}
+The calculations support a specific strong-bond metallization scenario: a metallic boron network coexists with an aluminum--oxygen spacer, B in-plane orbitals contribute substantially at the Fermi level, and bond-sensitive phonon modes produce a sizable harmonic coupling. The aluminum-containing unit modifies the electronic structure, but the pairing carriers need not be Al--O bonding electrons. This separates the Route-B mechanism from the unfulfilled goal of directly metallizing a robust Al--O network.
+
+LiMgAlO$_2$B$_2$--S2 is a theoretical candidate with favorable sampled harmonic behavior, not a demonstrated stable bulk superconductor. Its substantial finite-pool metastability, tendency toward cation exchange and unresolved sampling dependence materially limit the predicted temperature scale. Li$_2$AlO$_2$B$_2$--S2 shows why these qualifications matter: a large coarse-grid coupling coexists with a direct M-point frequency of $-257.8$ cm$^{-1}$ and a PBEsol A-point instability. Interpolated smoothness or metallicity cannot override direct contradictory evidence.
+
+Epitaxial stabilization remains a hypothesis. The archived strain scan identifies moderate geometric mismatch with TiB$_2$(0001) and SiC-based templates, but elastic compatibility does not establish interface thermodynamics, kinetic accessibility or chemical survival. Any experimental design must address Li loss, boron oxidation and cation mixing. Direct exposure of a bare boron layer to an oxidizing growth environment should not be inferred from an idealized stacking sequence. Surface reaction pathways and a viable growth window require separate calculations and experimental development.
+
+The methodological contribution is a transparent sequence of mechanism proposals, numerical tests and revised decisions within a small compute budget. It is not a controlled benchmark of LLM superiority. Future work should separate model and harness changes, test unseen compositions at a fixed budget, converge electron--phonon sampling jointly, calculate band-resolved pairing and scattering, and address anharmonicity and disorder. These tests can change both the candidate ranking and the temperature estimate; the present data package is designed to make such changes auditable.
+
+\section*{Methods}
+\subsection*{Electronic structure and projections}
+Quantum ESPRESSO 7.5\cite{giannozzi2009,giannozzi2017,giannozzi2020} supplied the plane-wave DFT and DFPT calculations. The primary setup uses PBE\cite{perdew1996} with the archived SSSP pseudopotentials\cite{prandini2018} and 60/480 Ry wavefunction/charge cutoffs. Independent checks use PBEsol\cite{perdew2008}, PseudoDojo ONCVPSP potentials\cite{vansetten2018}, 84/336 Ry and Mg semicore states. Exact potential filenames and hashes remain in the provenance package. The new nonmagnetic electronic calculations use Fermi--Dirac occupations of width 0.005 Ry and an SCF threshold of $10^{-10}$ Ry. Uniform meshes are $18\times18\times8$ for LiMg, $18\times18\times6$ for Li$_2$, and $24\times24\times16$ for MgB$_2$. Each path contains 24 intervals per segment and 169 distinct listed points.
+
+\texttt{projwfc.x} supplies orthogonalized atomic-orbital projections; its $p$ components follow the real-harmonic order $p_z,p_x,p_y$. DOS curves use the normalized Gaussian $\exp[-(E/\delta)^2]/(\sqrt{\pi}\delta)$ with $\delta=0.12$ eV and a 0.025 eV energy step. This width differs from the occupation width and the EPC double-delta broadening. Eigenvalues along the path are referenced to the uniform-mesh SCF Fermi energy. Symmetry-completed meshes are checked for missing points and inconsistent duplicate energies before Fermi-surface rendering. No spin--orbit calculation or quantitative Rashba splitting is reported.
+
+\subsection*{Harmonic spectra and transition-temperature estimates}
+The primary dynamical matrices use a $3\times3\times2$ grid; electronic EPC interpolation uses the archived dense $18\times18\times8$ mesh. PBEsol checks use $3\times3\times1$ matrices and separate zone-boundary tests. The crystal acoustic sum rule is applied with \texttt{q2r.x}/\texttt{matdyn.x}. Six electronic broadenings, 0.005--0.030 Ry, are retained; 0.015 Ry is the stated reference. The spectrum and cumulative coupling obey
+\begin{equation}
+\lambda(\Omega)=2\int_0^{\Omega}\frac{\alpha^2F(\omega)}{\omega}\,d\omega,\quad
+\omega_{\log}=\exp\!\left[\frac{2}{\lambda}\int_0^\infty\frac{\alpha^2F(\omega)}{\omega}\ln\omega\,d\omega\right],\quad
+\omega_2=\left[\frac{2}{\lambda}\int_0^\infty\alpha^2F(\omega)\omega\,d\omega\right]^{1/2}.
+\label{eq:moments}
+\end{equation}
+Direct coarse-grid moments use the corresponding mode sums and crystallographic star weights. The three translational $\Gamma$ modes are excluded. The parser also excludes nonpositive coupling and frequencies at or below 10 cm$^{-1}$; it changes no retained nontranslational mode in the stable LiMg and MgB$_2$ reference sums. The unstable Li$_2$ calculation is diagnostic only. Native tetrahedron spectra and direct sums are exported separately.
+
+Using frequencies expressed as equivalent temperatures, the Allen--Dynes expression is\cite{allen1975}
+\begin{equation}
+T_c=\frac{f_1f_2\omega_{\log}}{1.2}
+\exp\!\left[-\frac{1.04(1+\lambda)}{\lambda-\mu^*(1+0.62\lambda)}\right],\quad
+f_1=\left[1+\left(\frac{\lambda}{\Lambda_1}\right)^{3/2}\right]^{1/3},\quad
+f_2=1+\frac{(\omega_2/\omega_{\log}-1)\lambda^2}{\lambda^2+\Lambda_2^2},
+\label{eq:ad}
+\end{equation}
+where $\Lambda_1=2.46(1+3.8\mu^*)$ and $\Lambda_2=1.82(1+6.3\mu^*)\omega_2/\omega_{\log}$. We use computed second moments rather than an assumed constant moment ratio. The $\mu^*$ sweep is a parameter sensitivity, not a statistical confidence interval.
+
+For the optional two-band exercise, $f$ is an assumed sheet DOS fraction, $r$ a row-coupling ratio and $t\in[0,1]$ a normalized interband-pairing parameter:
+\begin{equation}
+\lambda_\pi=\frac{\lambda}{fr+1-f},\quad \lambda_\sigma=r\lambda_\pi,\quad
+b=t\min\!\left(\lambda_\sigma,\frac{1-f}{f}\lambda_\pi\right),\quad
+\mathbf L=\begin{pmatrix}\lambda_\sigma-b&b\\fb/(1-f)&\lambda_\pi-fb/(1-f)\end{pmatrix}.
+\label{eq:matrix}
+\end{equation}
+All entries are nonnegative, $fL_{\sigma\pi}=(1-f)L_{\pi\sigma}$, and the DOS-weighted row sum equals $\lambda$. Figure S10 varies $r$ and $t$ with the legacy sheet fraction $f=0.8389$ explicitly treated as an assumption. The largest eigenvalue is substituted for $\lambda$ in Eq.~\ref{eq:ad}, retaining the same frequency moments and scalar $\mu^*$. No Coulomb matrix, frequency-dependent gap equation or impurity-scattering equation is solved. Thus $t$ is not an interband scattering rate and these curves are not an anisotropic first-principles prediction.
+
+\subsection*{Thermodynamics and numerical provenance}
+Composition-compatible reference phases define the finite-pool distance through linear programming:
+\begin{equation}
+E_{\rm hull}=e_{\rm cand}-\min_{x_j\ge0}\sum_jx_je_j,
+\qquad \sum_jx_j=1,\qquad \sum_jx_j\mathbf c_j=\mathbf c_{\rm cand},
+\label{eq:hull}
+\end{equation}
+where $\mathbf c_j$ contains elemental atomic fractions and $e_j$ is the same-protocol energy per atom. Phases containing elements absent from the candidate are excluded. The table includes the numerical energies needed to repeat this calculation; finite pool size is a limitation, not an uncertainty bar. Disorder comparisons use separately relaxed periodic ordered/exchanged cells. All figure source files, transformations and checksums are recorded. Smooth lines connect calculated or interpolated values; no synthetic data or AI-generated scientific images are used.
+
+\begin{thebibliography}{10}
+\expandafter\ifx\csname url\endcsname\relax
+  \def\url#1{\texttt{#1}}\fi
+\expandafter\ifx\csname urlprefix\endcsname\relax\def\urlprefix{URL }\fi
+\expandafter\ifx\csname doiprefix\endcsname\relax\def\doiprefix{DOI }\fi
+\providecommand{\bibinfo}[2]{#2}
+\providecommand{\eprint}[2][]{\url{#2}}
+
+\bibitem{nagamatsu2001}
+\bibinfo{author}{Nagamatsu, J.}, \bibinfo{author}{Nakagawa, N.},
+  \bibinfo{author}{Muranaka, T.}, \bibinfo{author}{Zenitani, Y.} \&
+  \bibinfo{author}{Akimitsu, J.}
+\newblock \bibinfo{journal}{\bibinfo{title}{Superconductivity at 39 k in
+  magnesium diboride}}.
+\newblock {\emph{\JournalTitle{Nature}}} \textbf{\bibinfo{volume}{410}},
+  \bibinfo{pages}{63--64} (\bibinfo{year}{2001}).
+\newblock \doiprefix 10.1038/35065039.
+
+\bibitem{an2001}
+\bibinfo{author}{An, J.~M.} \& \bibinfo{author}{Pickett, W.~E.}
+\newblock \bibinfo{journal}{\bibinfo{title}{Superconductivity of
+  {$\mathrm{MgB_2}$}: Covalent bonds driven metallic}}.
+\newblock {\emph{\JournalTitle{Phys. Rev. Lett.}}}
+  \textbf{\bibinfo{volume}{86}}, \bibinfo{pages}{4366--4369}
+  (\bibinfo{year}{2001}).
+\newblock \doiprefix 10.1103/PhysRevLett.86.4366.
+
+\bibitem{golubov2002}
+\bibinfo{author}{Golubov, A.~A.} \emph{et~al.}
+\newblock \bibinfo{journal}{\bibinfo{title}{Specific heat of {$\mathrm{MgB_2}$}
+  in a one- and a two-band model from first-principles calculations}}.
+\newblock {\emph{\JournalTitle{J. Phys.: Condens. Matter}}}
+  \textbf{\bibinfo{volume}{14}}, \bibinfo{pages}{1353--1360}
+  (\bibinfo{year}{2002}).
+\newblock \doiprefix 10.1088/0953-8984/14/6/320.
+
+\bibitem{choi2002}
+\bibinfo{author}{Choi, H.~J.}, \bibinfo{author}{Roundy, D.},
+  \bibinfo{author}{Sun, H.}, \bibinfo{author}{Cohen, M.~L.} \&
+  \bibinfo{author}{Louie, S.~G.}
+\newblock \bibinfo{journal}{\bibinfo{title}{The origin of the anomalous
+  superconducting properties of {$\mathrm{MgB_2}$}}}.
+\newblock {\emph{\JournalTitle{Nature}}} \textbf{\bibinfo{volume}{418}},
+  \bibinfo{pages}{758--760} (\bibinfo{year}{2002}).
+\newblock \doiprefix 10.1038/nature00898.
+
+\bibitem{xiang2025}
+\bibinfo{author}{Xiang, T.}
+\newblock \bibinfo{journal}{\bibinfo{title}{High-temperature superconductivity:
+  A driving force for the revolution in quantum many-body theory}}.
+\newblock {\emph{\JournalTitle{Acta Phys. Sin.}}}
+  \textbf{\bibinfo{volume}{74}}, \bibinfo{pages}{077403}
+  (\bibinfo{year}{2025}).
+\newblock \doiprefix 10.7498/aps.74.20250313.
+
+\bibitem{xiang_lecture}
+\bibinfo{author}{Xiang, T.}
+\newblock \bibinfo{title}{High-{$T_c$} superconductivity by metallizing the
+  $\sigma$-bonding electrons}.
+\newblock \bibinfo{howpublished}{Public lecture, Tsinghua University /
+  Institute of Physics, Chinese Academy of Sciences}.
+\newblock
+  \bibinfo{note}{\url{https://www.phys.tsinghua.edu.cn/info/1063/4418.htm}}.
+
+\bibitem{oganov2019}
+\bibinfo{author}{Oganov, A.~R.}, \bibinfo{author}{Pickard, C.~J.},
+  \bibinfo{author}{Zhu, Q.} \& \bibinfo{author}{Needs, R.~J.}
+\newblock \bibinfo{journal}{\bibinfo{title}{Structure prediction drives
+  materials discovery}}.
+\newblock {\emph{\JournalTitle{Nat. Rev. Mater.}}}
+  \textbf{\bibinfo{volume}{4}}, \bibinfo{pages}{331--348}
+  (\bibinfo{year}{2019}).
+\newblock \doiprefix 10.1038/s41578-019-0101-8.
+
+\bibitem{gibson2026}
+\bibinfo{author}{Gibson, J.~B.} \emph{et~al.}
+\newblock \bibinfo{journal}{\bibinfo{title}{Developing a complete
+  {AI}-accelerated workflow for superconductor discovery}}.
+\newblock {\emph{\JournalTitle{npj Comput. Mater.}}}
+  \textbf{\bibinfo{volume}{12}}, \bibinfo{pages}{95} (\bibinfo{year}{2026}).
+\newblock \doiprefix 10.1038/s41524-026-01964-8.
+
+\bibitem{hussain2025}
+\bibinfo{author}{Hussain, K.} \emph{et~al.}
+\newblock \bibinfo{journal}{\bibinfo{title}{Superconductivity in ordered
+  {Li--Al--B} compounds}}.
+\newblock {\emph{\JournalTitle{Sci. Rep.}}} \textbf{\bibinfo{volume}{15}},
+  \bibinfo{pages}{19} (\bibinfo{year}{2025}).
+\newblock \doiprefix 10.1038/s41598-024-84542-6.
+
+\bibitem{giannozzi2009}
+\bibinfo{author}{Giannozzi, P.} \emph{et~al.}
+\newblock \bibinfo{journal}{\bibinfo{title}{{QUANTUM ESPRESSO}: a modular and
+  open-source software project for quantum simulations of materials}}.
+\newblock {\emph{\JournalTitle{J. Phys.: Condens. Matter}}}
+  \textbf{\bibinfo{volume}{21}}, \bibinfo{pages}{395502}
+  (\bibinfo{year}{2009}).
+\newblock \doiprefix 10.1088/0953-8984/21/39/395502.
+
+\bibitem{giannozzi2017}
+\bibinfo{author}{Giannozzi, P.} \emph{et~al.}
+\newblock \bibinfo{journal}{\bibinfo{title}{Advanced capabilities for materials
+  modelling with {Quantum ESPRESSO}}}.
+\newblock {\emph{\JournalTitle{J. Phys.: Condens. Matter}}}
+  \textbf{\bibinfo{volume}{29}}, \bibinfo{pages}{465901}
+  (\bibinfo{year}{2017}).
+\newblock \doiprefix 10.1088/1361-648X/aa8f79.
+
+\bibitem{giannozzi2020}
+\bibinfo{author}{Giannozzi, P.} \emph{et~al.}
+\newblock \bibinfo{journal}{\bibinfo{title}{{Quantum ESPRESSO} toward the
+  exascale}}.
+\newblock {\emph{\JournalTitle{J. Chem. Phys.}}}
+  \textbf{\bibinfo{volume}{152}}, \bibinfo{pages}{154105}
+  (\bibinfo{year}{2020}).
+\newblock \doiprefix 10.1063/5.0005082.
+
+\bibitem{perdew1996}
+\bibinfo{author}{Perdew, J.~P.}, \bibinfo{author}{Burke, K.} \&
+  \bibinfo{author}{Ernzerhof, M.}
+\newblock \bibinfo{journal}{\bibinfo{title}{Generalized gradient approximation
+  made simple}}.
+\newblock {\emph{\JournalTitle{Phys. Rev. Lett.}}}
+  \textbf{\bibinfo{volume}{77}}, \bibinfo{pages}{3865--3868}
+  (\bibinfo{year}{1996}).
+\newblock \doiprefix 10.1103/PhysRevLett.77.3865.
+
+\bibitem{prandini2018}
+\bibinfo{author}{Prandini, G.}, \bibinfo{author}{Marrazzo, A.},
+  \bibinfo{author}{Castelli, I.~E.}, \bibinfo{author}{Mounet, N.} \&
+  \bibinfo{author}{Marzari, N.}
+\newblock \bibinfo{journal}{\bibinfo{title}{Precision and efficiency in
+  solid-state pseudopotential calculations}}.
+\newblock {\emph{\JournalTitle{npj Comput. Mater.}}}
+  \textbf{\bibinfo{volume}{4}}, \bibinfo{pages}{72} (\bibinfo{year}{2018}).
+\newblock \doiprefix 10.1038/s41524-018-0127-2.
+
+\bibitem{perdew2008}
+\bibinfo{author}{Perdew, J.~P.} \emph{et~al.}
+\newblock \bibinfo{journal}{\bibinfo{title}{Restoring the density-gradient
+  expansion for exchange in solids and surfaces}}.
+\newblock {\emph{\JournalTitle{Phys. Rev. Lett.}}}
+  \textbf{\bibinfo{volume}{100}}, \bibinfo{pages}{136406}
+  (\bibinfo{year}{2008}).
+\newblock \doiprefix 10.1103/PhysRevLett.100.136406.
+
+\bibitem{vansetten2018}
+\bibinfo{author}{van Setten, M.~J.} \emph{et~al.}
+\newblock \bibinfo{journal}{\bibinfo{title}{The {PseudoDojo}: Training and
+  grading a 85 element optimized norm-conserving {Vanderbilt} pseudopotential
+  table}}.
+\newblock {\emph{\JournalTitle{Comput. Phys. Commun.}}}
+  \textbf{\bibinfo{volume}{226}}, \bibinfo{pages}{39--54}
+  (\bibinfo{year}{2018}).
+\newblock \doiprefix 10.1016/j.cpc.2018.01.012.
+
+\bibitem{allen1975}
+\bibinfo{author}{Allen, P.~B.} \& \bibinfo{author}{Dynes, R.~C.}
+\newblock \bibinfo{journal}{\bibinfo{title}{Transition temperature of
+  strong-coupled superconductors reanalyzed}}.
+\newblock {\emph{\JournalTitle{Phys. Rev. B}}} \textbf{\bibinfo{volume}{12}},
+  \bibinfo{pages}{905--922} (\bibinfo{year}{1975}).
+\newblock \doiprefix 10.1103/PhysRevB.12.905.
+
+\end{thebibliography}
+
+
+\section*{Acknowledgements}
+The author acknowledges the open-source scientific software and public pseudopotential resources cited above.
+\section*{Author contributions}
+Jian Zhou conceived and directed the study, supervised the LLM-assisted workflow, assessed the calculations and prepared the manuscript. LLM tools assisted with hypothesis organization, code and draft preparation. The author is responsible for the scientific content.
+\section*{Data availability}
+The original v1.0 snapshot is archived at \url{https://doi.org/10.5281/zenodo.24770794}. The versioned v1.1 manuscript, added electronic spectra and revised figure sources are supplied in the accompanying repository at \url{https://github.com/JackZH26/strong-bond-metallization-limgalo2b2}. The v1.0 DOI does not archive the subsequent v1.1 additions. The finite competing-phase pool, unresolved mixed-cell phonons and numerical limitations are identified in the Supplementary Information.
+\section*{Code availability}
+Deterministic plotting, spectrum reconstruction, constrained-matrix and hull-reproduction scripts are provided with their input datasets. The repository documents the software and commands required to reproduce the figures.
+\section*{Additional information}
+Supplementary Information accompanies this article. Correspondence should be addressed to Jian Zhou (\href{mailto:jack@jzis.org}{jack@jzis.org}). The author declares no competing interests.
+
+\end{document}

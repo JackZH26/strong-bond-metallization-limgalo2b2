@@ -1,0 +1,167 @@
+\PassOptionsToPackage{hyphens}{url}
+\documentclass[10pt,letterpaper]{article}
+
+\usepackage[left=2cm,right=2cm,top=2.45cm,bottom=2.15cm,headheight=20pt,headsep=12pt]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{times}
+\usepackage{mathptmx}
+\usepackage{amsmath,amsfonts,amssymb}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{graphicx}
+\usepackage{array}
+\usepackage{threeparttable}
+\usepackage{ragged2e}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{titlesec}
+\usepackage{fancyhdr}
+\usepackage{lastpage}
+\usepackage[labelfont={bf,sf},labelsep=period,justification=raggedright,skip=4pt]{caption}
+\usepackage[colorlinks=true,linkcolor=natureblue,citecolor=natureblue,urlcolor=natureblue]{hyperref}
+
+\setlength{\floatsep}{7pt plus 2pt minus 2pt}
+\setlength{\textfloatsep}{8pt plus 2pt minus 2pt}
+\setlength{\intextsep}{7pt plus 2pt minus 2pt}
+
+\definecolor{natureblue}{RGB}{0,70,139}
+\definecolor{rulegray}{RGB}{200,206,214}
+\urlstyle{tt}
+\def\UrlBreaks{\do\/\do-\do_\do.\do:\do=}
+\setlength{\emergencystretch}{2em}
+\newcolumntype{L}[1]{>{\RaggedRight\arraybackslash}p{#1}}
+\newcolumntype{C}{>{\Centering\arraybackslash}X}
+\newcolumntype{Y}{>{\RaggedRight\arraybackslash}X}
+
+% Supplementary Table numbering: Supplementary Table S1, S2, ...
+\renewcommand{\tablename}{Supplementary Table}
+\renewcommand{\thetable}{S\arabic{table}}
+
+% Section styling matching Scientific Reports main manuscript
+\titleformat{\section}{\large\sffamily\bfseries}{}{0em}{}
+\titlespacing*{\section}{0pt}{14pt plus 3pt minus 2pt}{5pt}
+
+\pagestyle{fancy}
+\fancyhf{}
+\lhead{\footnotesize\sffamily\color{gray} Supplementary Information --- Strong-Bond Metallization to LiMgAlO2B2}
+\rhead{\footnotesize\sffamily\color{gray} Zhou (JZ Institute of Science)}
+\rfoot{\small\sffamily\bfseries S\thepage/\pageref{LastPage}}
+\renewcommand{\headrulewidth}{0.4pt}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{rulegray}\leaders\hrule height \headrulewidth\hfill}}
+\renewcommand{\footrulewidth}{0pt}
+
+\hypersetup{
+  pdftitle={Supplementary Information: From Strong-Bond Metallization to LiMgAlO2B2},
+  pdfauthor={Jian Zhou}
+}
+
+\renewcommand{\figurename}{Supplementary Figure}
+\renewcommand{\thefigure}{S\arabic{figure}}
+
+\makeatletter\setlength{\@fptop}{0pt}\makeatother
+\begin{document}
+\thispagestyle{plain}
+{\noindent\sffamily\bfseries\Large Supplementary Information: v1.1\par}
+\medskip
+{\noindent\sffamily\bfseries\large From Strong-Bond Metallization to $\mathrm{LiMgAlO_2B_2}$: Mechanistic Large Language Model and Lightweight DFT Co-Design of Polar Aluminum-Oxyboride Superconductor Candidates\par}
+\medskip
+\noindent Jian Zhou\\
+Principal Investigator, JZ Institute of Science (\url{https://jzis.org/})\\
+Correspondence: \href{mailto:jack@jzis.org}{jack@jzis.org}
+\medskip
+
+\noindent This revision contains 11 supplementary figures and eight supplementary tables. Main-text figures and tables are numbered independently. The original v1.0 dataset is archived at \url{https://doi.org/10.5281/zenodo.24770794}; the additions in this revision are not part of that frozen record. The figure-to-source manifest and reproducible scripts accompany the versioned repository.
+
+\section*{Supplementary Note S1: Scientific contract, models and decisions}
+The scientific contract requires a reconstructable hypothesis, a stated role for aluminum, a competing explanation and a discriminating calculation. It distinguishes a structural/electronic candidate from one with a pairing estimate and from a candidate subjected to independent and competing-phase checks. These internal tiers organize project evidence; they do not establish synthesis, experimental superconductivity or an exhaustive stability proof. Novelty searches are limited to their recorded databases and dates, not proof of universal absence of prior work.
+
+The scientific contract, execution rules and hypothesis-card schema are supplied in the repository's \texttt{protocols/} directory. The operational ledger separates the early model/harness phase from the later four-MPI phase (Table S7; Fig. S2). A complete public verbatim prompt--response corpus and immutable provider model snapshots are not available; no reconstructed dialogue is presented as a historical transcript.
+
+One auditable decision is the treatment of Li$_2$AlO$_2$B$_2$--S2. The coarse-grid phonon/EPC output suggested a large pairing scale. A direct M-point test then found $-257.80$ cm$^{-1}$, and an independent PBEsol A-point calculation found $-31.32$ cm$^{-1}$. The candidate was retained as an unstable comparison rather than assigned a viable $T_c$. This describes an evidence-based decision from the archived numerical record, not an attribution of private reasoning to a particular LLM. A prospective comparison of rule-based, unconstrained-LLM and mechanism-constrained generators would require fixed budgets, unseen composition/prototype holdouts and the same acceptance tests; it has not been performed here.
+
+\section*{Supplementary Note S2: Numerical distinctions and corrected interpretation}
+Three different widths occur in this revision: the SCF Fermi--Dirac occupation width (0.005 Ry), the EPC double-delta broadening (six values from 0.005 to 0.030 Ry), and the plotted projected-DOS Gaussian width (0.12 eV). The ordered/mixed comparison separately uses a Fermi--Dirac derivative width of 0.015 Ry for both structures. Quantities computed with these different kernels must not be silently interchanged.
+
+The B $p_x+p_y$ projection fractions in Table S1 are 55.9\% (LiMg), 66.4\% (Li$_2$) and 38.8\% (MgB$_2$) of the respective total DOS at $E_F$. They are basis- and broadening-dependent orbital weights. The legacy 83.9\% selected-band fraction is a different quantity. Neither is a superconducting gap weight. Finite-deformation eigenvalue shifts are not orbital PDOS.
+
+The direct-star PBE coupling 0.8021 and the native 500-bin tetrahedron integral 0.7644 differ by 4.7\%. Using 300 bins in the earlier postprocessing gave about 0.7766, exposing frequency-bin sensitivity as well as interpolation sensitivity. The published curve retains its native normalization. The independent PBEsol planar-grid spectrum gives 0.7055, compared with its direct sum 0.7642. Neither a particular broadening choice nor agreement between two related grids establishes full numerical convergence. Figure S7 displays the larger electronic-broadening sensitivity explicitly.
+
+For a mode with printed displacement vector $\mathbf u_{a,q\nu}$, the illustrative atomic participation is
+\begin{equation}
+p_{a,q\nu}=\frac{|\mathbf u_{a,q\nu}|^2}{\sum_b|\mathbf u_{b,q\nu}|^2},\qquad
+L_a(W)=\sum_{q\nu\in W}w_q\lambda_{q\nu}p_{a,q\nu}.
+\end{equation}
+This is the displacement normalization of the archived QE mode output; it is not an independent decomposition of electronic matrix elements and should not be replaced by a different mass weighting without relabeling the quantity. Figure S9 shows that approximately 91.4\% of the Li-weighted value lies in 400--600 cm$^{-1}$. The true partial isotope exponent is $\alpha_i=-\partial\ln T_c/\partial\ln M_i$. That derivative has not been calculated here. Artificially stiffening selected modes is a sensitivity scenario, not an anharmonic or isotope calculation; the earlier precise isotope-shift claim is not retained as a prediction.
+
+The two-band exercise obeys nonnegativity, reciprocity and a fixed DOS-weighted row sum. Clipping a negative diagonal term while retaining the other matrix elements violates that sum and can spuriously inflate the effective coupling. Figure S10 avoids this operation. Its parameter $t$ describes pairing-matrix redistribution, not impurity scattering; a decreasing anisotropy parameter $r$ is an assumed scenario, not a computed response to a polar field. No Coulomb pseudopotential matrix or anisotropic Eliashberg equation is solved.
+
+\section*{Supplementary Note S3: Completion status and reproducibility}
+The Li$_3$BO$_3$ static result has a maximum force of approximately 0.0124 eV \AA$^{-1}$ and pressure $-0.47$ kbar. The exchanged Li/Mg cell has maximum force 0.01099 eV \AA$^{-1}$ and pressure $-0.06$ kbar. These endpoint force checks do not make the incomplete mixed-cell phonon job complete. That job stopped at its configured wall-time limit before all 42 perturbations were available. Its unfinished dynamical matrix is excluded from spectra and stability claims.
+
+The exported energy pool contains 38 entries, with 27 compatible with the Li--Mg--Al--O--B composition space. Table S5 and the machine-readable candidate energies allow independent linear programming. Missing competitors remain a physical limitation even when the existing numerical entries can be reproduced. The separate pressure-series values use their own internally matched references.
+
+Reproduction uses Python with NumPy, SciPy, ASE, spglib, Matplotlib and scikit-image; QE 7.5 is required only for rebuilding phonon interpolation from dynamical matrices. The commands \nolinkurl{scripts/reproduce_electronic_v11.py}, \nolinkurl{scripts/reproduce_pairing_v11.py}, \nolinkurl{scripts/reproduce_hull_v11.py}, \nolinkurl{scripts/generate_tables_v11.py} and \nolinkurl{scripts/generate_figures_v11.py} regenerate the analyses and presentation. The spectrum script accepts \texttt{QE\_BIN} or binaries on \texttt{PATH}. Figures use vector PDF/SVG, editable text, a color-vision-accessible palette and redundant line styles where appropriate. Raster previews are 450 dpi. All numerical plots derive from calculation data; none are image-model renderings.
+\clearpage
+\input{tables_v11/S1_electronic.tex}
+\input{tables_v11/S2_structure.tex}
+\clearpage
+\input{tables_v11/S3_mu.tex}
+\input{tables_v11/S4_gamma.tex}
+\clearpage
+\input{tables_v11/S5_hull.tex}
+\clearpage
+\input{tables_v11/S6_disorder.tex}
+\input{tables_v11/S7_models.tex}
+\clearpage
+\input{tables_v11/S8_direct.tex}
+\clearpage
+\begin{figure}[!ht]\centering
+\includegraphics[width=\linewidth]{figures_v11/FigS1_controls.pdf}
+\caption{Al/Ga substitution controls and S2 relaxation energies. \textbf{a}, Archived PBE DOS values for relaxed Al/Ga counterparts using their original matched protocol. They must not be numerically mixed with the new 0.12 eV projected-DOS curves. \textbf{b}, S2 energy change from the corresponding O1 prototype. The LiMg and Li$_2$ DOS responses have opposite signs, preventing a universal spacer-enhancement claim.}
+\end{figure}
+\begin{figure}[!ht]\centering
+\includegraphics[width=\linewidth]{figures_v11/FigS2_compute_audit.pdf}
+\caption{Historical calculation workload by research stage. \textbf{a}, Archived QE run counts. \textbf{b}, Sum of job wall-hours. These data describe Phase II of the frozen ledger, exclude the present revision and do not measure isolated LLM capability. Partial or unsuccessful runs remain part of the workload accounting.}
+\end{figure}
+\clearpage
+\begin{figure}[!ht]\centering
+\includegraphics[width=\linewidth]{figures_v11/FigS3_mgb2_electronic.pdf}
+\caption{MgB$_2$ electronic benchmark. \textbf{a}, PBE-SSSP bands on the full hexagonal path, aligned to the $24\times24\times16$ SCF Fermi energy. \textbf{b}, Total and actual atomic-orbital projected DOS, both spins, Gaussian width 0.12 eV. The same projection convention is used for the LiMg candidate; energy axes and colors match main Fig. 3.}
+\end{figure}
+\begin{figure}[!ht]\centering
+\includegraphics[width=\linewidth]{figures_v11/FigS4_mgb2_phonon.pdf}
+\caption{MgB$_2$ phonon/EPC benchmark. \textbf{a}, Dispersion from PBE $4\times4\times2$ dynamical matrices with crystal ASR. \textbf{b}, Total and elemental phonon DOS. \textbf{c}, Native $\alpha^2F$ and cumulative $\lambda$, with separate lower/upper horizontal scales. The tetrahedron mesh is $24\times24\times12$ with 500 bins and electronic broadening 0.015 Ry. The native integral is 0.6543, compared with the direct mode sum 0.6600.}
+\end{figure}
+\clearpage
+\begin{figure}[!ht]\centering
+\includegraphics[width=\linewidth]{figures_v11/FigS5_li2_electronic.pdf}
+\caption{Electronic structure of the unstable Li$_2$AlO$_2$B$_2$--S2 comparison. \textbf{a}, Full-path bands relative to its $18\times18\times6$ SCF Fermi energy. \textbf{b}, Actual orbital projections with 0.12 eV Gaussian width, both spins. Metallic electronic structure alone does not establish structural stability or a viable superconducting transition.}
+\end{figure}
+\begin{figure}[!ht]\centering
+\includegraphics[width=\linewidth]{figures_v11/FigS6_li2_phonon.pdf}
+\caption{Coarse-grid phonon/EPC diagnostic for Li$_2$AlO$_2$B$_2$--S2. \textbf{a}, Dispersion interpolated from a planar PBE $3\times3\times1$ grid; the separate direct M-point result $-257.8$ cm$^{-1}$ is marked explicitly. The interpolation misses the size of this instability. \textbf{b,c}, Phonon DOS, positive-frequency spectral diagnostic and cumulative coupling. Because the structure is unstable and the grid lacks $q_z$ sampling, this spectrum is not a validated equilibrium pairing spectrum; its large integral must not be promoted to a physical $T_c$ prediction.}
+\end{figure}
+\clearpage
+\begin{figure}[!ht]\centering
+\includegraphics[width=\linewidth]{figures_v11/FigS7_broadening.pdf}
+\caption{Electronic-broadening sensitivity. \textbf{a}, Direct-star electron--phonon coupling. \textbf{b}, Allen--Dynes $T_c$ at $\mu^*=0.10$, using the corresponding computed frequency moments. The vertical line identifies the reporting convention $\sigma=0.015$ Ry, not a demonstrated convergence threshold. Strong changes across the scan remain an uncertainty requiring denser joint $k/q$ tests.}
+\end{figure}
+\begin{figure}[!ht]\centering
+\includegraphics[width=\linewidth]{figures_v11/FigS8_independent_phonon.pdf}
+\caption{Independent PBEsol-ONCVPSP phonon/EPC calculation for LiMgAlO$_2$B$_2$--S2. \textbf{a}, Interpolation from a $3\times3\times1$ grid. \textbf{b}, Phonon DOS. \textbf{c}, Native Eliashberg spectrum and cumulative coupling at electronic broadening 0.015 Ry. The $24\times24\times12$ interpolation mesh does not create additional first-principles $q_z$ information. The direct A-point result in Table S8 provides a separate check. Native $\lambda_{\rm int}=0.7055$ differs from direct $\lambda=0.7642$.}
+\end{figure}
+\clearpage
+\begin{figure}[!ht]\centering
+\includegraphics[width=\linewidth]{figures_v11/FigS9_mode_participation.pdf}
+\caption{Displacement-participation-weighted modal coupling on the PBE $3\times3\times2$ grid. \textbf{a}, Frequency-window contributions, partitioned by printed mode displacement norms. \textbf{b}, Li-weighted contributions. The approximately 91.4\% fraction in 400--600 cm$^{-1}$ identifies coupled motions; it is not an elemental electron--phonon matrix-element decomposition or a calculated partial isotope exponent. Translational $\Gamma$ modes are excluded.}
+\end{figure}
+\begin{figure}[!ht]\centering
+\includegraphics[width=\linewidth]{figures_v11/FigS10_two_band_sensitivity.pdf}
+\caption{Constrained phenomenological two-band sensitivity. \textbf{a}, Variation with normalized interband pairing fraction $t$ at fixed row anisotropy $r$ and $\mu^*=0.12$. \textbf{b}, Variation with $r$ at $t=0.5$ for selected scalar Coulomb parameters. The assumed sheet fraction is $f=0.8389$, distinct from the measured orbital projections. The matrix preserves total coupling and detailed balance. Substitution of its largest eigenvalue into Allen--Dynes is not an Eliashberg solution or an impurity-scattering calculation.}
+\end{figure}
+\clearpage
+\begin{figure}[!ht]\centering
+\includegraphics[width=\linewidth]{figures_v11/FigS11_fingerprints.pdf}
+\caption{Structural discrimination against an MgB$_2$ reference. \textbf{a}, Archived simulated powder XRD peak sticks with Cu K$\alpha$ radiation; each displayed phase is separately normalized and vertically offset. Only the selected archived peaks are shown. The candidate (001) reflection is near $10.36^\circ$. \textbf{b}, Symmetry-allowed $\Gamma$ optical-mode frequency markers from the original $12\times12\times4$ PBE calculation. Marker heights do not represent Raman or IR intensities. Screening, orientation, strain and impurities can affect experimental observability; no direct inference of superconductivity follows from these structural signatures.}
+\end{figure}
+\end{document}

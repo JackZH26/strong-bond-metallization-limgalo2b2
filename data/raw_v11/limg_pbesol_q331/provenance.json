@@ -1,0 +1,110 @@
+{
+  "source_run": "t387-pbesol-LiMgAlO2B2_S2_ph_q331",
+  "prefix": "LiMgAlO2B2_S2",
+  "files": [
+    {
+      "file": "LiMgAlO2B2_S2.dyn0",
+      "sha256": "a2de5f781cae62ce1dee5d73a55689cedb8d0b85f5a18e963c40fa27bce87286"
+    },
+    {
+      "file": "LiMgAlO2B2_S2.dyn1",
+      "sha256": "f5e86835e364a4c391ae95634f7ac6b37ff780e096d886f6e65b95dbd09c0559"
+    },
+    {
+      "file": "LiMgAlO2B2_S2.dyn3",
+      "sha256": "cbd28822730cbbb395fd35b6f042a5948a976256534f1fd2b0cdccb21eb27f4f"
+    },
+    {
+      "file": "LiMgAlO2B2_S2.dyn2",
+      "sha256": "82e338a53834998b4d118c675c0123092b0c7e4df1a83c9aabf32e7ca90d54bc"
+    },
+    {
+      "file": "LiMgAlO2B2_S2.asr_crystal.out",
+      "sha256": "8018ce86a23cd4ed17f815667a4ff8b625e87b86fe1cc5ec16cba535224b545d"
+    },
+    {
+      "file": "elph_dir/elph.inp_lambda.2",
+      "sha256": "eec3d4da3057a1dd0c661c7ae97142c2b9b0a17761a81d97e899343a91325f10"
+    },
+    {
+      "file": "elph_dir/elph.inp_lambda.3",
+      "sha256": "43ad4415e6d7e07b3f519db909981c59729cb4c1e079b7282f6c6a1273c1854f"
+    },
+    {
+      "file": "elph_dir/elph.inp_lambda.1",
+      "sha256": "097b39ea0bafafe01a8083605ba1a898100a9daa22737dcfb125cf8267460e39"
+    },
+    {
+      "file": "elph_dir/a2Fq2r.51.3",
+      "sha256": "74f2ff5e183d5989688592b297e2619e1e19f9d4a61a88d15a85384c4696ac60"
+    },
+    {
+      "file": "elph_dir/a2Fq2r.55.2",
+      "sha256": "7f65ef204cc16f90faf086c8ff89e93912f4a1cf0e24920dcdcda7783bb842c1"
+    },
+    {
+      "file": "elph_dir/a2Fq2r.51.2",
+      "sha256": "5c2d92e0b0f3e2384f2b31b20ef50b3445ff4fdd90a73cba2af65cbb886c3597"
+    },
+    {
+      "file": "elph_dir/a2Fq2r.53.1",
+      "sha256": "a741b60a27aa614ec3c95c1d651978faf170917831d4f98236f3106af326f6b2"
+    },
+    {
+      "file": "elph_dir/a2Fq2r.55.3",
+      "sha256": "34ff850fd8b8a6fd53f571147acfaed8e5e04549cdf4c264afc187b9b1741260"
+    },
+    {
+      "file": "elph_dir/a2Fq2r.54.1",
+      "sha256": "996128ce238e03134e923769b843ef13f33b0b773665b2e142c017782f8cba26"
+    },
+    {
+      "file": "elph_dir/a2Fq2r.56.2",
+      "sha256": "4b3ed09f90f8c1effe11ef2c5c11c539b172b47dc513c1c3a2771b836c33f3aa"
+    },
+    {
+      "file": "elph_dir/a2Fq2r.52.3",
+      "sha256": "800e2d7d5254210ff354e83889c3256208528b546f524d66700e4bac4ac99a6c"
+    },
+    {
+      "file": "elph_dir/a2Fq2r.56.3",
+      "sha256": "253123227d22f4f6145db96d7f8db2c47e67ece770be5c385f115938fa30a1cb"
+    },
+    {
+      "file": "elph_dir/a2Fq2r.52.2",
+      "sha256": "6607c4c00f4c12c890eb95a0523d652562912ea95dfef3d1da821bb4ca4a5c8d"
+    },
+    {
+      "file": "elph_dir/a2Fq2r.55.1",
+      "sha256": "ff5cd936ac03d6765b1543cc6890163a45af5aff3f6019e6953b7075831cf560"
+    },
+    {
+      "file": "elph_dir/a2Fq2r.53.3",
+      "sha256": "4c86db2307ec0be9c655a299218c33df32979ce8c7f69f3da348077a9657fa93"
+    },
+    {
+      "file": "elph_dir/a2Fq2r.51.1",
+      "sha256": "770d31569d987adfec7125c512c1951117a5aade519670f4fcca93b12836290d"
+    },
+    {
+      "file": "elph_dir/a2Fq2r.53.2",
+      "sha256": "cb9fb1b558664c5b1f9fc9ad6dd0643a8e432b6b25d9f2da312e03f93c21db6e"
+    },
+    {
+      "file": "elph_dir/a2Fq2r.54.2",
+      "sha256": "118b82f61849bb8c10e3b7403f05d952d9510a8a69c8c8b47b4973de79c75b73"
+    },
+    {
+      "file": "elph_dir/a2Fq2r.56.1",
+      "sha256": "a82e181f25a723cc0577b0ee273f0795730bc7dba48878ca002e6938c85e1f19"
+    },
+    {
+      "file": "elph_dir/a2Fq2r.52.1",
+      "sha256": "0a861f72e1b90035924b9f38dd17ffab4b2b8cbd74e01c07f7fc78565d574d60"
+    },
+    {
+      "file": "elph_dir/a2Fq2r.54.3",
+      "sha256": "c4ac7775237321425183b98fd266d92ca040ad39aba9feb20e99307fecb62c5d"
+    }
+  ]
+}

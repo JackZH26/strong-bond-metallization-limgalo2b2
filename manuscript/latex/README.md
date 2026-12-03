@@ -1,3 +1,5 @@
+> Current revision: see [v1.1 sources and build instructions](README_v11.md). The following describes the preserved v1.0 package, whose scientific interpretation is partly superseded.
+
 # Scientific Reports LaTeX Submission Package (v1.0)
 
 This directory contains the complete, submission-ready LaTeX source tree and vector PDF figures formatted to ***Scientific Reports*** (Nature Portfolio) submission guidelines using the official Overleaf class (`wlscirep.cls`, single-column, Times/Helvetica typography, `naturemag-doi.bst` numbered superscript citations).

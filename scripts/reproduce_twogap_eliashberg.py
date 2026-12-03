@@ -1,5 +1,9 @@
 #!/usr/bin/env python3
-"""Zero-dependency reproduction of the Allen-Dynes strong-coupling Tc and
+"""LEGACY v1.0 reproduction only. The clipped matrix can violate the fixed-coupling
+sum rule. Use reproduce_pairing_v11.py for constrained sensitivity analyses.
+This archived approximation is not an Eliashberg equation solver.
+
+Zero-dependency reproduction of the Allen-Dynes strong-coupling Tc and
 MgB2-calibrated 2x2 Suhl-Matthias-Walker / linearized two-gap Eliashberg
 sensitivity matrix directly from frozen JSON data.
 

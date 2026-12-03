@@ -1,0 +1,270 @@
+{
+  "Fig1_workflow": {
+    "sources": [
+      {
+        "file": "data/compute_ledger_summary.json",
+        "sha256": "69ef4c720830d2a9e77fd1d937d2ef9148d3ab194461d49757e25111f2047298"
+      }
+    ],
+    "width_mm": 180,
+    "formats": [
+      "PDF",
+      "SVG",
+      "PNG 450 dpi"
+    ]
+  },
+  "Fig2_structure": {
+    "sources": [
+      {
+        "file": "structures/LiMgAlO2B2_S2_P3m1_PBE_SSSP.cif",
+        "sha256": "846a867f7e412b81b555c355944176c264ff916f15687b45a5c364a5aeb36bc3"
+      }
+    ],
+    "width_mm": 180,
+    "formats": [
+      "PDF",
+      "SVG",
+      "PNG 450 dpi"
+    ]
+  },
+  "Fig3_electronic": {
+    "sources": [
+      {
+        "file": "data/electronic_spectra_v11.json",
+        "sha256": "4ca7c43b04a3a8e1502ff3a446c90d6f3f6ed9a36899c47b316f487950863088"
+      }
+    ],
+    "width_mm": 180,
+    "formats": [
+      "PDF",
+      "SVG",
+      "PNG 450 dpi"
+    ]
+  },
+  "FigS3_mgb2_electronic": {
+    "sources": [
+      {
+        "file": "data/electronic_spectra_v11.json",
+        "sha256": "4ca7c43b04a3a8e1502ff3a446c90d6f3f6ed9a36899c47b316f487950863088"
+      }
+    ],
+    "width_mm": 180,
+    "formats": [
+      "PDF",
+      "SVG",
+      "PNG 450 dpi"
+    ]
+  },
+  "FigS5_li2_electronic": {
+    "sources": [
+      {
+        "file": "data/electronic_spectra_v11.json",
+        "sha256": "4ca7c43b04a3a8e1502ff3a446c90d6f3f6ed9a36899c47b316f487950863088"
+      }
+    ],
+    "width_mm": 180,
+    "formats": [
+      "PDF",
+      "SVG",
+      "PNG 450 dpi"
+    ]
+  },
+  "Fig4_fermi_surfaces": {
+    "sources": [
+      {
+        "file": "data/LiMgAlO2B2_S2_full_kmesh_v11.npz",
+        "sha256": "83e8a4a46f718e1517d68a156b8ae9112e594c7b8b2852c443df024a6f8e1fa6"
+      },
+      {
+        "file": "data/ref_MgB2_full_kmesh_v11.npz",
+        "sha256": "e6f053dd90698233bcfcdd86e1eb920aa7f6a2cb50060e45506f0660087c2cd7"
+      }
+    ],
+    "width_mm": 180,
+    "formats": [
+      "PDF",
+      "SVG",
+      "PNG 450 dpi"
+    ]
+  },
+  "Fig5_phonon_epc": {
+    "sources": [
+      {
+        "file": "data/phonon_spectra_v11.json",
+        "sha256": "ffd7a507a57c3e71e45305eca5ad5949c40eae7f53841779fd6d5c744789f1ca"
+      }
+    ],
+    "width_mm": 180,
+    "formats": [
+      "PDF",
+      "SVG",
+      "PNG 450 dpi"
+    ]
+  },
+  "FigS4_mgb2_phonon": {
+    "sources": [
+      {
+        "file": "data/phonon_spectra_v11.json",
+        "sha256": "ffd7a507a57c3e71e45305eca5ad5949c40eae7f53841779fd6d5c744789f1ca"
+      }
+    ],
+    "width_mm": 180,
+    "formats": [
+      "PDF",
+      "SVG",
+      "PNG 450 dpi"
+    ]
+  },
+  "FigS6_li2_phonon": {
+    "sources": [
+      {
+        "file": "data/phonon_spectra_v11.json",
+        "sha256": "ffd7a507a57c3e71e45305eca5ad5949c40eae7f53841779fd6d5c744789f1ca"
+      }
+    ],
+    "width_mm": 180,
+    "formats": [
+      "PDF",
+      "SVG",
+      "PNG 450 dpi"
+    ]
+  },
+  "FigS8_independent_phonon": {
+    "sources": [
+      {
+        "file": "data/phonon_spectra_v11.json",
+        "sha256": "ffd7a507a57c3e71e45305eca5ad5949c40eae7f53841779fd6d5c744789f1ca"
+      }
+    ],
+    "width_mm": 180,
+    "formats": [
+      "PDF",
+      "SVG",
+      "PNG 450 dpi"
+    ]
+  },
+  "Fig6_pairing": {
+    "sources": [
+      {
+        "file": "data/pairing_v11.json",
+        "sha256": "9e4a47493a3190b42f357c747c4631d5bd078d65aa1cfa1d53f6280e216c140f"
+      }
+    ],
+    "width_mm": 180,
+    "formats": [
+      "PDF",
+      "SVG",
+      "PNG 450 dpi"
+    ]
+  },
+  "Fig7_stability": {
+    "sources": [
+      {
+        "file": "data/hull_reference_v11.json",
+        "sha256": "2b0237b1ae5514b916e411bd7796a1bc9f2d174d05791cc522275f1e5ef6da19"
+      },
+      {
+        "file": "data/hull38_pressure_defects_epitaxy.json",
+        "sha256": "2fbeab891f3a4d3bcc1f178ed30d27d60e13de2a5b00990350c1b3b77e6f1cb8"
+      }
+    ],
+    "width_mm": 180,
+    "formats": [
+      "PDF",
+      "SVG",
+      "PNG 450 dpi"
+    ]
+  },
+  "FigS11_fingerprints": {
+    "sources": [
+      {
+        "file": "data/xrd_fingerprints_limgalo2b2_li2alo2b2.json",
+        "sha256": "faa2f1088fbea5556af85c91bb574f1792561d79db1de824bb64cd0daf5fa497"
+      },
+      {
+        "file": "data/raman_ir_fingerprints_limgalo2b2.json",
+        "sha256": "ecb387374d47171abcd74ca4ca3e2b4713a7c8e580840be310d68e73e8496f90"
+      }
+    ],
+    "width_mm": 180,
+    "formats": [
+      "PDF",
+      "SVG",
+      "PNG 450 dpi"
+    ]
+  },
+  "FigS1_controls": {
+    "sources": [
+      {
+        "file": "data/p3m1_s2_gamma_and_al_ga_controls.json",
+        "sha256": "6b99bd282e6b1f7951cd8e860e856d8724d2cc4de5830c3976e473e5ef2f3c66"
+      }
+    ],
+    "width_mm": 180,
+    "formats": [
+      "PDF",
+      "SVG",
+      "PNG 450 dpi"
+    ]
+  },
+  "FigS2_compute_audit": {
+    "sources": [
+      {
+        "file": "data/compute_ledger_summary.json",
+        "sha256": "69ef4c720830d2a9e77fd1d937d2ef9148d3ab194461d49757e25111f2047298"
+      }
+    ],
+    "width_mm": 180,
+    "formats": [
+      "PDF",
+      "SVG",
+      "PNG 450 dpi"
+    ]
+  },
+  "FigS7_broadening": {
+    "sources": [
+      {
+        "file": "data/pairing_v11.json",
+        "sha256": "9e4a47493a3190b42f357c747c4631d5bd078d65aa1cfa1d53f6280e216c140f"
+      }
+    ],
+    "width_mm": 180,
+    "formats": [
+      "PDF",
+      "SVG",
+      "PNG 450 dpi"
+    ]
+  },
+  "FigS9_mode_participation": {
+    "sources": [
+      {
+        "file": "data/pairing_v11.json",
+        "sha256": "9e4a47493a3190b42f357c747c4631d5bd078d65aa1cfa1d53f6280e216c140f"
+      },
+      {
+        "file": "data/phonon_spectra_v11.json",
+        "sha256": "ffd7a507a57c3e71e45305eca5ad5949c40eae7f53841779fd6d5c744789f1ca"
+      }
+    ],
+    "width_mm": 180,
+    "formats": [
+      "PDF",
+      "SVG",
+      "PNG 450 dpi"
+    ]
+  },
+  "FigS10_two_band_sensitivity": {
+    "sources": [
+      {
+        "file": "data/pairing_v11.json",
+        "sha256": "9e4a47493a3190b42f357c747c4631d5bd078d65aa1cfa1d53f6280e216c140f"
+      }
+    ],
+    "width_mm": 180,
+    "formats": [
+      "PDF",
+      "SVG",
+      "PNG 450 dpi"
+    ]
+  }
+}

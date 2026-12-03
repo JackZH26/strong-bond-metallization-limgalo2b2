@@ -1,0 +1,65 @@
+
+     Program MATDYN v.7.5 starts on  3Dec2026 at 17:31:59 
+
+     This program is part of the open-source Quantum ESPRESSO suite
+     for quantum simulation of materials; please cite
+         "P. Giannozzi et al., J. Phys.:Condens. Matter 21 395502 (2009);
+         "P. Giannozzi et al., J. Phys.:Condens. Matter 29 465901 (2017);
+         "P. Giannozzi et al., J. Chem. Phys. 152 154105 (2020);
+          URL http://www.quantum-espresso.org", 
+     in publications or presentations arising from this work. More details at
+     http://www.quantum-espresso.org/quote
+
+     Parallel version (MPI & OpenMP), running on      14 processor cores
+     Number of MPI processes:                 1
+     Threads/MPI process:                    14
+
+     MPI processes distributed on     1 nodes
+     0 MiB available memory on the printing compute node when the environment starts
+
+ mass for atomic type   1 not given; uses mass from file force.fc                                                                                                                                                                                                                                                        
+ mass for atomic type   2 not given; uses mass from file force.fc                                                                                                                                                                                                                                                        
+ mass for atomic type   3 not given; uses mass from file force.fc                                                                                                                                                                                                                                                        
+ mass for atomic type   4 not given; uses mass from file force.fc                                                                                                                                                                                                                                                        
+ mass for atomic type   5 not given; uses mass from file force.fc                                                                                                                                                                                                                                                        
+ Norm of the difference between old and new effective charges:    0.00000000000000000000
+
+ Norm of the difference between old and new force-constants:   0.00298498867668229098
+
+     Message from routine matdyn:
+     Z* not found in file force.fc, TO-LO splitting at q=0 will be absent!
+ Norm of the difference between old and new effective charges:    0.00000000000000000000
+
+ Norm of the difference between old and new force-constants:   0.00018457145784831584
+
+ Norm of the difference between old and new effective charges:    0.00000000000000000000
+
+ Norm of the difference between old and new force-constants:   0.00009894875880593560
+
+ Norm of the difference between old and new effective charges:    0.00000000000000000000
+
+ Norm of the difference between old and new force-constants:   0.00025924241625417135
+
+ Norm of the difference between old and new effective charges:    0.00000000000000000000
+
+ Norm of the difference between old and new force-constants:   0.00033349320578735257
+
+ Norm of the difference between old and new effective charges:    0.00000000000000000000
+
+ Norm of the difference between old and new force-constants:   0.00033763510284758351
+
+ Norm of the difference between old and new effective charges:    0.00000000000000000000
+
+ Norm of the difference between old and new force-constants:   0.00031515819137453130
+
+
+     MATDYN       :   1m20.30s CPU   1m20.78s WALL
+
+
+   This run was terminated on:  17:33:20   3Dec2026            
+
+=------------------------------------------------------------------------------=
+   JOB DONE.
+=------------------------------------------------------------------------------=
+
+Note: The following floating-point exceptions are signalling: IEEE_OVERFLOW_FLAG

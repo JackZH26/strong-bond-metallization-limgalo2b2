@@ -1,0 +1,3 @@
+&input
+ flfrc='force.fc', flfrq='dos.freq', fldos='phonon.dos', asr='crystal', dos=.true., nk1=24,nk2=24,nk3=12,ndos=500,la2F=.true.,el_ph_nsigma=6
+/

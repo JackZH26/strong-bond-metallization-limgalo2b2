@@ -1,0 +1,15 @@
+LiMgAlO2B2_S2 P3m1-S2 Gamma Phonon & EPC
+&INPUTPH
+ prefix='t386_s2_LiMgAlO2B2_S2_cold',
+ outdir='./scratch',
+ fildyn='LiMgAlO2B2_S2.dynG',
+ fildvscf='dvscf',
+ trans=.true.,
+ electron_phonon='simple',
+ el_ph_sigma=0.005d0,
+ el_ph_nsigma=5,
+ tr2_ph=1.0d-12,
+ alpha_mix(1)=0.5d0,
+ max_seconds=1680,
+/
+0.0 0.0 0.0

@@ -1,0 +1,657 @@
+{
+  "pool": [
+    {
+      "tag": "Al2O3_corundum",
+      "composition": {
+        "Al": 4,
+        "O": 6
+      },
+      "F_cell_Ha": -204.6706779281989,
+      "nat": 10,
+      "E_Ha_per_atom": -20.46706779281989
+    },
+    {
+      "tag": "AlN_wurtzite",
+      "composition": {
+        "Al": 2,
+        "N": 2
+      },
+      "F_cell_Ha": -59.89746499194586,
+      "nat": 4,
+      "E_Ha_per_atom": -14.974366247986465
+    },
+    {
+      "tag": "Al4C3",
+      "composition": {
+        "Al": 4,
+        "C": 3
+      },
+      "F_cell_Ha": -106.6939588993065,
+      "nat": 7,
+      "E_Ha_per_atom": -15.241994128472356
+    },
+    {
+      "tag": "Al4O4C",
+      "composition": {
+        "Al": 8,
+        "O": 8,
+        "C": 2
+      },
+      "F_cell_Ha": -344.0428846907057,
+      "nat": 18,
+      "E_Ha_per_atom": -19.113493593928094
+    },
+    {
+      "tag": "Al_fcc",
+      "composition": {
+        "Al": 1
+      },
+      "F_cell_Ha": -19.7516772323428,
+      "nat": 1,
+      "E_Ha_per_atom": -19.7516772323428
+    },
+    {
+      "tag": "ref_AlB2_cold",
+      "composition": {
+        "B": 2,
+        "Al": 1
+      },
+      "F_cell_Ha": -26.14985798728396,
+      "nat": 3,
+      "E_Ha_per_atom": -8.716619329094653
+    },
+    {
+      "tag": "ref_Li2AlBO4_cold",
+      "composition": {
+        "Li": 2,
+        "Al": 1,
+        "B": 1,
+        "O": 4
+      },
+      "F_cell_Ha": -121.2066720203751,
+      "nat": 8,
+      "E_Ha_per_atom": -15.150834002546887
+    },
+    {
+      "tag": "ref_Li2O_cold",
+      "composition": {
+        "O": 1,
+        "Li": 2
+      },
+      "F_cell_Ha": -35.43693802044296,
+      "nat": 3,
+      "E_Ha_per_atom": -11.812312673480987
+    },
+    {
+      "tag": "ref_LiAlO2_a_cold",
+      "composition": {
+        "Al": 1,
+        "Li": 1,
+        "O": 2
+      },
+      "F_cell_Ha": -68.90805919054205,
+      "nat": 4,
+      "E_Ha_per_atom": -17.227014797635512
+    },
+    {
+      "tag": "ref_LiB_cold",
+      "composition": {
+        "Li": 2,
+        "B": 2
+      },
+      "F_cell_Ha": -20.89192267265527,
+      "nat": 4,
+      "E_Ha_per_atom": -5.222980668163817
+    },
+    {
+      "tag": "ref_Li_cold",
+      "composition": {
+        "Li": 3
+      },
+      "F_cell_Ha": -21.70881096494645,
+      "nat": 3,
+      "E_Ha_per_atom": -7.236270321648817
+    },
+    {
+      "tag": "ref_MgB2_cold",
+      "composition": {
+        "Mg": 1,
+        "B": 2
+      },
+      "F_cell_Ha": -23.21724066735156,
+      "nat": 3,
+      "E_Ha_per_atom": -7.739080222450521
+    },
+    {
+      "tag": "ref_MgO_cold",
+      "composition": {
+        "Mg": 1,
+        "O": 1
+      },
+      "F_cell_Ha": -37.76883097370126,
+      "nat": 2,
+      "E_Ha_per_atom": -18.88441548685063
+    },
+    {
+      "tag": "ref_Ti2AlN_cold",
+      "composition": {
+        "Ti": 4,
+        "Al": 2,
+        "N": 2
+      },
+      "F_cell_Ha": -298.5439077029729,
+      "nat": 8,
+      "E_Ha_per_atom": -37.31798846287161
+    },
+    {
+      "tag": "ref_Ti3AlO_cold",
+      "composition": {
+        "Al": 2,
+        "O": 2,
+        "Ti": 6
+      },
+      "F_cell_Ha": -439.2497238932108,
+      "nat": 10,
+      "E_Ha_per_atom": -43.92497238932108
+    },
+    {
+      "tag": "ref_TiO_cold",
+      "composition": {
+        "Ti": 3,
+        "O": 3
+      },
+      "F_cell_Ha": -241.7266144809979,
+      "nat": 6,
+      "E_Ha_per_atom": -40.28776908016632
+    },
+    {
+      "tag": "ref_Ti_cold",
+      "composition": {
+        "Ti": 3
+      },
+      "F_cell_Ha": -178.8772287258265,
+      "nat": 3,
+      "E_Ha_per_atom": -59.625742908608835
+    },
+    {
+      "tag": "ref_alphaB12_cold",
+      "composition": {
+        "B": 12
+      },
+      "F_cell_Ha": -38.36232080938447,
+      "nat": 12,
+      "E_Ha_per_atom": -3.1968600674487058
+    },
+    {
+      "tag": "ref_CaO",
+      "composition": {
+        "Ca": 1,
+        "O": 1
+      },
+      "F_cell_Ha": -58.4412111111822,
+      "nat": 2,
+      "E_Ha_per_atom": -29.2206055555911
+    },
+    {
+      "tag": "ref_C_graphite",
+      "composition": {
+        "C": 4
+      },
+      "F_cell_Ha": -36.88738846972073,
+      "nat": 4,
+      "E_Ha_per_atom": -9.221847117430183
+    },
+    {
+      "tag": "ref_Na2O",
+      "composition": {
+        "Na": 2,
+        "O": 1
+      },
+      "F_cell_Ha": -116.2387639760679,
+      "nat": 3,
+      "E_Ha_per_atom": -38.7462546586893
+    },
+    {
+      "tag": "ref_NaAlO2",
+      "composition": {
+        "Na": 1,
+        "Al": 1,
+        "O": 2
+      },
+      "F_cell_Ha": -109.3145007056045,
+      "nat": 4,
+      "E_Ha_per_atom": -27.328625176401125
+    },
+    {
+      "status": "completed_accepted",
+      "wall_s": 272.3,
+      "press_GPa": 0.0,
+      "kpts": [
+        6,
+        6,
+        5
+      ],
+      "composition": {
+        "Al": 4,
+        "O": 8,
+        "Li": 4
+      },
+      "nat": 16,
+      "vol_ang3": 171.7943,
+      "vol_per_atom_ang3": 10.7371,
+      "F_cell_Ha": -275.64075557,
+      "H_cell_Ha": -275.64075557,
+      "press_kbar_actual": 0.08,
+      "tag": "gamma_LiAlO2_P41212",
+      "E_Ha_per_atom": -17.227547223125
+    },
+    {
+      "status": "completed_accepted",
+      "wall_s": 80.8,
+      "press_GPa": 0.0,
+      "kpts": [
+        5,
+        5,
+        7
+      ],
+      "composition": {
+        "Li": 4,
+        "B": 12
+      },
+      "nat": 16,
+      "vol_ang3": 148.0206,
+      "vol_per_atom_ang3": 9.2513,
+      "F_cell_Ha": -67.44900159,
+      "H_cell_Ha": -67.44900159,
+      "press_kbar_actual": 0.13,
+      "tag": "LiB3_P4mbm",
+      "E_Ha_per_atom": -4.215562599375
+    },
+    {
+      "status": "completed_accepted",
+      "wall_s": 534.4,
+      "press_GPa": 0.0,
+      "kpts": [
+        6,
+        5,
+        5
+      ],
+      "composition": {
+        "Al": 2,
+        "Li": 10,
+        "O": 8
+      },
+      "nat": 20,
+      "vol_ang3": 189.7696,
+      "vol_per_atom_ang3": 9.4885,
+      "F_cell_Ha": -279.58511779,
+      "H_cell_Ha": -279.58511779,
+      "press_kbar_actual": -0.04,
+      "tag": "Li5AlO4_Pmmn",
+      "E_Ha_per_atom": -13.979255889500001
+    },
+    {
+      "status": "completed_accepted",
+      "wall_s": 20.3,
+      "press_GPa": 0.0,
+      "kpts": [
+        7,
+        7,
+        7
+      ],
+      "composition": {
+        "Al": 2,
+        "Li": 2
+      },
+      "nat": 4,
+      "vol_ang3": 64.0768,
+      "vol_per_atom_ang3": 16.0192,
+      "F_cell_Ha": -54.00196014,
+      "H_cell_Ha": -54.00196014,
+      "press_kbar_actual": 0.13,
+      "tag": "LiAl_Fd3m",
+      "E_Ha_per_atom": -13.500490035
+    },
+    {
+      "status": "completed_accepted",
+      "wall_s": 151.3,
+      "press_GPa": 0.0,
+      "kpts": [
+        7,
+        7,
+        6
+      ],
+      "composition": {
+        "Al": 2,
+        "Li": 4
+      },
+      "nat": 6,
+      "vol_ang3": 98.5008,
+      "vol_per_atom_ang3": 16.4168,
+      "F_cell_Ha": -68.48497126,
+      "H_cell_Ha": -68.48497126,
+      "press_kbar_actual": 0.01,
+      "tag": "Li2Al_Cmcm",
+      "E_Ha_per_atom": -11.414161876666666
+    },
+    {
+      "status": "completed_accepted",
+      "wall_s": 55.6,
+      "press_GPa": 0.0,
+      "kpts": [
+        7,
+        7,
+        7
+      ],
+      "composition": {
+        "B": 2,
+        "O": 4,
+        "Li": 2
+      },
+      "nat": 8,
+      "vol_ang3": 58.3588,
+      "vol_per_atom_ang3": 7.2949,
+      "F_cell_Ha": -104.61297163,
+      "H_cell_Ha": -104.61297163,
+      "press_kbar_actual": 0.11,
+      "tag": "LiBO2_I42d",
+      "E_Ha_per_atom": -13.07662145375
+    },
+    {
+      "status": "completed_accepted",
+      "wall_s": 524.3,
+      "press_GPa": 0.0,
+      "kpts": [
+        7,
+        5,
+        5
+      ],
+      "composition": {
+        "B": 4,
+        "O": 8,
+        "Li": 4
+      },
+      "nat": 16,
+      "vol_ang3": 156.4182,
+      "vol_per_atom_ang3": 9.7761,
+      "F_cell_Ha": -209.23205208,
+      "H_cell_Ha": -209.23205208,
+      "press_kbar_actual": 0.12,
+      "tag": "LiBO2_P21c",
+      "E_Ha_per_atom": -13.077003255
+    },
+    {
+      "tag": "Li3BO3_P21c",
+      "composition": {
+        "Li": 12,
+        "B": 4,
+        "O": 12
+      },
+      "nat": 28,
+      "F_cell_Ha": -351.09132161,
+      "max_force_ev_ang": 0.01246,
+      "pressure_kbar": -0.47,
+      "source_run": "t388-v11-Li3BO3_P21c_cold",
+      "source_sha256": "cb95d8e9bdbdad691eb64ed68a11895c290c01bf5823285e240a497519e1d1dd",
+      "scf_job_done": true,
+      "E_Ha_per_atom": -12.538975771785715
+    },
+    {
+      "status": "completed_accepted",
+      "wall_s": 111.0,
+      "press_GPa": 0.0,
+      "kpts": [
+        5,
+        5,
+        5
+      ],
+      "composition": {
+        "Mg": 2,
+        "Al": 4,
+        "O": 8
+      },
+      "nat": 14,
+      "vol_ang3": 136.1863,
+      "vol_per_atom_ang3": 9.7276,
+      "F_cell_Ha": -280.23759853,
+      "H_cell_Ha": -280.23759853,
+      "press_kbar_actual": -0.06,
+      "tag": "MgAl2O4_Fd3m",
+      "E_Ha_per_atom": -20.01697132357143
+    },
+    {
+      "status": "completed_accepted",
+      "wall_s": 579.7,
+      "press_GPa": 0.0,
+      "kpts": [
+        7,
+        6,
+        4
+      ],
+      "composition": {
+        "Mg": 6,
+        "B": 4,
+        "O": 12
+      },
+      "nat": 22,
+      "vol_ang3": 209.5451,
+      "vol_per_atom_ang3": 9.5248,
+      "F_cell_Ha": -364.92494076,
+      "H_cell_Ha": -364.92494076,
+      "press_kbar_actual": 0.01,
+      "tag": "Mg3B2O6_Pnnm",
+      "E_Ha_per_atom": -16.587497307272727
+    },
+    {
+      "status": "completed_accepted",
+      "wall_s": 297.5,
+      "press_GPa": 0.0,
+      "kpts": [
+        4,
+        4,
+        10
+      ],
+      "composition": {
+        "Li": 3,
+        "Mg": 3,
+        "B": 3,
+        "O": 9
+      },
+      "nat": 18,
+      "vol_ang3": 174.421,
+      "vol_per_atom_ang3": 9.6901,
+      "F_cell_Ha": -270.24641433,
+      "H_cell_Ha": -270.24641433,
+      "press_kbar_actual": 0.06,
+      "tag": "LiMgBO3_P6bar",
+      "E_Ha_per_atom": -15.013689685
+    },
+    {
+      "status": "completed_accepted",
+      "wall_s": 171.5,
+      "press_GPa": 0.0,
+      "kpts": [
+        7,
+        6,
+        4
+      ],
+      "composition": {
+        "Mg": 4,
+        "B": 16
+      },
+      "nat": 20,
+      "vol_ang3": 178.4247,
+      "vol_per_atom_ang3": 8.9212,
+      "F_cell_Ha": -118.48803817,
+      "H_cell_Ha": -118.48803817,
+      "press_kbar_actual": -0.0,
+      "tag": "MgB4_Pnma",
+      "E_Ha_per_atom": -5.9244019085
+    },
+    {
+      "status": "completed_accepted",
+      "wall_s": 131.2,
+      "press_GPa": 0.0,
+      "kpts": [
+        7,
+        7,
+        4
+      ],
+      "composition": {
+        "B": 6,
+        "O": 9
+      },
+      "nat": 15,
+      "vol_ang3": 147.3908,
+      "vol_per_atom_ang3": 9.8261,
+      "F_cell_Ha": -207.34674898,
+      "H_cell_Ha": -207.34674898,
+      "press_kbar_actual": -0.42,
+      "tag": "B2O3_P3121",
+      "E_Ha_per_atom": -13.823116598666667
+    },
+    {
+      "status": "completed_accepted",
+      "wall_s": 176.5,
+      "press_GPa": 0.0,
+      "kpts": [
+        6,
+        6,
+        6
+      ],
+      "composition": {
+        "B": 12,
+        "O": 2
+      },
+      "nat": 14,
+      "vol_ang3": 103.0388,
+      "vol_per_atom_ang3": 7.3599,
+      "F_cell_Ha": -80.24774357,
+      "H_cell_Ha": -80.24774357,
+      "press_kbar_actual": -0.02,
+      "tag": "B6O_R3bm",
+      "E_Ha_per_atom": -5.731981683571428
+    },
+    {
+      "status": "completed_accepted",
+      "wall_s": 7.0,
+      "press_GPa": 0.0,
+      "kpts": [
+        9,
+        9,
+        9
+      ],
+      "composition": {
+        "Mg": 1,
+        "Li": 1
+      },
+      "nat": 2,
+      "vol_ang3": 40.4344,
+      "vol_per_atom_ang3": 20.2172,
+      "F_cell_Ha": -24.04897724,
+      "H_cell_Ha": -24.04897724,
+      "press_kbar_actual": 0.26,
+      "tag": "LiMg_Pm3m",
+      "E_Ha_per_atom": -12.02448862
+    },
+    {
+      "status": "completed_accepted",
+      "wall_s": 10.2,
+      "press_GPa": 0.0,
+      "kpts": [
+        12,
+        12,
+        7
+      ],
+      "composition": {
+        "Mg": 2
+      },
+      "nat": 2,
+      "vol_ang3": 45.7397,
+      "vol_per_atom_ang3": 22.8699,
+      "F_cell_Ha": -33.6173555,
+      "H_cell_Ha": -33.6173555,
+      "press_kbar_actual": -0.12,
+      "tag": "Mg_hcp",
+      "E_Ha_per_atom": -16.80867775
+    }
+  ],
+  "candidates": {
+    "LiMgAlO2B2_S2": {
+      "composition": {
+        "Al": 1,
+        "O": 2,
+        "Li": 1,
+        "B": 2,
+        "Mg": 1
+      },
+      "F_cell_Ha": -92.09664699,
+      "nat": 7,
+      "hull": {
+        "E_hull_meV_per_atom": 134.13,
+        "hull_energy_Ha_per_atom": -13.16159301,
+        "decomp_atom_fractions": {
+          "Al_fcc": 0.05714,
+          "ref_MgO_cold": 0.22857,
+          "gamma_LiAlO2_P41212": 0.34286,
+          "LiB3_P4mbm": 0.22857,
+          "MgB4_Pnma": 0.14286
+        }
+      }
+    },
+    "Li2AlO2B2_S2": {
+      "composition": {
+        "Al": 1,
+        "O": 2,
+        "Li": 2,
+        "B": 2
+      },
+      "F_cell_Ha": -82.52037368,
+      "nat": 7,
+      "hull": {
+        "E_hull_meV_per_atom": 177.83,
+        "hull_energy_Ha_per_atom": -11.79515989,
+        "decomp_atom_fractions": {
+          "gamma_LiAlO2_P41212": 0.47619,
+          "LiB3_P4mbm": 0.38095,
+          "Li5AlO4_Pmmn": 0.11905,
+          "LiAl_Fd3m": 0.02381
+        }
+      }
+    },
+    "NaMgAlO2B2_S2": {
+      "composition": {
+        "Al": 1,
+        "O": 2,
+        "Na": 1,
+        "B": 2,
+        "Mg": 1
+      },
+      "F_cell_Ha": -132.49023697,
+      "nat": 7,
+      "hull": {
+        "E_hull_meV_per_atom": 161.34,
+        "hull_energy_Ha_per_atom": -18.93310591,
+        "decomp_atom_fractions": {
+          "ref_MgB2_cold": 0.42857,
+          "ref_NaAlO2": 0.57143
+        }
+      }
+    }
+  },
+  "mix50": {
+    "max_force_ev_ang": 0.01099,
+    "pressure_kbar": -0.06,
+    "energy_difference_meV_atom": -4.356756741685471,
+    "N_EF_per_B2": 0.29465,
+    "dos_kernel": "Fermi-Dirac derivative",
+    "width_eV": 0.204085395,
+    "gamma_phonon_status": "incomplete; excluded from stability claims",
+    "ordered_matched_N_EF_per_B2": 0.3257,
+    "matched_DOS_ratio": 0.9046668713540068,
+    "comparison_scope": "Same 6x12x4 supercell k mesh and 0.015 Ry Fermi-Dirac DOS kernel; ordered and mixed cells separately relaxed."
+  },
+  "n_phases": 38,
+  "scope": "Finite reference pool; no claim of exhaustiveness. Legacy stationary entries inherited; new Li3BO3 SCF force check supplied.",
+  "n_composition_compatible_LiMgAlOB": 27
+}
