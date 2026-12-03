@@ -1,7 +1,7 @@
 # Supplementary Information
 
 **Title:** From Strong-Bond Metallization to $\mathrm{LiMgAlO_2B_2}$: Mechanistic Large Language Model and Lightweight DFT Co-Design of Polar Aluminum-Oxyboride Superconductor Candidates  
-**Target Journal:** *Scientific Reports* (v1.0 Frozen Snapshot, 2026-12-03)  
+**Target Journal:** *Scientific Reports* (v1.0 Frozen Snapshot, 2026-12-03; Zenodo DOI: https://doi.org/10.5281/zenodo.24770794)  
 **Author:** Jian Zhou, Principal Investigator, JZ Institute of Science (https://jzis.org/; jack@jzis.org)
 
 ---

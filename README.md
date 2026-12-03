@@ -2,6 +2,7 @@
 
 **Mechanistic Large Language Model and Lightweight DFT Co-Design of Polar Aluminum-Oxyboride Superconductor Candidates**
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24770794.svg)](https://doi.org/10.5281/zenodo.24770794)
 [![Target Journal: Scientific Reports](https://img.shields.io/badge/Target_Journal-Scientific_Reports-1f4e79.svg)](./manuscript/manuscript_v1_scientific_reports.md)
 [![Institute: JZIS](https://img.shields.io/badge/Institute-JZIS_(jzis.org)-7e6148.svg)](https://jzis.org/)
 [![Data Snapshot: Frozen v1.0.0](https://img.shields.io/badge/Frozen_Snapshot-v1.0.0_(2026--12--03)-00a087.svg)](./SHA256SUMS)
@@ -107,12 +108,12 @@ python3 scripts/generate_figures.py
 
 ---
 
-## Archiving to Zenodo (DOI Minting)
+## Zenodo Permanent Archive
 
-This repository is pre-configured with `.zenodo.json`, `CITATION.cff`, `LICENSE`, and `SHA256SUMS`:
-1. Connect `https://github.com/JackZH26/strong-bond-metallization-limgalo2b2` in [Zenodo GitHub Integration](https://zenodo.org/account/settings/github/).
-2. Publish GitHub Release **`v1.0.0`** from tag `v1.0.0` to automatically mint a permanent Zenodo DOI.
-3. Insert the minted Zenodo DOI into the **Data availability** and **Code availability** statements of `manuscript/manuscript_v1_scientific_reports.md` prior to *Scientific Reports* submission.
+Release **`v1.0.0`** of this repository is permanently archived on **Zenodo** with full `.zenodo.json`, `CITATION.cff`, `LICENSE`, and `SHA256SUMS` provenance:
+
+- **Version `v1.0.0` DOI:** [10.5281/zenodo.24770794](https://doi.org/10.5281/zenodo.24770794) ([Zenodo record](https://zenodo.org/records/24770794))
+- **Concept DOI (all versions):** [10.5281/zenodo.24770793](https://doi.org/10.5281/zenodo.24770793)
 
 ---
 
@@ -136,8 +137,9 @@ If you use these crystal structures, datasets, verification scripts, or closed-l
   year         = {2026},
   month        = dec,
   version      = {1.0.0},
-  publisher    = {GitHub / Zenodo},
-  url          = {https://github.com/JackZH26/strong-bond-metallization-limgalo2b2}
+  publisher    = {Zenodo},
+  doi          = {10.5281/zenodo.24770794},
+  url          = {https://doi.org/10.5281/zenodo.24770794}
 }
 ```
 

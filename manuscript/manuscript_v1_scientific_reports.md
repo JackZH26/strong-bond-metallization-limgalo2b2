@@ -188,11 +188,11 @@ Phase-II runs were orchestrated via `scripts/engine_v6/` (`4 MPI ranks, -nk 4, O
 
 ## Data availability
 
-All frozen datasets, relaxed crystal structures (CIF), Quantum ESPRESSO reference input templates, pseudopotential SHA-256 manifests, five-database prior-art receipts, spectroscopic fingerprint tables, and the sanitized 765-run desktop compute ledger supporting the findings of this study are openly archived in the dedicated public repository `strong-bond-metallization-limgalo2b2` at https://github.com/JackZH26/strong-bond-metallization-limgalo2b2 (release `v1.0.0`, prepared for permanent Zenodo DOI archival). Every headline numerical value reported in the manuscript can be verified automatically via `python3 scripts/verify_frozen_data.py`.
+All frozen datasets, relaxed crystal structures (CIF), Quantum ESPRESSO reference input templates, pseudopotential SHA-256 manifests, five-database prior-art receipts, spectroscopic fingerprint tables, and the sanitized 765-run desktop compute ledger supporting the findings of this study are openly archived on Zenodo at https://doi.org/10.5281/zenodo.24770794 (version `v1.0.0`; concept DOI https://doi.org/10.5281/zenodo.24770793) and mirrored in the public repository `strong-bond-metallization-limgalo2b2` at https://github.com/JackZH26/strong-bond-metallization-limgalo2b2. Every headline numerical value reported in the manuscript can be verified automatically via `python3 scripts/verify_frozen_data.py`.
 
 ## Code availability
 
-All zero-dependency verification scripts (`scripts/verify_frozen_data.py`, `scripts/reproduce_twogap_eliashberg.py`, `scripts/reproduce_s2_seed_generator.py`), Nature-standard figure generation scripts (`scripts/generate_figures.py`), and transferable closed-loop protocol specifications (`protocols/GOAL_v5_scientific_contract.md`, `protocols/strategy_v6_governance.json`, `protocols/mechanism_design_card_template.json`) are openly available under the MIT / CC-BY-4.0 licenses at https://github.com/JackZH26/strong-bond-metallization-limgalo2b2.
+All zero-dependency verification scripts (`scripts/verify_frozen_data.py`, `scripts/reproduce_twogap_eliashberg.py`, `scripts/reproduce_s2_seed_generator.py`), Nature-standard figure generation scripts (`scripts/generate_figures.py`), and transferable closed-loop protocol specifications (`protocols/GOAL_v5_scientific_contract.md`, `protocols/strategy_v6_governance.json`, `protocols/mechanism_design_card_template.json`) are openly available under the MIT / CC-BY-4.0 licenses on Zenodo at https://doi.org/10.5281/zenodo.24770794 and GitHub at https://github.com/JackZH26/strong-bond-metallization-limgalo2b2.
 
 ## Acknowledgements
 

@@ -4,9 +4,17 @@ type: dataset
 title: "From Strong-Bond Metallization to LiMgAlO2B2: Mechanistic Large Language Model and Lightweight DFT Co-Design of Polar Aluminum-Oxyboride Superconductor Candidates"
 version: "1.0.0"
 date-released: "2026-12-03"
+doi: "10.5281/zenodo.24770794"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24770794"
+    description: "Version v1.0.0 Zenodo archive"
+  - type: doi
+    value: "10.5281/zenodo.24770793"
+    description: "Concept DOI representing all versions on Zenodo"
 license: "CC-BY-4.0"
 repository-code: "https://github.com/JackZH26/strong-bond-metallization-limgalo2b2"
-url: "https://github.com/JackZH26/strong-bond-metallization-limgalo2b2"
+url: "https://doi.org/10.5281/zenodo.24770794"
 authors:
   - family-names: "Zhou"
     given-names: "Jian"
