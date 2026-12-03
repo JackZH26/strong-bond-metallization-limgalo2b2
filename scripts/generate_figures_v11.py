@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Deterministic publication figures. PDF/SVG have editable vector text; PNG is 450 dpi.
+"""Deterministic publication figures. PDF/SVG have editable vector text; PNG is 450 dpi (600 dpi for the WebGL Fermi figure).
 Data provenance is written to figures/v11/manifest.json. No generative images or invented curves.
 """
 from pathlib import Path
@@ -10,10 +10,7 @@ matplotlib.use('Agg')
 import matplotlib.pyplot as plt
 from matplotlib.lines import Line2D
 from matplotlib.patches import FancyArrowPatch
-from mpl_toolkits.mplot3d.art3d import Poly3DCollection
 from ase.io import read
-from scipy.ndimage import map_coordinates
-from skimage.measure import marching_cubes
 ROOT=Path(__file__).resolve().parents[1]; D=ROOT/'data'; O=ROOT/'figures/v11'; O.mkdir(parents=True,exist_ok=True)
 C={'blue':'#0072B2','orange':'#D55E00','green':'#009E73','purple':'#CC79A7','sky':'#56B4E9','yellow':'#E69F00','gray':'#777777','black':'#222222'}
 EL={'B':C['blue'],'Li':C['purple'],'Mg':C['green'],'Al':C['yellow'],'O':C['orange']}
@@ -49,8 +46,6 @@ save(f,'Fig1_workflow',src('compute_ledger_summary'))
 # Fig 2: coordinate-exact shaded SVG scene shared with the interactive viewer.
 from export_crystal_figure_v11 import publish as publish_crystal
 manifest['Fig2_structure']=publish_crystal()
-# Shared exact hexagonal Brillouin-zone vertices for the Fermi-surface panels.
-vertices=np.array([[2/3,0],[1/3,1/np.sqrt(3)],[-1/3,1/np.sqrt(3)],[-2/3,0],[-1/3,-1/np.sqrt(3)],[1/3,-1/np.sqrt(3)]])
 # Electronic panels: scalar-relativistic, actual Lowdin orbital projections.
 def electronic(tag0,name):
  if tag0 not in E:return
@@ -63,37 +58,9 @@ def electronic(tag0,name):
   if any(k in d['pdos'] for k in keys):b.plot(en,np.sum([d['pdos'][k] for k in keys if k in d['pdos']],axis=0),label=label,color=col)
  b.axvline(0,color='.4',lw=.7,ls='--');b.set_xlim(-12,5);b.set_ylim(bottom=0);b.set(xlabel='$E-E_F$ (eV)',ylabel='DOS (states eV$^{-1}$ cell$^{-1}$; both spins)');b.legend(frameon=False,loc='upper left');save(f,name,src('electronic_spectra_v11'))
 electronic('LiMgAlO2B2_S2','Fig3_electronic');electronic('ref_MgB2','FigS3_mgb2_electronic');electronic('Li2AlO2B2_S2','FigS5_li2_electronic')
-# Individual Fermi sheets avoid hiding one band behind another.
-def clip_hex(triangles, gvec):
- polys=[]
- for tri in triangles:
-  poly=list(tri)
-  for g in list(gvec)+list(-gvec):
-   if not poly:break
-   limit=np.dot(g,g)/2; out=[]
-   for u,v in zip(poly,[*poly[1:],poly[0]]):
-    du=limit-np.dot(u[:2],g);dv=limit-np.dot(v[:2],g)
-    if du>=-1e-10:out.append(u)
-    if (du>=0)!=(dv>=0):out.append(u+(v-u)*(du/(du-dv)))
-   poly=out
-  if len(poly)>=3:polys.append(np.array(poly))
- return polys
-if all(t in E for t in ['LiMgAlO2B2_S2','ref_MgB2']):
- f=plt.figure(figsize=(180/25.4,4.4),layout='constrained')
- for j,t in enumerate(['LiMgAlO2B2_S2','ref_MgB2']):
-  d=np.load(D/f'{t}_full_kmesh_v11.npz');vals=d['eigenvalues_eV'];cell=d['cell_ang'];alat=cell[0,0];ratio=alat/cell[2,2];mesh=d['mesh'];shape=(72,72,40)
-  xx=np.linspace(-2/3,2/3,shape[0]);yy=np.linspace(-1/np.sqrt(3),1/np.sqrt(3),shape[1]);zz=np.linspace(-ratio/2,ratio/2,shape[2]);cart=np.stack(np.meshgrid(xx,yy,zz,indexing='ij'),axis=-1);fr=cart@cell.T/alat;coords=np.moveaxis((fr%1)*mesh,-1,0);gvec=np.array([[1,1/np.sqrt(3)],[0,2/np.sqrt(3)],[1,-1/np.sqrt(3)]])
-  cross=np.where((vals.min(axis=(0,1,2))<0)&(vals.max(axis=(0,1,2))>0))[0];assert len(cross)==3
-  for i,(n,col) in enumerate(zip(cross,[C['orange'],C['blue'],C['green']])):
-   a=f.add_subplot(2,3,j*3+i+1,projection='3d');tag(a,chr(97+j*3+i))
-   v=map_coordinates(vals[:,:,:,n],coords,order=1,mode='grid-wrap');verts,faces,_,_=marching_cubes(v,level=0,spacing=(xx[1]-xx[0],yy[1]-yy[0],zz[1]-zz[0]),allow_degenerate=False);verts+=np.array([xx[0],yy[0],zz[0]])
-   a.add_collection3d(Poly3DCollection(clip_hex(verts[faces],gvec),facecolor=col,edgecolor='none',alpha=.9),autolim=False)
-   for z in [-ratio/2,ratio/2]:vv=np.c_[vertices,np.full(6,z)];a.plot(*np.vstack([vv,vv[0]]).T,color='.3',lw=.5)
-   for v0 in vertices:a.plot([v0[0]]*2,[v0[1]]*2,[-ratio/2,ratio/2],color='.3',lw=.5)
-   a.set(xlim=(-.7,.7),ylim=(-.6,.6),zlim=(-ratio/2,ratio/2));a.set_axis_off();a.set_box_aspect((1,1,max(.35,ratio)));a.view_init(22,-58)
-   a.text2D(.5,.98,('LiMgAlO$_2$B$_2$–S2' if j==0 else 'MgB$_2$ reference')+f' | band {n+1}',ha='center',transform=a.transAxes,fontsize=6.5)
- f.supxlabel(r'First Brillouin zone; reciprocal coordinates in $2\pi/a$',fontsize=7)
- save(f,'Fig4_fermi_surfaces',[D/f'{t}_full_kmesh_v11.npz' for t in ['LiMgAlO2B2_S2','ref_MgB2']])
+# Fig 4: preserve the checked, browser-rendered Fermi sheets and vector labels.
+from export_fermi_figure_v11 import publish as publish_fermi
+manifest['Fig4_fermi_surfaces']=publish_fermi()
 # Shared-frequency phonon/DOS/a2F panels follow the reference paper's evidence hierarchy.
 def phonon(key,name,limits=(-30,1050)):
  if key not in S:return

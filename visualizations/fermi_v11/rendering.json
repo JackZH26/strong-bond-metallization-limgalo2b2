@@ -1,0 +1,17 @@
+{
+  "projection": "orthographic; equal Cartesian axis scales",
+  "camera": {
+    "az": -35,
+    "el": 28,
+    "zoom": 1
+  },
+  "surface_image_dpi": 600,
+  "vector_labels": true,
+  "vertex_smoothing": false,
+  "palette": [
+    "#E69F00",
+    "#0072B2",
+    "#009E73"
+  ],
+  "lighting": "two-sided interpolated normals; color is categorical"
+}

@@ -1,0 +1,36 @@
+{
+  "figure_script_sha256": "6b15a47de61870b7fcb2755aaf308baf8fcb56e4869078d616cdbc78a2a18cd5",
+  "method": "Independently evaluated original figure construction before rendering changes. Display grid 72 x 72 x 40; periodic trilinear interpolation; E-EF=0; original hexagonal clipping.",
+  "panels": {
+    "LiMgAlO2B2_S2/band_12": {
+      "polygon_sha256": "b950d15acd12e68d3fb8a49f64ae0028d828cc741aa874f3b5af1e136b80d6cb",
+      "triangles": 2076,
+      "surface_area": 0.12361110746860504
+    },
+    "LiMgAlO2B2_S2/band_13": {
+      "polygon_sha256": "90355a41d1d141f4a8513a083484a2ba45882456ff589c6fcc7cb1005daec161",
+      "triangles": 3896,
+      "surface_area": 0.23027807474136353
+    },
+    "LiMgAlO2B2_S2/band_14": {
+      "polygon_sha256": "cbcf0e9c5809258358e550f648994ab674de8e1d215b8f4eb2e5e765f7974b5f",
+      "triangles": 6330,
+      "surface_area": 0.3710289777875561
+    },
+    "ref_MgB2/band_3": {
+      "polygon_sha256": "42fa39db5655c268771a19def8975ab7f8a3bfc8c9368076789255dac5cf33e3",
+      "triangles": 3632,
+      "surface_area": 0.5032269954681396
+    },
+    "ref_MgB2/band_4": {
+      "polygon_sha256": "50115e051a780d454bbd0eb52d094e5857a51ce15738c17cae0b17bb337eaa7d",
+      "triangles": 15322,
+      "surface_area": 1.7651488201528727
+    },
+    "ref_MgB2/band_5": {
+      "polygon_sha256": "c49e39a5bfe99368ed8163b40673fe2beb31fbf460b30bead324822935ca4ac7",
+      "triangles": 15128,
+      "surface_area": 1.6566300977836346
+    }
+  }
+}

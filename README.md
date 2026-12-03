@@ -16,13 +16,21 @@ Click the preview to use the live model. All original controls are available: **
 
 GitHub READMEs display a linked preview; the interactive controls run on this repository's GitHub Pages site. [Download the self-contained offline HTML](https://raw.githubusercontent.com/JackZH26/strong-bond-metallization-limgalo2b2/main/visualizations/crystal_v11/LiMgAlO2B2_S2.html) · [Geometry and rendering notes](visualizations/crystal_v11/README.md).
 
+## Explore the Fermi surfaces
+
+**[Open the interactive six-panel Fermi-surface comparison →](https://jackzh26.github.io/strong-bond-metallization-limgalo2b2/fermi/)**
+
+[![Shaded, coordinate-preserving Fermi surfaces of LiMgAlO2B2-S2 and MgB2: open the interactive comparison](figures/v11/Fig4_fermi_surfaces.png)](https://jackzh26.github.io/strong-bond-metallization-limgalo2b2/fermi/)
+
+Rotate the six panels together or independently, inspect the top and side views, toggle the Brillouin zone or actual triangle mesh, and export the publication figure. The original eigenvalues, Fermi level, interpolation and clipped surface polygons are preserved. Colors identify bands, not orbital purity or superconducting gaps. [Geometry verification and rendering notes](visualizations/fermi_v11/README.md) · [Offline HTML](visualizations/fermi_v11/Fermi_surfaces_v11.html).
+
 ## Current manuscript: v1.1 review draft
 
 - [Main PDF](manuscript/manuscript_v11_scientific_reports.pdf): seven figures and one table.
 - [Supplementary PDF](manuscript/supplementary_v11_scientific_reports.pdf): eleven figures and eight tables.
 - [Editable LaTeX and build instructions](manuscript/latex/README_v11.md).
 - [Figure-by-figure audit against Hussain et al.](manuscript/FIGURE_AUDIT_v11.md).
-- [Vector figures, 450 dpi previews and source hashes](figures/v11/).
+- [Publication figures, 450–600 dpi previews and source hashes](figures/v11/).
 - [Interactive 3D crystal model](https://jackzh26.github.io/strong-bond-metallization-limgalo2b2/) — rotate, inspect sites and export views online; the offline HTML is also available above.
 
 ![Coordinate-exact layered crystal structure](figures/v11/Fig2_structure.png)

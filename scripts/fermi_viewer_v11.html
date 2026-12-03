@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LiMgAlO2B2 and MgB2 | Interactive Fermi surfaces</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f7f9fc;color:#243746;font:14px system-ui,-apple-system,sans-serif}header{max-width:1380px;padding:25px 25px 10px;margin:auto}h1{font-size:25px;letter-spacing:-.5px;margin:0 0 7px}header p{color:#657689;line-height:1.6;margin:0}.links{display:flex;gap:18px;margin:11px 0 4px;flex-wrap:wrap}.links a{color:#28678f;text-decoration:none;font-size:12px}.toolbar{position:sticky;top:0;z-index:5;background:#f7f9fceF;border-top:1px solid #e2e8ee;border-bottom:1px solid #e2e8ee;padding:11px 20px;display:flex;justify-content:center;gap:6px;flex-wrap:wrap;backdrop-filter:blur(8px)}button{background:white;border:1px solid #d3dfe8;border-radius:7px;padding:8px 12px;font:600 12px system-ui;color:#38536a;cursor:pointer}button:hover{background:#e9f0f7}button.active{background:#265d7c;color:white;border-color:#265d7c}button:disabled{opacity:.55;cursor:wait}.materials{max-width:1380px;margin:auto;padding:4px 22px 0}.system-title{display:flex;align-items:baseline;justify-content:space-between;gap:10px;margin:20px 2px 11px}.system-title h2{font-size:18px;margin:0}.system-title span{font-size:12px;color:#6d7f91}.panels{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.panel{background:#f8fafc;border:1px solid #e0e7ed;border-radius:12px;overflow:hidden;position:relative}.panel-head{padding:13px 17px 0;display:flex;align-items:center;gap:12px;font-weight:600}.panel-head b{font-size:16px;width:15px}.chip{height:10px;width:10px;border-radius:50%;background:var(--band)}.scene{position:relative;height:290px;touch-action:none;cursor:grab}.scene:active{cursor:grabbing}canvas,.axes{width:100%;height:100%;display:block}.axes{position:absolute;inset:0;pointer-events:none}.hint{text-align:center;color:#6d7e90;font-size:12px;padding:14px 16px 5px;margin:0}footer{max-width:1300px;margin:0 auto;padding:5px 22px 24px;color:#6d7e90;font-size:12px;line-height:1.65}footer summary{cursor:pointer;color:#365c77;font-weight:600}footer ul{padding-left:20px}#status{min-height:22px;color:#386b65;text-align:center;font-size:12px;margin:5px}#paper{display:none;background:white}#paper svg{width:100%;height:auto}body.paper #viewer{display:none}body.paper #paper{display:block}.paper-tools{padding:12px;display:flex;gap:8px;background:#f7f9fc}.error{padding:30px;color:#923f30;font-size:15px}body.dark{background:#111a24;color:#d8e3ed}body.dark .toolbar,body.dark .panel{background:#121a24;border-color:#334355}body.dark button{background:#1f2b39;border-color:#455568;color:#dbe5ee}body.dark button.active{background:#346e93}body.dark header p,body.dark .hint,body.dark footer,body.dark .system-title span{color:#9fb0bf}body.dark a{color:#91c7e8}@media(min-width:1450px){.scene{height:330px}}@media(max-width:850px){.panels{gap:9px}.materials{padding:0 12px}.scene{height:245px}.panel-head{padding:11px;font-size:12px;gap:7px}.toolbar{padding:9px;gap:5px}button{padding:7px 9px;font-size:11px}}@media(max-width:600px){header{padding:18px 15px 10px}h1{font-size:20px}.toolbar{position:static}.panels{grid-template-columns:1fr}.scene{height:300px}.system-title{display:block}.system-title span{display:block;margin-top:5px}.panel-head{padding:13px 17px;font-size:14px}.materials{padding:0 15px}footer{padding:6px 16px 22px}}
+</style></head><body>
+<div id="viewer">
+<header><h1>Fermi surfaces · LiMgAlO₂B₂–S2 and MgB₂</h1><p>Six energy-ordered bands at E = E<sub>F</sub>, shown within the first Brillouin zone. Reconstructed from the archived DFT eigenvalues.</p><div class="links"><a href="https://jackzh26.github.io/strong-bond-metallization-limgalo2b2/">Crystal structure</a><a href="https://github.com/JackZH26/strong-bond-metallization-limgalo2b2">Repository and data</a><a href="https://github.com/JackZH26/strong-bond-metallization-limgalo2b2/blob/main/manuscript/manuscript_v11_scientific_reports.pdf">Manuscript PDF</a></div></header>
+<nav class="toolbar" aria-label="Fermi surface controls">
+<button data-view="oblique" class="active">Oblique 3D</button><button data-view="top">Along k<sub>z</sub></button><button data-view="side">Side view</button><button id="linked" class="active">Linked rotation</button><button id="zone" class="active">Brillouin zone</button><button id="axes" class="active">Axes</button><button id="wire">Mesh overlay</button><button id="spin">Rotate</button><button id="theme">Light / dark</button><button id="reset">Reset</button><button id="paperView">Paper figure</button><button id="exportSVG">Export figure SVG</button><button id="exportPNG">Export figure PNG</button>
+</nav><main class="materials" id="materials"></main>
+<p class="hint">Drag any surface to rotate · Scroll or pinch to zoom · Linked rotation keeps all six views aligned</p><p id="status" role="status"></p>
+<footer><strong>Eₙ(k) = E<sub>F</sub> · First Brillouin zone · Cartesian reciprocal coordinates in 2π/a.</strong> Equal scale is used for the three coordinate axes; the true a/c aspect ratio is retained. Amber, blue and teal distinguish band indices within each material, not orbital purity, energy or superconducting gap.
+<details><summary>Data provenance and rendering conventions</summary><ul><li>LiMgAlO₂B₂–S2: 18 × 18 × 8 original k mesh; bands 12, 13 and 14. MgB₂ reference: 24 × 24 × 16; bands 3, 4 and 5.</li><li>The original periodic trilinear interpolation, 72 × 72 × 40 display grid, E−E<sub>F</sub> = 0 level and first-zone clipping are unchanged. No new DFT data or higher-order interpolation is introduced.</li><li>Every clipped polygon matches the original figure construction. Only normals are interpolated for lighting; no vertex smoothing, mesh simplification or fitted cylinders are used.</li><li>The zone cuts the periodic surfaces at its boundaries. Cut surfaces are not capped. Rendering highlights encode lighting only.</li><li>Paper exports use this same WebGL geometry with 600 dpi surface images and vector labels. The standalone HTML works offline.</li></ul></details></footer>
+</div><div id="paper"></div>
+<script>
+/*__FERMI_DATA__*/
+/*__FERMI_RENDERER__*/
+const state={az:-35,el:28,zoom:1,linked:true,zone:true,axes:true,wire:false,spin:false,dark:false};
+const cams=FERMI_DATA.panels.map(()=>({...state})),renderers=[],scenes=[];
+let dirty=true,lastTime=0;
+const materials=document.getElementById('materials');
+function camera(i){return state.linked?state:cams[i];}
+function draw(){
+ if(dirty){renderers.forEach((r,i)=>{const cam=camera(i);r.draw(cam,state);const el=scenes[i],w=el.clientWidth,h=el.clientHeight;el.querySelector('.axes').innerHTML=state.axes?FermiScene.axesSVG(cam,30,h-27,19,state.dark):'';el.querySelector('.axes').setAttribute('viewBox',`0 0 ${w} ${h}`);});dirty=false;}
+ if(state.spin){const t=performance.now();if(t-lastTime>32){const delta=lastTime?Math.min(t-lastTime,80)*.012:.3;state.az+=delta;cams.forEach(c=>c.az+=delta);lastTime=t;dirty=true;}}else lastTime=0;
+ requestAnimationFrame(draw);
+}
+try{
+ for(let row=0;row<2;row++){
+  const section=document.createElement('section');section.innerHTML=`<div class="system-title"><h2>${row===0?'LiMgAlO₂B₂–S2':'MgB₂ reference'}</h2><span>Original DFT mesh: ${row===0?'18 × 18 × 8':'24 × 24 × 16'}</span></div><div class="panels"></div>`;materials.append(section);
+  for(let col=0;col<3;col++){
+   const i=row*3+col,p=FERMI_DATA.panels[i],card=document.createElement('article');card.className='panel';card.style.setProperty('--band',p.color);card.innerHTML=`<div class="panel-head"><b>${p.panel}</b><i class="chip"></i><span>Band ${p.band}</span></div><div class="scene" tabindex="0" aria-label="${row===0?'LiMgAlO2B2-S2':'MgB2'} band ${p.band}: draggable 3D Fermi surface"><canvas></canvas><svg class="axes" aria-hidden="true"></svg></div>`;section.querySelector('.panels').append(card);
+   const el=card.querySelector('.scene');scenes.push(el);renderers.push(new FermiScene.Renderer(el.querySelector('canvas'),p));
+   const pointers=new Map();let distance=0;
+   el.addEventListener('pointerdown',e=>{el.setPointerCapture(e.pointerId);pointers.set(e.pointerId,[e.clientX,e.clientY]);el.focus();if(pointers.size===2){const a=[...pointers.values()];distance=Math.hypot(a[0][0]-a[1][0],a[0][1]-a[1][1]);}});
+   el.addEventListener('pointermove',e=>{if(!pointers.has(e.pointerId))return;const cam=camera(i),prev=pointers.get(e.pointerId);pointers.set(e.pointerId,[e.clientX,e.clientY]);if(pointers.size===2){const a=[...pointers.values()],d=Math.hypot(a[0][0]-a[1][0],a[0][1]-a[1][1]);if(distance>1)cam.zoom=Math.min(2.5,Math.max(.45,cam.zoom*d/distance));distance=d;}else{cam.az-=(e.clientX-prev[0])*.4;cam.el=Math.max(-90,Math.min(90,cam.el+(e.clientY-prev[1])*.4));}dirty=true;});
+   for(const event of ['pointerup','pointercancel'])el.addEventListener(event,e=>pointers.delete(e.pointerId));
+   el.addEventListener('wheel',e=>{e.preventDefault();const cam=camera(i);cam.zoom=Math.min(2.5,Math.max(.45,cam.zoom*Math.exp(-e.deltaY*.001)));dirty=true;},{passive:false});
+   el.addEventListener('keydown',e=>{const cam=camera(i);if(e.key.startsWith('Arrow')){e.preventDefault();if(e.key==='ArrowLeft')cam.az-=5;if(e.key==='ArrowRight')cam.az+=5;if(e.key==='ArrowUp')cam.el=Math.min(90,cam.el+5);if(e.key==='ArrowDown')cam.el=Math.max(-90,cam.el-5);dirty=true;}});
+   new ResizeObserver(()=>dirty=true).observe(el);
+  }
+ }
+ draw();
+}catch(e){materials.innerHTML=`<p class="error">${e.message}</p>`;console.error(e);}
+function preset(v){const c={az:v==='side'?-90:-35,el:v==='top'?90:v==='side'?0:28,zoom:1};Object.assign(state,c);cams.forEach(x=>Object.assign(x,c));document.querySelectorAll('[data-view]').forEach(b=>b.classList.toggle('active',b.dataset.view===v));dirty=true;}
+document.querySelectorAll('[data-view]').forEach(b=>b.onclick=()=>preset(b.dataset.view));
+for(const key of ['zone','axes','wire','spin'])document.getElementById(key).onclick=e=>{state[key]=!state[key];e.currentTarget.classList.toggle('active',state[key]);dirty=true;};
+document.getElementById('linked').onclick=e=>{if(state.linked)cams.forEach(c=>Object.assign(c,{az:state.az,el:state.el,zoom:state.zoom}));state.linked=!state.linked;e.currentTarget.classList.toggle('active',state.linked);dirty=true;};
+document.getElementById('theme').onclick=()=>{state.dark=!state.dark;document.body.classList.toggle('dark',state.dark);dirty=true;};
+document.getElementById('reset').onclick=()=>{state.spin=false;document.getElementById('spin').classList.remove('active');preset('oblique');};
+function download(blob,name){const a=document.createElement('a'),url=URL.createObjectURL(blob);a.href=url;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(url),10000);}
+async function pngResolution(blob,dpi=600){
+ const bytes=new Uint8Array(await blob.arrayBuffer()),chunk=new Uint8Array(21),dv=new DataView(chunk.buffer),ppm=Math.round(dpi/.0254);
+ dv.setUint32(0,9);chunk.set([112,72,89,115],4);dv.setUint32(8,ppm);dv.setUint32(12,ppm);chunk[16]=1;
+ let crc=0xffffffff;for(const b of chunk.subarray(4,17)){crc^=b;for(let i=0;i<8;i++)crc=(crc>>>1)^((crc&1)?0xedb88320:0);}dv.setUint32(17,(crc^0xffffffff)>>>0);
+ const parts=[bytes.subarray(0,8)];let offset=8,inserted=false;
+ while(offset<bytes.length){const length=new DataView(bytes.buffer,offset,4).getUint32(0),end=offset+length+12,type=String.fromCharCode(...bytes.subarray(offset+4,offset+8));if(type!=='pHYs')parts.push(bytes.subarray(offset,end));if(type==='IHDR'&&!inserted){parts.push(chunk);inserted=true;}offset=end;}
+ return new Blob(parts,{type:'image/png'});
+}
+async function exportFigure(kind){
+ const buttons=[...document.querySelectorAll('#exportSVG,#exportPNG,#paperView')];buttons.forEach(b=>b.disabled=true);document.getElementById('status').textContent='Rendering publication figure…';
+ try{const svg=await FermiScene.paperSVG({az:state.az,el:state.el,zoom:1});
+ if(kind==='svg')download(new Blob([svg],{type:'image/svg+xml'}),'Fig4_fermi_surfaces.svg');
+ if(kind==='png'){const img=new Image(),url=URL.createObjectURL(new Blob([svg],{type:'image/svg+xml'}));await new Promise((resolve,reject)=>{img.onload=resolve;img.onerror=reject;img.src=url;});const c=document.createElement('canvas');c.width=Math.round(180/25.4*600);c.height=Math.round(c.width*850/1280);c.getContext('2d').drawImage(img,0,0,c.width,c.height);const blob=await new Promise(r=>c.toBlob(r));download(await pngResolution(blob),'Fig4_fermi_surfaces.png');URL.revokeObjectURL(url);}
+ if(kind==='view'){const el=document.getElementById('paper');el.innerHTML='<div class="paper-tools"><button id="back">Back to interactive views</button><button id="savePaper">Download figure SVG</button></div>'+svg;document.getElementById('back').onclick=()=>document.body.classList.remove('paper');document.getElementById('savePaper').onclick=()=>download(new Blob([svg],{type:'image/svg+xml'}),'Fig4_fermi_surfaces.svg');document.body.classList.add('paper');}
+ document.getElementById('status').textContent='Publication figure ready; geometry unchanged.';
+ }catch(e){document.getElementById('status').textContent='Export error: '+e.message;throw e;}finally{buttons.forEach(b=>b.disabled=false);dirty=true;}
+}
+document.getElementById('exportSVG').onclick=()=>exportFigure('svg');document.getElementById('exportPNG').onclick=()=>exportFigure('png');document.getElementById('paperView').onclick=()=>exportFigure('view');
+document.addEventListener('keydown',e=>{if(e.key==='Escape')document.body.classList.remove('paper');});
+window.fermi={state,cams,renderers,panels:FERMI_DATA.panels,systems:FERMI_DATA.systems,preset,paperSVG:FermiScene.paperSVG,render:()=>{dirty=true;}};
+</script></body></html>

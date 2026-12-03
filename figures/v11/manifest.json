@@ -109,14 +109,64 @@
       {
         "file": "data/ref_MgB2_full_kmesh_v11.npz",
         "sha256": "e6f053dd90698233bcfcdd86e1eb920aa7f6a2cb50060e45506f0660087c2cd7"
+      },
+      {
+        "file": "visualizations/fermi_v11/baseline_geometry.json",
+        "sha256": "4850a64fae1520d11461cfca29548f15444d45f8244b1d75d096e9287ba20311"
+      },
+      {
+        "file": "visualizations/fermi_v11/geometry_verification.json",
+        "sha256": "576e837c82fe89d7ef57be1f8b0fa52583eddb0f2bb810eb639a98bdbed158d8"
+      },
+      {
+        "file": "visualizations/fermi_v11/meshes.json",
+        "sha256": "052539d0b5806916f6fab541e1d859fb6634164281554ed948e69e91eaa2d692"
+      },
+      {
+        "file": "visualizations/fermi_v11/rendering.json",
+        "sha256": "3f5040b07d23ee793027f624954caacabbf252953e7177f5f05e48c8b17c385c"
+      },
+      {
+        "file": "visualizations/fermi_v11/paper_figure.svg",
+        "sha256": "4c79376873c96785233de993153697180b4d2d2758f613d61fcafbb0bd981569"
+      },
+      {
+        "file": "scripts/fermi_surface_mesh_v11.py",
+        "sha256": "c9af6e06254f47279aa36e47f802a2c734a623d4e67e3fdc34375941c40422bc"
+      },
+      {
+        "file": "scripts/fermi_renderer_v11.js",
+        "sha256": "3f3ad8694febd88000fc8998d4f153db2fbe10df66f34a5c92bcf5e674234e9c"
+      },
+      {
+        "file": "scripts/build_fermi_viewer_v11.py",
+        "sha256": "9e631b385a327fdb1c553ddc9ea50e49da8d2b44e66c5fb1262175120fa19678"
       }
     ],
     "width_mm": 180,
     "formats": [
-      "PDF",
-      "SVG",
-      "PNG 450 dpi"
-    ]
+      "PDF (600 dpi WebGL surfaces; vector labels)",
+      "SVG (embedded surface PNGs; vector labels)",
+      "PNG 600 dpi"
+    ],
+    "rendering": {
+      "projection": "orthographic; equal Cartesian axis scales",
+      "camera": {
+        "az": -35,
+        "el": 28,
+        "zoom": 1
+      },
+      "surface_image_dpi": 600,
+      "vector_labels": true,
+      "vertex_smoothing": false,
+      "palette": [
+        "#E69F00",
+        "#0072B2",
+        "#009E73"
+      ],
+      "lighting": "two-sided interpolated normals; color is categorical"
+    },
+    "geometry_unchanged": true
   },
   "Fig5_phonon_epc": {
     "sources": [
