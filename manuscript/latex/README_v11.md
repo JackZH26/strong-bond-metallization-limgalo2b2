@@ -7,7 +7,7 @@ This is a scientific review draft for Scientific Reports, with seven main figure
 - `main_submission_v11.tex`: flattened source with compiled references inlined; it does not require BibTeX.
 - `supplementary_v11.tex`: independently numbered supplement.
 - `tables_v11/`: tables generated from numerical source data.
-- `figures_v11/`: separate vector PDF figures copied from `../../figures/v11/`.
+- `figures_v11/`: separate vector PDF figures copied from `../../figures/v11/`. Figure 2 uses shaded vector spheres, rods and transparent AlO6 polyhedra from the exact archived CIF; see the [offline interactive model and rendering notes](../../visualizations/crystal_v11/README.md).
 
 Compile from this directory:
 

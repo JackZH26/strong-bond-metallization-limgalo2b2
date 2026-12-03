@@ -46,38 +46,11 @@ for j,(key,yl) in enumerate([('runs','Archived QE runs'),('wall_hours','Accumula
  ax=f.add_subplot(gs[1,j]);tag(ax,chr(98+j));vs=[COMP['phase_comparison'][k][key] for k in COMP['phase_comparison']];ax.bar([0,1],vs,color=[C['gray'],C['blue']],width=.52);ax.set_xticks([0,1],['Phase I\nEarly harness','Phase II\n4-MPI harness']);ax.set_ylabel(yl);ax.set_ylim(0,max(vs)*1.22)
  for x,v in enumerate(vs):ax.text(x,v+max(vs)*.035,f'{v:g}',ha='center')
 save(f,'Fig1_workflow',src('compute_ledger_summary'))
-# Fig 2: structure from exact CIF, boron net, reciprocal cell.
-at=read(ROOT/'structures/LiMgAlO2B2_S2_P3m1_PBE_SSSP.cif');cell=at.cell.array
-f=plt.figure(figsize=(180/25.4,3.25),layout='constrained');gs=f.add_gridspec(1,3,width_ratios=[1.05,1,1]);a=f.add_subplot(gs[0],projection='3d');tag(a,'a')
-frac=at.get_scaled_positions(); pos=at.positions
-for j,el in enumerate(at.symbols):a.scatter(*pos[j],s=35 if el!='O' else 27,color=EL[el],edgecolor='white',linewidth=.35,depthshade=False)
-for v in itertools.product([0,1],repeat=3):
- for k in range(3):
-  if v[k]==0:
-   w=list(v);w[k]=1;edge=np.array([v,w])@cell;a.plot(*edge.T,color='.45',lw=.55)
-a.set(xlabel='$x$ (Å)',ylabel='$y$ (Å)',zlabel='$z$ (Å)',xticks=[0,2],yticks=[0,2],zticks=[0,4,8]);a.view_init(16,-65);a.set_box_aspect((1,1,2.2));a.grid(False)
-for axx in [a.xaxis,a.yaxis,a.zaxis]:axx.pane.fill=False
-b=f.add_subplot(gs[1]);tag(b,'b');bp=[]
-for i,j in itertools.product(range(-1,3),repeat=2):
- for q,el in zip(frac,at.symbols):
-  if el=='B':bp.append((q+np.array([i,j,0]))@cell)
-bp=np.array(bp)
-for i,x in enumerate(bp):
- for y in bp[i+1:]:
-  if 1.65<np.linalg.norm(x-y)<1.8:b.plot([x[0],y[0]],[x[1],y[1]],color=C['blue'],lw=.9)
-b.scatter(bp[:,0],bp[:,1],s=18,color=EL['B'],zorder=3);b.set_xlim(-1.6,4.5);b.set_ylim(-.3,5.8);b.set_aspect('equal');b.set(xlabel='$x$ (Å)',ylabel='$y$ (Å)');b.text(.04,.96,'B–B = 1.722 Å',va='top',transform=b.transAxes)
-c=f.add_subplot(gs[2],projection='3d');tag(c,'c')
-a_c=cell[0,0]/cell[2,2];vertices=np.array([[2/3,0],[1/3,1/np.sqrt(3)],[-1/3,1/np.sqrt(3)],[-2/3,0],[-1/3,-1/np.sqrt(3)],[1/3,-1/np.sqrt(3)]])
-for z in [-a_c/2,a_c/2]:
- vv=np.c_[vertices,np.full(6,z)];c.plot(*np.vstack([vv,vv[0]]).T,color='.4',lw=.7)
-for v in vertices:c.plot([v[0]]*2,[v[1]]*2,[-a_c/2,a_c/2],color='.4',lw=.7)
-nodes=np.array([[0,0,0],[.5,1/(2*np.sqrt(3)),0],[1/3,1/np.sqrt(3),0],[0,0,0],[0,0,a_c/2],[.5,1/(2*np.sqrt(3)),a_c/2],[1/3,1/np.sqrt(3),a_c/2],[0,0,a_c/2]])
-c.plot(*nodes.T,color=C['orange'],lw=1.2)
-for v,l in zip(nodes,['Γ','M','K','','A','L','H','']):
- if l:c.text(*v,l,fontsize=6.5)
-c.set_axis_off();c.set_box_aspect((1,1,.55));c.view_init(22,-65);c.text2D(.08,.03,r'Reciprocal units: $2\pi/a$',transform=c.transAxes)
-f.legend([Line2D([],[],marker='o',color='none',markerfacecolor=col,markeredgecolor='none') for col in EL.values()],list(EL),loc='outside lower center',ncol=5,frameon=False)
-save(f,'Fig2_structure',[ROOT/'structures/LiMgAlO2B2_S2_P3m1_PBE_SSSP.cif'])
+# Fig 2: coordinate-exact shaded SVG scene shared with the interactive viewer.
+from export_crystal_figure_v11 import publish as publish_crystal
+manifest['Fig2_structure']=publish_crystal()
+# Shared exact hexagonal Brillouin-zone vertices for the Fermi-surface panels.
+vertices=np.array([[2/3,0],[1/3,1/np.sqrt(3)],[-1/3,1/np.sqrt(3)],[-2/3,0],[-1/3,-1/np.sqrt(3)],[1/3,-1/np.sqrt(3)]])
 # Electronic panels: scalar-relativistic, actual Lowdin orbital projections.
 def electronic(tag0,name):
  if tag0 not in E:return

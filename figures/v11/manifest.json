@@ -18,13 +18,44 @@
       {
         "file": "structures/LiMgAlO2B2_S2_P3m1_PBE_SSSP.cif",
         "sha256": "846a867f7e412b81b555c355944176c264ff916f15687b45a5c364a5aeb36bc3"
+      },
+      {
+        "file": "visualizations/crystal_v11/geometry.json",
+        "sha256": "d68308025792825991d72263829e126d1e07114a087a5d61c0cc386df3c254e1"
+      },
+      {
+        "file": "visualizations/crystal_v11/paper_figure.svg",
+        "sha256": "4e4e21aca811275f7441b02c1c62bb389aaabd021948e48e8d9dd34e4b1cc899"
+      },
+      {
+        "file": "scripts/crystal_renderer_v11.js",
+        "sha256": "21b17e23e5a31b12c075d5fe25e02aad3977ad0a31b438ece5edce36c4b5cdd0"
+      },
+      {
+        "file": "scripts/build_crystal_viewer_v11.py",
+        "sha256": "12f4cda7749e2977d876a823a6c5338da7104d92e21cd832e9f92ed12f107311"
       }
     ],
     "width_mm": 180,
     "formats": [
-      "PDF",
+      "PDF (vector shading and text)",
       "SVG",
       "PNG 450 dpi"
+    ],
+    "camera": {
+      "projection": "orthographic",
+      "azimuth_deg": -35,
+      "elevation_deg": 16
+    },
+    "display_origin_shift_fractional": [
+      0,
+      0,
+      0.2
+    ],
+    "periodic_view": [
+      2,
+      2,
+      1
     ]
   },
   "Fig3_electronic": {

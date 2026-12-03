@@ -13,7 +13,9 @@ This repository accompanies a theoretical materials-design study performed on an
 - [Editable LaTeX and build instructions](manuscript/latex/README_v11.md).
 - [Figure-by-figure audit against Hussain et al.](manuscript/FIGURE_AUDIT_v11.md).
 - [Vector figures, 450 dpi previews and source hashes](figures/v11/).
+- [Offline interactive 3D crystal model](visualizations/crystal_v11/LiMgAlO2B2_S2.html) — download the HTML and open it locally to rotate, inspect sites and export views. [Geometry and rendering notes](visualizations/crystal_v11/README.md).
 
+![Coordinate-exact layered crystal structure](figures/v11/Fig2_structure.png)
 ![Electronic bands and actual atomic-orbital projections](figures/v11/Fig3_electronic.png)
 ![Phonons, projected phonon DOS, Eliashberg spectrum and cumulative coupling](figures/v11/Fig5_phonon_epc.png)
 
@@ -35,7 +37,7 @@ Further work is needed on joint k/q/broadening convergence, mixed-cell phonons, 
 
 ## Reproduce the v1.1 analyses and figures
 
-Use Python with NumPy, SciPy, ASE, spglib, Matplotlib and scikit-image. Numerical source arrays and raw text/XML inputs are supplied; large wavefunctions are not required for plotting.
+Use Python with NumPy, SciPy, ASE, spglib, Matplotlib, scikit-image and CairoSVG (with Cairo). Numerical source arrays and raw text/XML inputs are supplied; large wavefunctions are not required for plotting. The checked-in structure SVG is converted by CairoSVG during the standard figure run; its editable renderer can also regenerate it using Node.js built-ins as described in the visualization notes.
 
 ```bash
 python scripts/reproduce_electronic_v11.py
