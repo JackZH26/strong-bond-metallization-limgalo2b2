@@ -1,0 +1,230 @@
+\PassOptionsToPackage{hyphens}{url}
+\documentclass[10pt,letterpaper]{article}
+
+\usepackage[left=2cm,right=2cm,top=2.45cm,bottom=2.15cm,headheight=14pt,headsep=12pt]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{times}
+\usepackage{mathptmx}
+\usepackage{amsmath,amsfonts,amssymb}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{threeparttable}
+\usepackage{ragged2e}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{titlesec}
+\usepackage{fancyhdr}
+\usepackage{lastpage}
+\usepackage[labelfont={bf,sf},labelsep=period,justification=raggedright,skip=4pt]{caption}
+\usepackage[colorlinks=true,linkcolor=natureblue,citecolor=natureblue,urlcolor=natureblue]{hyperref}
+
+\setlength{\floatsep}{7pt plus 2pt minus 2pt}
+\setlength{\textfloatsep}{8pt plus 2pt minus 2pt}
+\setlength{\intextsep}{7pt plus 2pt minus 2pt}
+
+\definecolor{natureblue}{RGB}{0,70,139}
+\definecolor{rulegray}{RGB}{200,206,214}
+\urlstyle{tt}
+\def\UrlBreaks{\do\/\do-\do_\do.\do:\do=}
+\setlength{\emergencystretch}{2em}
+\newcolumntype{L}[1]{>{\RaggedRight\arraybackslash}p{#1}}
+\newcolumntype{C}{>{\Centering\arraybackslash}X}
+\newcolumntype{Y}{>{\RaggedRight\arraybackslash}X}
+
+% Supplementary Table numbering: Supplementary Table S1, S2, ...
+\renewcommand{\tablename}{Supplementary Table}
+\renewcommand{\thetable}{S\arabic{table}}
+
+% Section styling matching Scientific Reports main manuscript
+\titleformat{\section}{\large\sffamily\bfseries}{}{0em}{}
+\titlespacing*{\section}{0pt}{14pt plus 3pt minus 2pt}{5pt}
+
+\pagestyle{fancy}
+\fancyhf{}
+\lhead{\footnotesize\sffamily\color{gray} Supplementary Information --- Strong-Bond Metallization to LiMgAlO2B2}
+\rhead{\footnotesize\sffamily\color{gray} Zhou (JZ Institute of Science)}
+\rfoot{\small\sffamily\bfseries S\thepage/\pageref{LastPage}}
+\renewcommand{\headrulewidth}{0.4pt}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{rulegray}\leaders\hrule height \headrulewidth\hfill}}
+\renewcommand{\footrulewidth}{0pt}
+
+\hypersetup{
+  pdftitle={Supplementary Information: From Strong-Bond Metallization to LiMgAlO2B2},
+  pdfauthor={Jian Zhou}
+}
+
+\begin{document}
+
+\thispagestyle{plain}
+{\noindent\sffamily\bfseries\fontsize{11}{13}\selectfont\color{natureblue} SUPPLEMENTARY INFORMATION}\\[6pt]
+{\noindent\raggedright\sffamily\bfseries\fontsize{16}{20}\selectfont From Strong-Bond Metallization to $\mathrm{LiMgAlO_2B_2}$: Mechanistic Large Language Model and Lightweight DFT Co-Design of Polar Aluminum-Oxyboride Superconductor Candidates\par}
+\vspace{8pt}
+{\noindent\sffamily\bfseries\normalsize Jian Zhou$^{1,*}$}\\[3pt]
+{\noindent\sffamily\small $^1$Principal Investigator, JZ Institute of Science (\url{https://jzis.org/})\\
+$^*$Correspondence: \href{mailto:jack@jzis.org}{jack@jzis.org}\\[4pt]
+\textbf{Target Journal:} \textit{Scientific Reports} (v1.0 Frozen Snapshot, 2026-12-03)\\
+\textbf{Permanent Zenodo Archive:} \url{https://doi.org/10.5281/zenodo.24770794} (Concept DOI: \url{https://doi.org/10.5281/zenodo.24770793})\\
+\textbf{Public Mirror:} \url{https://github.com/JackZH26/strong-bond-metallization-limgalo2b2}}
+
+\vspace{6pt}
+\noindent{\color{rulegray}\rule{\linewidth}{0.8pt}}
+\vspace{4pt}
+
+\section*{Supplementary Note S1 \textbar\ Scientific Goal Contract (\texttt{GOAL.md}~v5) and Prospective Blind Ablation Protocol (H3)}
+
+The entire closed-loop study operated under a user-confirmed scientific contract (\nolinkurl{protocols/GOAL_v5_scientific_contract.md}), which remained unchanged throughout both operational phases (\texttt{R001--R379} and \texttt{R380--T387}). Key binding clauses enforced on every iteration were:
+
+\begin{enumerate}[leftmargin=1.6em,itemsep=3pt]
+  \item \textbf{Dual-route scope}: Route~A tests whether the Al--O network directly carries low-energy electrons and participates in pairing; Route~B requires matched causal controls (e.g., isostructural $\mathrm{Al\to Ga}$ substitution) proving a quantitative causal impact of the Al-containing structural unit on the active electronic layer. Placing a known superconductor on an inert aluminum-containing substrate does not qualify.
+  \item \textbf{Originality as an independent gate}: Stoichiometry, atomic occupancy/stacking, physical mechanism, and strongest competing explanations are frozen prior to tier promotion and queried against Alexandria-PBE, Materials Project, Materials Cloud MC3D (COD/MPDS/ICSD experimental-curated), JARVIS-DFT, and NOMAD with live positive controls ($\mathrm{MgB_2}$, $\mathrm{La_3Ni_2O_7}$). Identical precedents trigger immediate originality withdrawal into the reference library (as executed for $\mathrm{Ti_4Al_2NO}$).
+  \item \textbf{Three-tier physical acceptance}: Tier-1 requires a material-specific stationary structure (independent fixed-basis cold SCF rebuild: max force $\le 0.02057\,\mathrm{eV\,\text{\AA}^{-1}}$, principal stress $\le 0.05\,\mathrm{GPa}$), strict crystal-ASR $\Gamma$ phonon stability, and spin-polarized verification; Tier-2 adds same-structure pairing scale and matched causal controls; Tier-3 requires independent cross-functional/cross-pseudopotential replication, competing-phase/compensation/disorder falsification, and a falsifiable experimental protocol separating intrinsic superconductivity from impurity artifacts.
+  \item \textbf{Prospective H3 blind ablation protocol (future work)}: Because Phase~I and Phase~II co-varied in LLM model and harness architecture, rigorous evaluation of hypothesis H3 (whether mechanism-constrained LLM proposals outperform rule-based or unconstrained generators at fixed budget) is deferred to a frozen prospective benchmark: identical Al--O chemical scope, max-atom cap, DFT backend, and acceptance verifier across Arm~A (rule-based Wyckoff substitution), Arm~B (LLM with host constraints only), and Arm~C (same LLM with strong-bond mechanism design cards, \nolinkurl{protocols/mechanism_design_card_template.json}), evaluated on unseen composition/prototype holdouts using independent candidates passing Tier-1/Tier-2 per 1,000 CPU core-hours as the primary endpoint.
+\end{enumerate}
+
+\section*{Supplementary Note S2 \textbar\ Desktop Agent Harness Architecture (\texttt{Codex} $\to$ \texttt{Cindy} + \texttt{engine\_v6})}
+
+All 765 archived DFT/DFPT runs executed on a single consumer desktop workstation (\textbf{Apple Mac mini, M4 Pro, 14 CPU cores [10 performance + 4 efficiency], 48~GiB unified memory, macOS}) running Quantum ESPRESSO v7.5 (\texttt{arm64} build) shared with an existing background project (\texttt{SCWiki}, strictly prioritized).
+
+\begin{itemize}[leftmargin=1.5em,itemsep=3pt]
+  \item \textbf{Early Harness (Strategy \texttt{v1--v5}, \texttt{R001--R379})}: Single-core (\texttt{1 MPI}, \texttt{nice 19}) execution with conservative 4~GiB cap, frequent symmetry disabling (\texttt{nosym=.true.}), repeated \texttt{nspin=2} relaxations on verified nonmagnetic states, hard \texttt{nstep=10} BFGS truncation, per-round wrapper script cloning, and uncleaned binary \texttt{scratch} directories reaching 157.07~GiB (99\% disk utilization).
+  \item \textbf{Refactored Harness (Strategy \texttt{v6} / \texttt{engine\_v6}, \texttt{R380--T387}, \nolinkurl{protocols/strategy_v6_governance.json})}:
+  \begin{enumerate}[leftmargin=1.5em,itemsep=2pt]
+    \item \textbf{Parallel $k$-pool execution}: \texttt{mpirun -np 4 pw.x/ph.x -nk 4}, \nolinkurl{OMP_NUM_THREADS=1}, \nolinkurl{OPENBLAS_NUM_THREADS=1}, \texttt{nice 10}, reserving 6 performance + 4 efficiency cores for macOS and \texttt{SCWiki}.
+    \item \textbf{Live admission and runtime guards}: Single concurrent QE job, \texttt{SCWiki} CPU $\le 10\%$, two-sample CPU idle $\ge 45\%$, free+inactive memory $\ge 14\,\mathrm{GiB}$ (runtime floor 8~GiB), disk free $\ge 30\,\mathrm{GiB}$.
+    \item \textbf{Three-tier storage lifecycle}: \texttt{L0} permanent text/XML/JSON/SHA-256 receipts; \texttt{L1} active endpoint wavefunctions $\le 25\,\mathrm{GiB}$; \texttt{L2} closed-round scratch binaries hashed to manifest before unlinking (reclaimed $>155\,\mathrm{GiB}$; final free disk 145~GiB).
+    \item \textbf{Stage-in-One governance}: Prohibited per-round wrapper cloning; combined static check, native QE execution, endpoint verification, phase-competition accounting, and ledger update in single closed cycles.
+  \end{enumerate}
+\end{itemize}
+
+\section*{Supplementary Note S3 \textbar\ LLM Model Evolution (\texttt{GPT-Astra6} $\to$ \texttt{Gemini~4 Carbon / Neon}) and 765-Run Audit}
+
+Every run directory in the private research archive contains a \nolinkurl{run_metadata.json} receipt recording wall time, MPI ranks, executable/input/stdout SHA-256 hashes, and peak memory. The sanitized public table \nolinkurl{data/compute_ledger_765_runs.csv} and summary \nolinkurl{data/compute_ledger_summary.json} aggregate all \textbf{765 verified runs} (132.61 wall-hours; 252.45 estimated core-hours).
+
+\begin{table}[htbp]
+\centering
+\begin{threeparttable}
+\caption{Stage-by-stage compute and milestone breakdown across all 765 verified Quantum ESPRESSO runs.}
+\label{tab:s1}
+\scriptsize
+\setlength{\tabcolsep}{3.5pt}
+\renewcommand{\arraystretch}{1.22}
+\begin{tabularx}{\linewidth}{@{}L{2.55cm}cL{3.1cm}c c c Y@{}}
+\toprule
+\textbf{Phase / Stage} & \textbf{Window} & \textbf{Model \& Harness Stack\tnote{*}} & \textbf{Runs} \newline {\tiny (\texttt{pw.x}/\texttt{ph.x})} & \textbf{Wall} \newline {\tiny (h)} & \textbf{Core-h} & \textbf{Key Scientific Outcome} \\
+\midrule
+\textbf{Phase~I (\texttt{R001--R379})} & Nov 15--29 (14~d) & \texttt{GPT-Astra6} + early Codex (\texttt{v1--v5}) & 344 (344/0) & 92.65 & 92.65 & SHA-256 provenance, 32 hypotheses, $\mathrm{Al_8O_8CN}$ pre-stationary; 71.3\% churn in \texttt{R300--R379}; 0/0/0 tiers \\
+\textbf{Phase~II-a (\texttt{R380--R382})} & Nov 30--Dec 1 & \texttt{Gemini~4 Carbon/Neon} + Cindy (\texttt{engine\_v6}) & 55 (54/1) & 4.43 & 17.73 & Strategy~v6 refactor; $\mathrm{Al_8O_8CN}$ \textbf{Tier-1} + 108-mode $\Gamma$ phonon + EPC falsification ($D_{\mathrm{FS}} \le 0.69\,\mathrm{eV\,\text{\AA}^{-1}}$) \\
+\textbf{Phase~II-b (\texttt{R383--R385})} & Dec 1--2 & \texttt{Gemini~4 Carbon/Neon} + Cindy (\texttt{engine\_v6}) & 53 (53/0) & 5.71 & 22.84 & 20 heterojunctions (\texttt{H07}/\texttt{H09}) work-function falsification; bulk oxyboride leads recovered from \texttt{R383} \\
+\textbf{Phase~II-c (\texttt{Plan~63})} & Dec 2 & \texttt{Gemini~4 Carbon/Neon} + Cindy (\texttt{engine\_v6}) & 58 (44/14) & 6.53 & 26.12 & Panoramic adjudication of Tracks~1--5 ($\mathrm{Al_8O_8CB}$, $\mathrm{SrAlOB_6C_6}$, $\mathrm{La_2SrAlNi_2O_7F_2}$, $\mathrm{Ti_4Al_2NO}$, \texttt{O1} borides) \\
+\textbf{Phase~II-d (\texttt{T386})} & Dec 2 & \texttt{Gemini~4 Carbon/Neon} + Cindy (\texttt{engine\_v6}) & 81 (65/16) & 12.85 & 51.38 & \texttt{dynmat.x} ASR shear saddle $\to$ downhill $\mathbf{P3m1\text{-}S2}$ discovery; Tier-2: $0 \to 2$; Track~3 closure \\
+\textbf{Phase~II-e (\texttt{T387})} & Dec 2--3 & \texttt{Gemini~4 Carbon/Neon} + Cindy (\texttt{engine\_v6}) & 174 (163/11) & 10.44 & 41.72 & PBEsol-ONCVPSP, 3D $3\times3\times2$, $A/M$ DFPT ($\mathrm{Li_2}$ intercepted), 38-phase hull, defects, 5D veto $\to$ $\mathbf{LiMgAlO_2B_2\text{-}S2}$ \textbf{Tier-3} \\
+\midrule
+\textbf{Grand Total} & \textbf{18~days} & --- & \textbf{765} (723/42) & \textbf{132.61} & \textbf{252.45} & \textbf{Tier-3 = 1, Tier-2 = 1, Tier-1 = 2} \\
+\bottomrule
+\end{tabularx}
+\begin{tablenotes}[flushleft]
+\scriptsize
+\item[*] Provenance disclosure: Run-level QE metadata (\texttt{engine\_version}, timestamps, hashes) is directly archived in \texttt{data/compute\_ledger\_765\_runs.csv}. Exact per-session LLM model identifiers (\texttt{GPT-Astra6}, \texttt{Gemini~4 Carbon}, \texttt{Gemini~4 Neon}) reflect the project PI's harness session logs and are not embedded inside Quantum ESPRESSO stdout files; model names correspond to the versions active in the PI's research environment during November--December 2026 and should be mapped to public release identifiers upon journal submission if vendor naming changes. Because LLM switching co-varied with Strategy~v6 refactoring and Phase-I foundation building, no controlled superiority claim between commercial models is made.
+\end{tablenotes}
+\end{threeparttable}
+\end{table}
+
+\clearpage
+\section*{Supplementary Note S4 \textbar\ Extended Tables for 38-Phase Hull, Smearing Scans, Direct DFPT Phonons, and Spectroscopic Fingerprints}
+
+\begin{table}[htbp]
+\centering
+\begin{threeparttable}
+\caption{Complete 0~GPa competing-phase decomposition and 0--30~GPa enthalpy audit (\nolinkurl{data/hull38_pressure_defects_epitaxy.json}).}
+\label{tab:s2}
+\scriptsize
+\setlength{\tabcolsep}{3.5pt}
+\renewcommand{\arraystretch}{1.12}
+\begin{tabularx}{\linewidth}{@{}L{2.5cm}L{2.85cm}cL{2.55cm}Y@{}}
+\toprule
+\textbf{Candidate} & \textbf{Pool / Pressure} & \textbf{Vol/atom} (\text{\AA}$^3$) & $\boldsymbol{E_{\mathrm{hull}}}$ \textbf{or} $\boldsymbol{H_{\mathrm{hull}}}$ ($\mathrm{meV\,atom^{-1}}$) & \textbf{Balanced Competing Decomposition Facet} \\
+\midrule
+$\mathrm{LiMgAlO_2B_2\text{-}S2}$ & 22-phase, 0~GPa & 9.403 & $+111.38$ & Legacy 22-phase reference pool \\
+$\mathbf{LiMgAlO_2B_2\text{-}S2}$ & \textbf{38-phase, 0~GPa} & \textbf{9.401} & $\mathbf{+134.13}$ ($+131.06$ M2) & $0.343\,\gamma\text{-}\mathrm{LiAlO_2} + 0.229\,\mathrm{MgO} + 0.229\,\mathrm{LiB_3} + 0.143\,\mathrm{MgB_4} + 0.057\,\mathrm{Al}$ \\
+$\mathrm{LiMgAlO_2B_2\text{-}S2}$ & 10 / 20 / 30~GPa & 8.786 / 8.331 / 7.966 & $+142.81 / +173.15 / +200.24$ & $0.571\,\alpha\text{-}\mathrm{LiAlO_2} + 0.429\,\mathrm{MgB_2}$ \\
+$\mathrm{Li_2AlO_2B_2\text{-}S2}$ & 22 $\to$ 38-phase, 0~GPa & 9.087 & $+118.59 \to +177.83$ & $0.476\,\gamma\text{-}\mathrm{LiAlO_2} + 0.381\,\mathrm{LiB_3} + 0.119\,\mathrm{Li_5AlO_4} + 0.024\,\mathrm{LiAl}$ \\
+$\mathrm{Li_2AlO_2B_2\text{-}S2}$ & 10 / 20 / 30~GPa & 8.405 / 7.912 / 7.527 & $+181.12 / +206.23 / +235.57$ & $\alpha\text{-}\mathrm{LiAlO_2} + \mathrm{LiB_3/AlB_2} + \mathrm{Li_2O} + \mathrm{LiAl/\alpha\text{-}B_{12}}$ \\
+$\mathrm{NaMgAlO_2B_2\text{-}S2}$ & 22 $\to$ 38-phase, 0~GPa & 10.576 & $+161.34 \to +161.34$ & $0.571\,\mathrm{NaAlO_2} + 0.429\,\mathrm{MgB_2}$ \\
+\bottomrule
+\end{tabularx}
+\begin{tablenotes}[flushleft]
+\scriptsize
+\item Note: Of 16 newly queried quaternary/quinary competitors in Module~1, 15 converged cleanly (\texttt{completed\_accepted}) and 1 ($\mathrm{Li_3BO_3}$ in $P2_1/c$, 28~atoms) reached the 902~s wall limit (\texttt{attempt\_incomplete\_or\_failed}) and is excluded from the final LP hull.
+\end{tablenotes}
+\end{threeparttable}
+\end{table}
+
+\begin{table}[htbp]
+\centering
+\begin{threeparttable}
+\caption{Full Gaussian broadening scan of isotropic Allen--Dynes $T_c$ ($\mu^* = 0.10$, in K).}
+\label{tab:s3}
+\scriptsize
+\renewcommand{\arraystretch}{1.12}
+\begin{tabularx}{\linewidth}{@{}Ycccccc@{}}
+\toprule
+\textbf{Pipeline} & $\boldsymbol{\sigma = 0.005}$\tnote{*} & $\boldsymbol{0.010}$ & $\mathbf{0.015}$ \textbf{(Anchor)} & $\boldsymbol{0.020}$ & $\boldsymbol{0.025}$ & $\boldsymbol{0.030\,\mathrm{Ry}}$ \\
+\midrule
+\texttt{ref\_MgB2} (PBE $4\times4\times2$) & 54.04 & 28.13 & \textbf{23.90} & 20.48 & 17.56 & 15.21 \\
+\texttt{ref\_MgB2} (PBEsol-ONCV $4\times4\times2$) & 46.82 & 22.59 & \textbf{18.29} & 15.26 & 12.93 & 11.13 \\
+$\mathrm{LiMgAlO_2B_2\text{-}S2}$ (PBE $3\times3\times1$) & 165.65 & 69.64 & \textbf{38.27} & 24.45 & 14.98 & 8.84 \\
+$\mathrm{LiMgAlO_2B_2\text{-}S2}$ (PBEsol-ONCV $3\times3\times1$) & 159.72 & 79.74 & \textbf{38.86} & 22.21 & 13.35 & 8.06 \\
+$\mathbf{LiMgAlO_2B_2\text{-}S2}$ \textbf{(PBE 3D $3\times3\times2$)} & 167.37 & 71.02 & \textbf{42.31} & 28.50 & 18.18 & 11.22 \\
+$\mathrm{Li_2AlO_2B_2\text{-}S2}$ (PBE $3\times3\times1$, diag.) & 208.16 & 96.65 & 62.10 & 50.88 & 47.15 & 45.64 \\
+$\mathrm{Li_2AlO_2B_2\text{-}S2}$ (PBEsol $3\times3\times1$, diag.) & 162.75 & 73.18 & 57.73 & 50.08 & 46.39 & 44.62 \\
+\bottomrule
+\end{tabularx}
+\begin{tablenotes}[flushleft]
+\scriptsize
+\item[*] Values at $\sigma = 0.005\,\mathrm{Ry}$ are documented explicitly as finite-$k$-mesh double-delta undersampling artifacts (visibly affecting \texttt{ref\_MgB2} as well) and are not used as physical $T_c$ predictions.
+\end{tablenotes}
+\end{threeparttable}
+\end{table}
+
+\begin{table}[htbp]
+\centering
+\caption{Complete direct DFPT high-symmetry lowest phonon frequencies of $\mathrm{LiMgAlO_2B_2\text{-}S2}$ versus $\mathrm{Li_2AlO_2B_2\text{-}S2}$ ($\mathrm{cm^{-1}}$).}
+\label{tab:s4}
+\scriptsize
+\setlength{\tabcolsep}{3.5pt}
+\renewcommand{\arraystretch}{1.12}
+\begin{tabularx}{\linewidth}{@{}L{3.6cm}CCCC@{}}
+\toprule
+\textbf{High-Symmetry $\mathbf{q}$-Point} & $\mathbf{LiMgAlO_2B_2\text{-}S2}$ \newline {\tiny (PBE-SSSP)} & $\mathbf{LiMgAlO_2B_2\text{-}S2}$ \newline {\tiny (PBEsol-ONCV)} & $\mathbf{Li_2AlO_2B_2\text{-}S2}$ \newline {\tiny (PBE-SSSP)} & $\mathbf{Li_2AlO_2B_2\text{-}S2}$ \newline {\tiny (PBEsol-ONCV)} \\
+\midrule
+$\Gamma = (0,0,0)$ (\texttt{asr='crystal'}) & $+113.66 / +115.11$ & $+94.79$ & $+103.36 / +101.75$ & $+67.26$ \\
+$q_2 = (\tfrac{1}{3}, 0, 0)$ & $+157.04 / +156.95$ & $+165.01$ & $+132.80$ & $+106.03$ \\
+$K = (\tfrac{1}{3}, \tfrac{1}{3}, 0)$ & $+236.34 / +236.36$ & $+251.31$ & $+275.48$ & $+284.00$ \\
+$M = (\tfrac{1}{2}, 0, 0)$ & $\mathbf{+180.74}$ & $\mathbf{+190.42}$ & $\mathbf{-257.80}$ ($\mathrm{B_2}$ buckling) & \textit{Not run (falsified)} \\
+$A = (0, 0, \tfrac{1}{2})$ & $\mathbf{+62.58 / +62.97}$ & $\mathbf{+47.97}$ & $+81.76$ & $\mathbf{-31.32}$ (shear) \\
+$q_4 = (\tfrac{1}{3}, 0, \tfrac{1}{2})$ (3D) & $\mathbf{+156.21}$ & --- & --- & --- \\
+$H = (\tfrac{1}{3}, \tfrac{1}{3}, \tfrac{1}{2})$ (3D) & $\mathbf{+235.09}$ & --- & --- & --- \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\begin{table}[htbp]
+\centering
+\caption{Spectroscopic and diffraction anti-$\mathrm{MgB_2}$ fingerprints of $\mathrm{LiMgAlO_2B_2\text{-}S2}$.}
+\label{tab:s5}
+\scriptsize
+\setlength{\tabcolsep}{3.5pt}
+\renewcommand{\arraystretch}{1.12}
+\begin{tabularx}{\linewidth}{@{}L{2.25cm}L{5.35cm}L{3.95cm}Y@{}}
+\toprule
+\textbf{Probe} & \textbf{Diagnostic Signature of $\mathrm{LiMgAlO_2B_2\text{-}S2}$} & \textbf{Pure $\mathrm{MgB_2}$ Impurity Behavior} & \textbf{Archival JSON Source} \\
+\midrule
+\textbf{XRD (Cu~$K\alpha$)} & $(001)$ at $10.36^\circ$ ($I=100$, $d=8.541\,\text{\AA}$); $(002)$ $20.80^\circ$; $(10\bar{1}2)$ $40.82^\circ$ & Zero peaks $<18^\circ$ (lowest $25.2^\circ$, strongest $42.58^\circ$) & \nolinkurl{data/xrd_fingerprints_limgalo2b2_li2alo2b2.json} \\
+\textbf{Raman / IR ($C_{3v}$)} & Softened $E$ ($489.8\,\mathrm{cm^{-1}}$, 99.2\% B), $A_1$ ($741.3\,\mathrm{cm^{-1}}$, 99.8\% B), $[\mathrm{AlO_2}]^-$ ($212.0, 484.5, 638.4\,\mathrm{cm^{-1}}$) & Single $E_{2g}$ peak ($\sim 620\,\mathrm{cm^{-1}}$); $741\,\mathrm{cm^{-1}}$ $A_1$ strictly forbidden & \nolinkurl{data/raman_ir_fingerprints_limgalo2b2.json} \\
+\textbf{Partial Isotope Shifts} & $\alpha_{\mathrm{B}}=0.256$, $\alpha_{\mathrm{Li}}=0.077$ ($+0.5\text{--}0.7\,\mathrm{K}$ for $^7\mathrm{Li}\to{}^6\mathrm{Li}$), $\alpha_{\mathrm{O}}=0.027$ & $\alpha_{\mathrm{Li}} \equiv 0$, $\alpha_{\mathrm{O}} \equiv 0$ ($\Delta T_c \equiv 0$) & \nolinkurl{data/isotope_and_mode_decomposition_limgalo2b2.json} \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\end{document}

@@ -73,7 +73,10 @@ strong-bond-metallization-limgalo2b2/
 ├── SHA256SUMS                             # Cryptographic checksums for all archived files
 ├── manuscript/
 │   ├── manuscript_v1_scientific_reports.md    # v1.0 Scientific Reports manuscript (English)
-│   └── supplementary_information_v1.md        # Supplementary Notes S1–S4 & Tables S1–S5
+│   ├── manuscript_v1_scientific_reports.pdf   # Compiled Scientific Reports PDF (13 pages, wlscirep)
+│   ├── supplementary_information_v1.md        # Supplementary Notes S1–S4 & Tables S1–S5
+│   ├── supplementary_v1_scientific_reports.pdf # Compiled separate Supplementary Information PDF (4 pages)
+│   └── latex/                                 # Complete Scientific Reports LaTeX sources, .bbl & vector PDF figures
 ├── structures/                            # 7 relaxed reproducible CIF structures (PBE & PBEsol)
 ├── data/                                  # 19 path-sanitized frozen JSON/CSV primary datasets
 ├── protocols/                             # GOAL.md v5 (English), Strategy v6, design card template

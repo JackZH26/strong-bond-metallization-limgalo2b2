@@ -164,7 +164,7 @@ Phase-II runs were orchestrated via `scripts/engine_v6/` (`4 MPI ranks, -nk 4, O
 ## References
 
 1. Oganov, A. R., Pickard, C. J., Zhu, Q. & Needs, R. J. Structure prediction drives materials discovery. *Nat. Rev. Mater.* **4**, 331–348 (2019).
-2. Gibson, J. B. *et al.* BEE-NET: high-throughput machine-learning-accelerated discovery of conventional superconductors. *npj Comput. Mater.* (2026); preprint at arXiv:2503.20005, https://doi.org/10.1038/s41524-026-01964-8.
+2. Gibson, J. B. *et al.* Developing a complete AI-accelerated workflow for superconductor discovery. *npj Comput. Mater.* **12**, 95 (2026). https://doi.org/10.1038/s41524-026-01964-8.
 3. Xiang, T. High-temperature superconductivity: A driving force for the revolution in quantum many-body theory. *Acta Phys. Sin.* **74**, 077403 (2025). https://doi.org/10.7498/aps.74.20250313.
 4. Xiang, T. High-$T_c$ superconductivity by metallizing the $\sigma$-bonding electrons. Public lecture, Tsinghua University / Institute of Physics, Chinese Academy of Sciences (https://www.phys.tsinghua.edu.cn/info/1063/4418.htm; https://www.iop.cas.cn/rcjy/yszj/?id=588).
 5. An, J. M. & Pickett, W. E. Superconductivity of $\mathrm{MgB_2}$: Covalent bonds driven metallic. *Phys. Rev. Lett.* **86**, 4366–4369 (2001).
@@ -177,7 +177,7 @@ Phase-II runs were orchestrated via `scripts/engine_v6/` (`4 MPI ranks, -nk 4, O
 12. Prandini, G., Marrazzo, A., Castelli, I. E., Mounet, N. & Marzari, N. Precision and efficiency in solid-state pseudopotential calculations. *npj Comput. Mater.* **4**, 72 (2018).
 13. van Setten, M. J. *et al.* The PseudoDojo: Training and grading a 85 element optimized norm-conserving Vanderbilt pseudopotential table. *Comput. Phys. Commun.* **226**, 39–54 (2018).
 14. Sun, H. *et al.* Signatures of superconductivity near 80 K in a nickelate under high pressure. *Nature* **621**, 493–498 (2023).
-15. Persson, P. O. Å. *et al.* Nanostructural and chemical characterization of $\mathrm{Ti_2Al(O,N)}$ thin films. *Thin Solid Films* **519**, 2421–2425 (2011).
+15. Persson, P. O. Å., Höglund, C., Birch, J. & Hultman, L. $\mathrm{Ti_2Al(O,N)}$ formation by solid-state reaction between substoichiometric TiN thin films and $\mathrm{Al_2O_3}$ (0001) substrates. *Thin Solid Films* **519**, 2421–2425 (2011). https://doi.org/10.1016/j.tsf.2010.12.002.
 16. Golubov, A. A. *et al.* Specific heat of $\mathrm{MgB_2}$ in a one- and a two-band model from first-principles calculations. *J. Phys.: Condens. Matter* **14**, 1353–1360 (2002).
 17. Choi, H. J., Roundy, D., Sun, H., Cohen, M. L. & Louie, S. G. The origin of the anomalous superconducting properties of $\mathrm{MgB_2}$. *Nature* **418**, 758–760 (2002).
 18. Perdew, J. P., Burke, K. & Ernzerhof, M. Generalized gradient approximation made simple. *Phys. Rev. Lett.* **77**, 3865–3868 (1996).
