@@ -1,26 +1,26 @@
 \begin{table}[htbp]\centering
-\caption{$\Gamma$ optical modes of LiMgAlO$_2$B$_2$--S2.}
-\small\renewcommand{\arraystretch}{1.18}\setlength{\tabcolsep}{4pt}
-\begin{tabularx}{\linewidth}{@{}ccccY@{}}\toprule
-Mode & $C_{3v}$ irrep & Frequency (cm$^{-1}$) & Local $\lambda_{\Gamma\nu}$ & Raman / IR \\ \midrule
-4 & E & 113.66 & 0.1210 & Allowed / allowed \\
-5 & E & 113.66 & 0.1210 & Allowed / allowed \\
-6 & E & 211.97 & 0.0550 & Allowed / allowed \\
-7 & E & 211.97 & 0.0550 & Allowed / allowed \\
-8 & A1 & 284.09 & 0.0395 & Allowed / allowed \\
-9 & E & 290.60 & 0.0240 & Allowed / allowed \\
-10 & E & 290.60 & 0.0240 & Allowed / allowed \\
-11 & A1 & 423.92 & 0.2201 & Allowed / allowed \\
-12 & E & 457.09 & 0.0152 & Allowed / allowed \\
-13 & E & 457.09 & 0.0152 & Allowed / allowed \\
-14 & A1 & 470.88 & 0.0180 & Allowed / allowed \\
-15 & E & 484.49 & 0.0053 & Allowed / allowed \\
-16 & E & 484.49 & 0.0053 & Allowed / allowed \\
-17 & E & 489.78 & 4.2396 & Allowed / allowed \\
-18 & E & 489.78 & 4.2396 & Allowed / allowed \\
-19 & A1 & 600.42 & 0.1131 & Allowed / allowed \\
-20 & A1 & 638.43 & 0.0093 & Allowed / allowed \\
-21 & A1 & 741.33 & 0.0056 & Allowed / allowed \\
+\caption{Eigenvector-matched $\Gamma$ optical modes of $\mathrm{LiMgAlO_2B_2}$--S2 across $12\times12\times4$ and $9\times9\times4$ Sternheimer SCF meshes.}
+\small\renewcommand{\arraystretch}{1.16}\setlength{\tabcolsep}{4pt}
+\begin{tabularx}{\linewidth}{@{}cccccccY@{}}\toprule
+$\nu_{12}$ & Irrep & $\omega_{12}$ (cm$^{-1}$) & $\lambda_{\Gamma\nu}^{(12)}$ & $\nu_9$ & $\omega_9$ (cm$^{-1}$) & $\lambda_{\Gamma\nu}^{(9)}$ & Overlap \\ \midrule
+4 & $E$ & 113.66 & 0.1210 & 4 & 115.11 & 0.0274 & 0.9999 \\
+5 & $E$ & 113.66 & 0.1210 & 5 & 115.11 & 0.0258 & 0.9999 \\
+6 & $E$ & 211.97 & 0.0550 & 6 & 212.56 & 0.0101 & 0.9997 \\
+7 & $E$ & 211.97 & 0.0550 & 7 & 212.56 & 0.0098 & 0.9997 \\
+8 & $A_1$ & 284.09 & 0.0395 & 8 & 286.55 & 0.0422 & 0.9995 \\
+9 & $E$ & 290.60 & 0.0240 & 9 & 291.48 & 0.0041 & 0.9998 \\
+10 & $E$ & 290.60 & 0.0240 & 10 & 291.48 & 0.0041 & 0.9998 \\
+11 & $A_1$ & 423.92 & 0.2201 & 11 & 430.02 & 0.2666 & 0.9968 \\
+12 & $E$ & 457.09 & 0.0152 & 12 & 456.53 & 0.0084 & 0.9999 \\
+13 & $E$ & 457.09 & 0.0152 & 13 & 456.53 & 0.0084 & 0.9999 \\
+14 & $A_1$ & 470.88 & 0.0180 & 14 & 471.67 & 0.0453 & 0.9983 \\
+15 & $E$ & 484.49 & 0.0053 & 15 & 484.60 & 0.0002 & 1.0000 \\
+16 & $E$ & 484.49 & 0.0053 & 16 & 484.60 & 0.0002 & 1.0000 \\
+17 & $E$ & 489.78 & 4.2396 & 20 & 830.00 & 1.8344 & 0.9964 \\
+18 & $E$ & 489.78 & 4.2396 & 21 & 830.00 & 1.8865 & 0.9964 \\
+19 & $A_1$ & 600.42 & 0.1131 & 17 & 607.46 & 0.1384 & 0.9916 \\
+20 & $A_1$ & 638.43 & 0.0093 & 18 & 639.72 & 0.0275 & 0.9935 \\
+21 & $A_1$ & 741.33 & 0.0056 & 19 & 751.96 & 0.0081 & 0.9999 \\
 \bottomrule\end{tabularx}
-\par\smallskip\raggedright\footnotesize PBE-SSSP, $12\times12\times4$ electronic mesh, simple EPC scheme, $\sigma=0.015$ Ry. Frequencies use crystal ASR; local coupling values retain the raw mode-index convention. Degenerate E modes are listed separately. Local $\lambda_{\Gamma\nu}$ values are not Brillouin-zone-averaged contributions. Selection rules indicate symmetry permission, not spectral intensity or observability in a metal.
+\par\smallskip\raggedright\footnotesize Both PBE-SSSP calculations use crystal ASR, Fermi--Dirac SCF occupations ($0.005$ Ry) and EPC broadening $\sigma=0.015$ Ry. Columns $\nu_{12},\omega_{12},\lambda_{\Gamma\nu}^{(12)}$ are from the $12\times12\times4$ \texttt{simple}-EPC run; $\nu_9,\omega_9,\lambda_{\Gamma\nu}^{(9)}$ are from the $\Gamma$ point of the $3\times3\times2$ run ($9\times9\times4$ Sternheimer SCF, $18\times18\times8$ EPC interpolation). Overlap denotes mass-weighted polarization-subspace projection $|\langle\mathbf e_{\nu_{12}}|\mathbf P_{\nu_9}\mathbf e_{\nu_{12}}\rangle|$ (summed over degenerate $E$ partners). Modes 17--18 ($\omega_{12}=489.78$ cm$^{-1}$) and 20--21 ($\omega_9=830.00$ cm$^{-1}$) are the same in-plane B--B bond-stretching $E$ doublet ($0.9964$ overlap), shifted by Kohn-anomaly screening on the small $k_F\approx0.096\,b_1$ $\sigma$ sheet. Under $C_{3v}$ symmetry, all $A_1$ and $E$ optical modes are symmetry-permitted in both Raman and IR; observability in a metal remains subject to carrier screening.
 \end{table}

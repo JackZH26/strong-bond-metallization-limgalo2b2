@@ -47,10 +47,16 @@ def main():
    l=sum(c); wl=math.exp(sum(v*math.log(wi) for v,wi in zip(c,w))/l); w2=math.sqrt(sum(v*wi**2 for v,wi in zip(c,w))/l)
    bysig[sig]=dict(lambda_BZ=l,omega_log_K=wl,omega_2_K=w2,Tc_K={f'{mu:.2f}':ad(l,wl,w2,mu) for mu in np.arange(.10,.1601,.01)})
   systems[src.name]=dict(star_weights=stars,by_sigma=bysig,modes=modes)
- base=systems['limg_pbe_q332']['by_sigma']['0.015']; f=.8389; scans=[]
+ base=systems['limg_pbe_q332']['by_sigma']['0.015']
+ tg_dos=json.loads((ROOT/'data/twogap_eliashberg_calibration.json').read_text())['band_resolved_dos_0015Ry']['LiMgAlO2B2_S2_PBE']
+ n_tot=tg_dos['N_tot_spin_eV_cell']; tb=tg_dos['top_bands']
+ f=round(tb['13']/n_tot,4) # 0.4185: genuine continuous Gamma-A sigma cylinder (Band 13)
+ f_b12_13=round((tb['12']+tb['13'])/n_tot,4) # 0.5796: Band 12 A-pockets + Band 13 cylinder (excludes Band 14 K-H pi sheets)
+ scans=[]; scans_b12_13=[]
  for r in [1,1.25,1.5,2,2.5,2.72]:
   for t in [0,.22,.5,.8,1]:
    a,l=matrix(base['lambda_BZ'],f,r,t);scans.append(dict(r=r,t=t,matrix=a.tolist(),lambda_eff=l,Tc_K={f'{mu:.2f}':ad(l,base['omega_log_K'],base['omega_2_K'],mu) for mu in [.10,.12,.13,.15]}))
- out=dict(systems=systems,two_band_sensitivity=dict(assumed_f_sigma=f,meaning='Legacy sheet DOS fraction used as a sensitivity parameter; not an orbital projection or measured gap weight.',meaning_t='Fraction of largest non-negative interband matrix element at fixed row sums; not an impurity-scattering rate.',scans=scans))
+   a2,l2=matrix(base['lambda_BZ'],f_b12_13,r,t);scans_b12_13.append(dict(r=r,t=t,matrix=a2.tolist(),lambda_eff=l2,Tc_K={f'{mu:.2f}':ad(l2,base['omega_log_K'],base['omega_2_K'],mu) for mu in [.10,.12,.13,.15]}))
+ out=dict(systems=systems,two_band_sensitivity=dict(assumed_f_sigma=f,f_bands_12_13=f_b12_13,band_sheet_dos_fractions=dict(band12_A_pockets=round(tb['12']/n_tot,4),band13_sigma_cylinder=f,band14_KH_sheets=round(tb['14']/n_tot,4)),meaning='Band-13 Gamma-A sigma-cylinder DOS share (0.4185) on the 18x18x8 mesh (0.5796 when combined with hybridized Band-12 A-pockets), replacing the mis-indexed legacy 0.8389 sum that grouped Band 13 with Band 14 K-H pi sheets.',meaning_t='Fraction of largest non-negative interband matrix element at fixed row sums; not an impurity-scattering rate.',scans=scans,scans_bands_12_13=scans_b12_13))
  (ROOT/'data/pairing_v11.json').write_text(json.dumps(out,indent=2)+'\n');print(json.dumps(base,indent=2))
 if __name__=='__main__':main()

@@ -21,15 +21,15 @@
       },
       {
         "file": "visualizations/crystal_v11/geometry.json",
-        "sha256": "d68308025792825991d72263829e126d1e07114a087a5d61c0cc386df3c254e1"
+        "sha256": "067a3dc479158d3d5eb033026f0778fa95b42a44e59a09db41d0ef41ba290f1d"
       },
       {
         "file": "visualizations/crystal_v11/paper_figure.svg",
-        "sha256": "4e4e21aca811275f7441b02c1c62bb389aaabd021948e48e8d9dd34e4b1cc899"
+        "sha256": "d553144a89e25b17dc707a08c55a279db33ecca8846898e3dbbe5e50e555e12f"
       },
       {
         "file": "scripts/crystal_renderer_v11.js",
-        "sha256": "21b17e23e5a31b12c075d5fe25e02aad3977ad0a31b438ece5edce36c4b5cdd0"
+        "sha256": "8651bdb52d0eb8d4bf20d905c20f2d92af259fc6a0b54e154cb0d63d985a48d1"
       },
       {
         "file": "scripts/build_crystal_viewer_v11.py",
@@ -128,7 +128,7 @@
       },
       {
         "file": "visualizations/fermi_v11/paper_figure.svg",
-        "sha256": "4c79376873c96785233de993153697180b4d2d2758f613d61fcafbb0bd981569"
+        "sha256": "894263f6821028fdb091c86a1728fe38fb02124db1b9b61b69b32cc5049c7c5d"
       },
       {
         "file": "scripts/fermi_surface_mesh_v11.py",
@@ -136,7 +136,7 @@
       },
       {
         "file": "scripts/fermi_renderer_v11.js",
-        "sha256": "3f3ad8694febd88000fc8998d4f153db2fbe10df66f34a5c92bcf5e674234e9c"
+        "sha256": "1e565bd8846f214a76b8eae9f985c3a89808cd585a59d1f1887e6c5d2111cda1"
       },
       {
         "file": "scripts/build_fermi_viewer_v11.py",
@@ -173,6 +173,10 @@
       {
         "file": "data/phonon_spectra_v11.json",
         "sha256": "ffd7a507a57c3e71e45305eca5ad5949c40eae7f53841779fd6d5c744789f1ca"
+      },
+      {
+        "file": "data/kohn_anomaly_and_defects_v11.json",
+        "sha256": "b4764e6eaa26b9001bae1e30f2939589e125954b943be940d9a9e679c12d7343"
       }
     ],
     "width_mm": 180,
@@ -215,6 +219,10 @@
       {
         "file": "data/phonon_spectra_v11.json",
         "sha256": "ffd7a507a57c3e71e45305eca5ad5949c40eae7f53841779fd6d5c744789f1ca"
+      },
+      {
+        "file": "data/kohn_anomaly_and_defects_v11.json",
+        "sha256": "b4764e6eaa26b9001bae1e30f2939589e125954b943be940d9a9e679c12d7343"
       }
     ],
     "width_mm": 180,
@@ -228,7 +236,7 @@
     "sources": [
       {
         "file": "data/pairing_v11.json",
-        "sha256": "9e4a47493a3190b42f357c747c4631d5bd078d65aa1cfa1d53f6280e216c140f"
+        "sha256": "d8996917fc4d10bee31e2ab21f0ace9db47a1b284707e55a712ae73c272b56b2"
       }
     ],
     "width_mm": 180,
@@ -265,6 +273,10 @@
       {
         "file": "data/raman_ir_fingerprints_limgalo2b2.json",
         "sha256": "ecb387374d47171abcd74ca4ca3e2b4713a7c8e580840be310d68e73e8496f90"
+      },
+      {
+        "file": "data/kohn_anomaly_and_defects_v11.json",
+        "sha256": "b4764e6eaa26b9001bae1e30f2939589e125954b943be940d9a9e679c12d7343"
       }
     ],
     "width_mm": 180,
@@ -306,7 +318,7 @@
     "sources": [
       {
         "file": "data/pairing_v11.json",
-        "sha256": "9e4a47493a3190b42f357c747c4631d5bd078d65aa1cfa1d53f6280e216c140f"
+        "sha256": "d8996917fc4d10bee31e2ab21f0ace9db47a1b284707e55a712ae73c272b56b2"
       }
     ],
     "width_mm": 180,
@@ -320,11 +332,15 @@
     "sources": [
       {
         "file": "data/pairing_v11.json",
-        "sha256": "9e4a47493a3190b42f357c747c4631d5bd078d65aa1cfa1d53f6280e216c140f"
+        "sha256": "d8996917fc4d10bee31e2ab21f0ace9db47a1b284707e55a712ae73c272b56b2"
       },
       {
         "file": "data/phonon_spectra_v11.json",
         "sha256": "ffd7a507a57c3e71e45305eca5ad5949c40eae7f53841779fd6d5c744789f1ca"
+      },
+      {
+        "file": "data/kohn_anomaly_and_defects_v11.json",
+        "sha256": "b4764e6eaa26b9001bae1e30f2939589e125954b943be940d9a9e679c12d7343"
       }
     ],
     "width_mm": 180,
@@ -338,7 +354,7 @@
     "sources": [
       {
         "file": "data/pairing_v11.json",
-        "sha256": "9e4a47493a3190b42f357c747c4631d5bd078d65aa1cfa1d53f6280e216c140f"
+        "sha256": "d8996917fc4d10bee31e2ab21f0ace9db47a1b284707e55a712ae73c272b56b2"
       }
     ],
     "width_mm": 180,

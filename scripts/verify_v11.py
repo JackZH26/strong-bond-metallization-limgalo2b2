@@ -27,9 +27,10 @@ def main():
   if tag!='li2_pbe_q331':assert d['min_path_cm1']>-.5
  base=p['systems']['limg_pbe_q332']['by_sigma']['0.015']
  assert abs(base['Tc_K']['0.10']-42.305147)<1e-5
+ assert abs(p['two_band_sensitivity']['assumed_f_sigma']-0.4185)<1e-4
  for r in [1,1.2,2.72,5]:
   for t in np.linspace(0,1,21):
-   for f in [.1,.43,.5588,.8389,.95]:
+   for f in [.1,.4185,.5588,.5796,.95]:
     a,eff=matrix(base['lambda_BZ'],f,r,t)
     assert np.min(a)>-1e-12
     assert abs(f*a[0].sum()+(1-f)*a[1].sum()-base['lambda_BZ'])<1e-12
@@ -58,5 +59,11 @@ def main():
  for fn,rec in load('public_provenance_v11')['files'].items():assert hashlib.sha256((ROOT/fn).read_bytes()).hexdigest()==rec['distributed_sha256']
  for f in (ROOT/'manuscript/latex/tables_v11').glob('*.tex'):
   raw=f.read_bytes();assert b'\t' not in raw and b'\r' not in raw,f
- print('PASS: meshes, spectral integrals, pairing conservation, LP hull, matched DOS, figure sources and table encoding.')
+ k=load('kohn_anomaly_and_defects_v11')
+ assert len(k['gamma_eigenvector_matched_modes'])==18
+ assert min(m['subspace_overlap'] for m in k['gamma_eigenvector_matched_modes'])>0.99
+ assert abs(k['polar_C3v_band_topology']['band12_Gamma_to_A_dispersion_eV']-0.7536)<1e-3
+ assert k['q_star_phase_space_sigma0015']['stars']['iq3']['sum_lambda_q']==0.0
+ assert k['q_star_phase_space_sigma0015']['stars']['iq4']['sum_lambda_q']==0.0
+ print('PASS: meshes, spectral integrals, pairing conservation, Kohn/C3v/defect provenance, LP hull, matched DOS, figure sources and table encoding.')
 if __name__=='__main__':main()

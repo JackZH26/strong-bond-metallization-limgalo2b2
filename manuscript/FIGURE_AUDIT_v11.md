@@ -24,16 +24,19 @@ The revised manuscript contains **seven main figures and one main table**, meeti
 
 ## Material corrections made during the audit
 
-- Genuine B px+py fractions of total DOS are 55.88% (LiMg), 38.77% (MgB2) and 66.44% (Li2), using one projection convention. The old 83.89% band-index fraction is not orbital purity. A deformation-potential proxy is not used as PDOS.
-- The exported pool has 38 entries, of which 27 are composition-compatible with Li–Mg–Al–O–B. The LiMg finite-pool distance remains 134.13 meV/atom. Exhaustiveness and universal convergence of every inherited entry are not claimed.
-- The matched mixed/ordered DOS ratio is 0.90467. Both use the same mesh and kernel. The earlier approximately 22% loss compared unlike broadenings.
+- Genuine B px+py fractions of total DOS are 55.88% (LiMg), 38.77% (MgB2) and 66.44% (Li2), using one projection convention. On the 18x18x8 mesh at 0.015 Ry Fermi-Dirac width, individual sheet shares are Band 12 (A-pockets): 16.10%, Band 13 (Gamma-A sigma cylinder): 41.85%, and Band 14 (K-H pi sheets): 42.04%. The old 83.89% sum erroneously grouped Band 13 with Band 14, and is replaced by f = 0.4185 (and f = 0.5796 for Bands 12+13) in the two-band sensitivity exercise (Fig. S10).
+- The exported pool has 38 entries, of which 27 are composition-compatible with Li–Mg–Al–O–B. The LiMg finite-pool distance remains 134.13 meV/atom (131.06 to 200.24 meV/atom on the internally matched 22-phase variable-cell compression set across 0–30 GPa). Exhaustiveness and universal convergence of every inherited entry are not claimed.
+- The matched mixed/ordered DOS ratio is 0.90467. Both use the same mesh and kernel. Across protocols, per-spin N(EF) varies from 0.1452 (2x2x1 defect supercell, 3x3x2 k-mesh missing the small-kF sigma cylinder) to 0.2580–0.2602 (converged 18x18x8 mesh), 0.3257 (2x1x1 ordered supercell, 6x12x4) and 0.4466 (12x12x4 Marzari-Vanderbilt cold smearing near the 0.094 eV C3v avoided-crossing shoulder). In 2x2x1 defect supercells, neutral VO collapses DOS to ~0.003, whereas isovalent Li/Al (-0.121 eV, DOS 0.1209, -16.7%) and Li/Mg (-0.133 eV, DOS 0.1724, +18.7%) both remain metallic on the coarse supercell mesh.
 - Mixed-cell Gamma phonons remain incomplete at the wall-time limit. No positive stability result, disorder EPC or disorder Tc is inferred.
 - Native 500-bin spectral integration gives lambda=0.7644 versus direct-star 0.8021. Curves retain their native normalization and the difference is disclosed.
 - The primary Tc values use the computed second moment, giving 42.31/36.71/34.03/28.92 K at mu*=0.10/0.12/0.13/0.15. They are conditional estimates, not rigorous lower bounds.
 - The two-band scenario enforces positivity, detailed balance and the fixed weighted row sum. It is not an Eliashberg solution or an impurity-scattering calculation.
 - Atomic displacement participation is not a unique elemental EPC decomposition. No exact partial isotope exponent or quantum anharmonic robustness is claimed from it.
 - Finite q-grid stability is identified as sampled harmonic evidence. Direct Li2 instability is displayed beside the misleading coarse-grid interpolation.
-- Nagamatsu et al.'s 2001 MgB2 experimental discovery is included in the bibliography.
+- Eigenvector subspace projection (`scripts/reproduce_kohn_and_defects_v11.py`, `data/kohn_anomaly_and_defects_v11.json`) reconciles the 12x12x4 Gamma B-B E doublet (489.78 cm^-1) in Table S4 / Fig. S11b with the 9x9x4 Sternheimer-SCF Gamma/A B-B E doublet (830.00 / 830.11 cm^-1) in Fig. 5a (0.9964 overlap; <=10.6 cm^-1 shift in all other 16 optical modes), and documents the 2kF ≈ 0.192 b1 kinematic cutoff and q = 0 double-Gaussian 1/sigma scaling.
+- Main text and Fig. 3 / Fig. 4 captions accurately identify Band 12 as closed 3D A-centered pockets produced by symmetry-allowed polar C3v sigma-interlayer avoided crossings (0.082-0.094 eV near EF), alongside one Gamma-A cylinder (Band 13) and six K-H sheets (Band 14).
+- Both Cartesian displacement norms |u|^2 and mass-weighted polarization norms |e|^2 are displayed in Fig. S9; Phase I vs. Phase II CPU core-hours (92.65 vs. 159.80 core-h) are shown alongside wall-hours in Fig. 1 and Fig. S2; 2x2x1 defect supercell parameters and Springer Nature LLM disclosures are included in Methods.
+- Nagamatsu et al.'s 2001 MgB2 experimental discovery is included in the bibliography with corrected capitalization (`39 {K}`).
 
 ## Presentation and reproducibility
 

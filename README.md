@@ -44,12 +44,14 @@ The revision adds genuine `projwfc.x` PDOS, complete-path bands and eigenvalue-d
 | Quantity | Current interpretation |
 |---|---|
 | B px+py / total DOS at EF | 55.88% for LiMg; 38.77% for MgB₂ with the same projection convention. The legacy 83.89% selected-band fraction is different. |
-| Native spectral λ | 0.7644 from 500-bin tetrahedron integration versus direct-star 0.8021; no rescaling conceals the difference. |
-| Competing phases | 38 exported entries, 27 composition-compatible with Li–Mg–Al–O–B; the pool is not exhaustive. |
-| Periodic 50/50 Li/Mg exchange | Matched DOS ratio 0.90467 and energy change −4.36 meV/atom. Gamma phonons remain incomplete. |
-| Two-band model | Constrained phenomenological sensitivity only; not an anisotropic Eliashberg solution or a calibrated primary prediction. |
-| Atomic mode participation | Describes coupled atomic motion; does not establish exact elemental EPC or isotope exponents. |
-| Model/harness history | Observational record; changing model and harness together does not isolate a model-performance effect. |
+| Polar C3v Fermi topology | Symmetry-allowed σ–interlayer avoided crossings (0.082–0.094 eV near EF) gap one Γ-centered cylinder near kz = 0 into closed 3D A-centered pockets (Band 12, 16.1% of N(EF)), alongside one Γ–A σ cylinder (Band 13, 41.9%) and six K–H π sheets (Band 14, 42.0%); the legacy 83.89% sum grouped Bands 13 and 14. |
+| Γ/A B–B E Kohn anomaly | Eigenvector-matched (0.9964 overlap) B–B bond-stretching E doublet shifts from 830.0 cm⁻¹ (9×9×4 Sternheimer SCF) to 489.8 cm⁻¹ (12×12×4) at Γ and 631.5 cm⁻¹ (8×8×4) at A due to small-kF (0.096 b1 along Γ–M; 0.078 b1 along Γ–K) screening, with non-adiabatic dynamical screening active below qNA ≈ 0.018–0.031 b1. |
+| Native spectral λ & 2kF phase space | 0.7644 from 500-bin tetrahedron integration versus direct-star 0.8021 (unrescaled); q = (1/3,0,qz) stars carry zero coupling because 2kF ≈ 0.192 b1 < 1/3 b1 (~13.3% 2D BZ disk area), while q = 0, A double Gaussians scale as 1/σ. |
+| Competing phases & defects | Strict lower-bound LP distance Ehull ≥ +134.13 meV/atom over 27 Li–Mg–Al–O–B entries; 2×2×1 defect cells give positive VO (+0.59 to +6.52 eV; ≥ +1.14 eV at Al/Al2O3 reduction) and Li-rich VLi (+1.71 eV), whereas Li/Mg (−0.133 eV, +18.7% supercell DOS) and Li/Al (−0.121 eV, −16.7% supercell DOS) antisites are exothermic. |
+| Periodic 50/50 Li/Mg exchange | Matched DOS ratio 0.90467 and energy change −4.36 meV/atom; enthalpy, configurational entropy and thin-film electrostatics favor centrosymmetric-average mixing across B₂. Gamma phonons remain incomplete. |
+| Two-band model | Constrained phenomenological sensitivity using genuine Band-13 σ-cylinder weight f = 0.4185 (and Band 12+13 f = 0.5796); not an anisotropic Eliashberg solution or a calibrated primary prediction. |
+| Atomic mode participation | Both Cartesian |u|² (67.3% B, 20.1% Li) and mass-weighted |e|² (68.7% B, 15.0% Li) place >91% of Li-coupled motion in 400–600 cm⁻¹; neither gives exact isotope exponents. |
+| Model/harness history | Observational record (Phase I: 92.65 wall-h / 92.65 core-h on 1 MPI; Phase II: 39.96 wall-h / 159.80 core-h on 4 MPI); changing model and harness together does not isolate LLM capability. |
 
 Further work is needed on joint k/q/broadening convergence, mixed-cell phonons, disorder EPC/scattering, anisotropic pairing, mass derivatives, anharmonicity and additional competing phases. The Li₂ analogue is a negative control because direct M/A tests find unstable modes.
 
@@ -61,6 +63,7 @@ Use Python with NumPy, SciPy, ASE, spglib, Matplotlib, scikit-image and CairoSVG
 python scripts/reproduce_electronic_v11.py
 python scripts/reproduce_pairing_v11.py
 python scripts/reproduce_hull_v11.py
+python scripts/reproduce_kohn_and_defects_v11.py
 python scripts/generate_tables_v11.py
 python scripts/generate_figures_v11.py
 python scripts/verify_v11.py

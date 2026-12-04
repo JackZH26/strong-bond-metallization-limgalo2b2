@@ -118,8 +118,7 @@ const CrystalScene = (() => {
     s+=text(850,541,'Γ–M–K–Γ–A–L–H–A',16,'text-anchor="middle"');
     s+=text(850,565,'Reciprocal coordinates: 2π/a',14,'text-anchor="middle"');
     let x=285;s+=`<defs>${defs('legend')}</defs>`;for(let [el0,e] of Object.entries(E)){s+=`<circle cx="${x}" cy="615" r="8.8" fill="url(#legend${el0})"/>`+text(x+16,621,el0,16);x+=95;}
-    s+=text(20,642,'Selected B–B and Al–O links; atomic radii are illustrative.',12,'style="fill:#65717e"');
-    return root(1080,654,s,'#ffffff',true);
+    return root(1080,636,s,'#ffffff',true);
   }
   function interactiveSVG(w,h,opt) {
     let v=view({x:w*.10,y:h*.06,w:w*.72,h:h*.83},{...opt,id:'live'}),s=v.svg;

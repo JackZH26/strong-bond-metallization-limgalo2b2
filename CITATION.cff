@@ -2,19 +2,19 @@ cff-version: 1.2.0
 message: "If you use this dataset, crystal structures, verification scripts, or closed-loop protocol, please cite this archival release and the associated manuscript."
 type: dataset
 title: "From Strong-Bond Metallization to LiMgAlO2B2: Mechanistic Large Language Model and Lightweight DFT Co-Design of Polar Aluminum-Oxyboride Superconductor Candidates"
-version: "1.0.0"
+version: "1.1.0"
 date-released: "2026-12-03"
-doi: "10.5281/zenodo.24770794"
+doi: "10.5281/zenodo.24770793"
 identifiers:
   - type: doi
-    value: "10.5281/zenodo.24770794"
-    description: "Version v1.0.0 Zenodo archive"
-  - type: doi
     value: "10.5281/zenodo.24770793"
-    description: "Concept DOI representing all versions on Zenodo"
+    description: "Concept DOI resolving to the latest Zenodo release (including v1.1.0)"
+  - type: doi
+    value: "10.5281/zenodo.24770794"
+    description: "Immutable historical v1.0.0 Zenodo snapshot"
 license: "CC-BY-4.0"
 repository-code: "https://github.com/JackZH26/strong-bond-metallization-limgalo2b2"
-url: "https://doi.org/10.5281/zenodo.24770794"
+url: "https://doi.org/10.5281/zenodo.24770793"
 authors:
   - family-names: "Zhou"
     given-names: "Jian"
@@ -27,13 +27,15 @@ keywords:
   - "aluminum oxyboride"
   - "density functional theory"
   - "electron-phonon coupling"
+  - "Kohn anomaly"
   - "large language model"
   - "closed-loop materials discovery"
   - "Quantum ESPRESSO"
 abstract: >-
-  Frozen public archival dataset, crystal structures (CIF), Quantum ESPRESSO
-  reference inputs, 765-run desktop compute ledger, closed-loop agent protocols,
-  verification scripts, publication-grade figures, and v1.0 Scientific Reports
-  manuscript supporting the theoretical discovery and independent cross-method
-  verification of polar hexagonal LiMgAlO2B2-S2 (P3m1 #156) and the systematic
-  falsification of competing aluminum-oxide-based routes.
+  Public v1.1 archival dataset, crystal structures (CIF), Quantum ESPRESSO
+  reference inputs, full-path electronic band/PDOS/3D Fermi-surface archives,
+  raw DFPT dynamical matrices, eigenvector-matched Kohn-anomaly and 2x2x1
+  defect provenance records, 765-run desktop compute ledger, closed-loop
+  protocols, verification scripts, publication-grade figures, and revised v1.1
+  Scientific Reports manuscript evaluating the polar layered candidate
+  LiMgAlO2B2-S2 (P3m1 #156).

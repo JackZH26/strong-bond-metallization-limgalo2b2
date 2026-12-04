@@ -1,11 +1,23 @@
 {
-  "title": "From Strong-Bond Metallization to LiMgAlO2B2: Frozen First-Principles Dataset, Structures, Protocols, and Verification Scripts (v1.0)",
+  "title": "From Strong-Bond Metallization to LiMgAlO2B2: Mechanistic Large Language Model and Lightweight DFT Co-Design of Polar Aluminum-Oxyboride Superconductor Candidates (v1.1)",
   "upload_type": "dataset",
-  "description": "Public archival dataset and reproducible software bundle supporting the manuscript 'From Strong-Bond Metallization to LiMgAlO2B2: Mechanistic Large Language Model and Lightweight DFT Co-Design of Polar Aluminum-Oxyboride Superconductor Candidates' (target journal: Scientific Reports). Includes relaxed PBE-SSSP and PBEsol-ONCVPSP crystal structures (CIF), 3D 3x3x2 and zone-boundary DFPT+EPC results, MgB2-calibrated two-gap Eliashberg sensitivity tables, 38-phase convex hull and 0-30 GPa enthalpy curves, defect/disorder audits, XRD/Raman/isotope anti-MgB2 fingerprints, a sanitized 765-run Mac mini M4 Pro compute ledger, transferable GOAL.md v5 and Strategy v6 closed-loop protocols, and zero-dependency verification and figure-generation scripts.",
+  "description": "Revised v1.1 public archival dataset and deterministic reproduction software supporting the manuscript 'From Strong-Bond Metallization to LiMgAlO2B2: Mechanistic Large Language Model and Lightweight DFT Co-Design of Polar Aluminum-Oxyboride Superconductor Candidates' (target journal: Scientific Reports). Includes relaxed PBE-SSSP and PBEsol-ONCVPSP crystal structures (CIF), full-path electronic band structures, Lowdin orbital-projected DOS, symmetry-completed marching-cubes 3D Fermi surfaces, raw DFPT dynamical matrices and native tetrahedron Eliashberg spectra, eigenvector-matched Gamma/A Kohn-anomaly and non-adiabatic phase-space audits, constrained phenomenological two-band sensitivity bounds, 27-reference finite-pool LP convex-hull lower bounds, 0-30 GPa compression enthalpies, 2x2x1 point-defect and cation-antisite supercell provenance, a sanitized 765-run Mac mini M4 Pro compute ledger (wall-hours and CPU core-hours), transferable scientific contracts, and automated invariant/checksum verification scripts.",
   "creators": [
     {
       "name": "Zhou, Jian",
       "affiliation": "JZ Institute of Science"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.24770794",
+      "relation": "isNewVersionOf",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.24770793",
+      "relation": "isVersionOf",
+      "scheme": "doi"
     }
   ],
   "keywords": [
@@ -16,6 +28,7 @@
     "DFT",
     "DFPT",
     "electron-phonon coupling",
+    "Kohn anomaly",
     "large language models",
     "closed-loop materials discovery",
     "Quantum ESPRESSO",
@@ -24,6 +37,6 @@
   "license": "cc-by-4.0",
   "access_right": "open",
   "language": "eng",
-  "version": "1.0.0",
-  "notes": "Frozen research data snapshot as of 2026-12-03T04:55Z. Code in scripts/ is additionally licensed under MIT."
+  "version": "1.1.0",
+  "notes": "Revised v1.1 archival package (2026-12-03), superseding v1.0 interpretations while preserving all frozen v1.0 provenance records. Code in scripts/ is additionally licensed under MIT."
 }

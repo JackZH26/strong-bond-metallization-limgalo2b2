@@ -33,9 +33,12 @@
 \newcolumntype{C}{>{\Centering\arraybackslash}X}
 \newcolumntype{Y}{>{\RaggedRight\arraybackslash}X}
 
-% Supplementary Table numbering: Supplementary Table S1, S2, ...
+% Supplementary numbering: S1, S2, ... across tables, figures and equations
 \renewcommand{\tablename}{Supplementary Table}
 \renewcommand{\thetable}{S\arabic{table}}
+\renewcommand{\figurename}{Supplementary Figure}
+\renewcommand{\thefigure}{S\arabic{figure}}
+\renewcommand{\theequation}{S\arabic{equation}}
 
 % Section styling matching Scientific Reports main manuscript
 \titleformat{\section}{\large\sffamily\bfseries}{}{0em}{}
@@ -43,25 +46,29 @@
 
 \pagestyle{fancy}
 \fancyhf{}
-\lhead{\footnotesize\sffamily\color{gray} Supplementary Information --- Strong-Bond Metallization to LiMgAlO2B2}
+\lhead{\footnotesize\sffamily\color{gray} Supplementary Information --- Strong-Bond Metallization to LiMgAlO$_2$B$_2$}
 \rhead{\footnotesize\sffamily\color{gray} Zhou (JZ Institute of Science)}
-\rfoot{\small\sffamily\bfseries S\thepage/\pageref{LastPage}}
+\rfoot{\small\sffamily\bfseries S\thepage/S\pageref{LastPage}}
 \renewcommand{\headrulewidth}{0.4pt}
 \renewcommand{\headrule}{\hbox to\headwidth{\color{rulegray}\leaders\hrule height \headrulewidth\hfill}}
 \renewcommand{\footrulewidth}{0pt}
+
+\fancypagestyle{firstpage}{
+  \fancyhf{}
+  \rfoot{\small\sffamily\bfseries S\thepage/S\pageref{LastPage}}
+  \renewcommand{\headrulewidth}{0pt}
+  \renewcommand{\footrulewidth}{0pt}
+}
 
 \hypersetup{
   pdftitle={Supplementary Information: From Strong-Bond Metallization to LiMgAlO2B2},
   pdfauthor={Jian Zhou}
 }
 
-\renewcommand{\figurename}{Supplementary Figure}
-\renewcommand{\thefigure}{S\arabic{figure}}
-
 \makeatletter\setlength{\@fptop}{0pt}\makeatother
 \begin{document}
-\thispagestyle{plain}
-{\noindent\sffamily\bfseries\Large Supplementary Information: v1.1\par}
+\thispagestyle{firstpage}
+{\noindent\sffamily\bfseries\Large Supplementary Information: v1.1 (Revised)\par}
 \medskip
 {\noindent\sffamily\bfseries\large From Strong-Bond Metallization to $\mathrm{LiMgAlO_2B_2}$: Mechanistic Large Language Model and Lightweight DFT Co-Design of Polar Aluminum-Oxyboride Superconductor Candidates\par}
 \medskip
@@ -70,37 +77,34 @@ Principal Investigator, JZ Institute of Science (\url{https://jzis.org/})\\
 Correspondence: \href{mailto:jack@jzis.org}{jack@jzis.org}
 \medskip
 
-\noindent This revision contains 11 supplementary figures and eight supplementary tables. Main-text figures and tables are numbered independently. The original v1.0 dataset is archived at \url{https://doi.org/10.5281/zenodo.24770794}; the additions in this revision are not part of that frozen record. The figure-to-source manifest and reproducible scripts accompany the versioned repository.
+\noindent This Supplementary Information contains three supplementary notes, eight supplementary tables (Supplementary Tables S1--S8) and 11 supplementary figures (Supplementary Figs. S1--S11). Main-text figures and tables are numbered independently. The immutable v1.0 dataset is archived at \url{https://doi.org/10.5281/zenodo.24770794} (concept DOI \url{https://doi.org/10.5281/zenodo.24770793}); all v1.1 electronic, vibrational, Kohn-anomaly and defect-provenance records and deterministic reproduction scripts accompany the versioned repository.
 
-\section*{Supplementary Note S1: Scientific contract, models and decisions}
-The scientific contract requires a reconstructable hypothesis, a stated role for aluminum, a competing explanation and a discriminating calculation. It distinguishes a structural/electronic candidate from one with a pairing estimate and from a candidate subjected to independent and competing-phase checks. These internal tiers organize project evidence; they do not establish synthesis, experimental superconductivity or an exhaustive stability proof. Novelty searches are limited to their recorded databases and dates, not proof of universal absence of prior work.
+\section*{Supplementary Note S1: Scientific contract, workload accounting and falsification}
+The scientific contract (\texttt{protocols/}) requires each candidate proposal to state a reconstructable crystal structure, a specific physical role for aluminum, a competing null explanation and a decisive numerical falsification test. Internal project tiers separate electronic/structural screening from coarse pairing estimates and from cross-functional/competing-phase checks; they do not establish experimental synthesizability or bulk superconductivity. Novelty checks cover only the recorded crystal databases as of the search date.
 
-The scientific contract, execution rules and hypothesis-card schema are supplied in the repository's \texttt{protocols/} directory. The operational ledger separates the early model/harness phase from the later four-MPI phase (Table S7; Fig. S2). A complete public verbatim prompt--response corpus and immutable provider model snapshots are not available; no reconstructed dialogue is presented as a historical transcript.
+Operational accounting separates Phase I (single-MPI Codex harness, \texttt{GPT-Astra6}: 344 jobs, $92.650$ wall-hours, $92.651$ CPU core-hours) from Phase II (four-MPI Cindy $k$-pool harness, \texttt{Gemini 4 Carbon}/\texttt{Gemini 4 Neon}: 421 jobs, $39.961$ wall-hours, $159.799$ core-hours; Table S7 and Fig. S2). Reporting core-hours alongside wall-hours makes clear that four-MPI parallelism shortened elapsed wall time while increasing total CPU expenditure by 72.5\%. Because model family, execution harness and accumulated search history changed simultaneously, and immutable provider snapshots or full verbatim prompt--response transcripts are unavailable, no causal LLM benchmark claim is made.
 
-One auditable decision is the treatment of Li$_2$AlO$_2$B$_2$--S2. The coarse-grid phonon/EPC output suggested a large pairing scale. A direct M-point test then found $-257.80$ cm$^{-1}$, and an independent PBEsol A-point calculation found $-31.32$ cm$^{-1}$. The candidate was retained as an unstable comparison rather than assigned a viable $T_c$. This describes an evidence-based decision from the archived numerical record, not an attribution of private reasoning to a particular LLM. A prospective comparison of rule-based, unconstrained-LLM and mechanism-constrained generators would require fixed budgets, unseen composition/prototype holdouts and the same acceptance tests; it has not been performed here.
+The handling of $\mathrm{Li_2AlO_2B_2}$--S2 illustrates contract-enforced falsification: planar $3\times3\times1$ PBE interpolation yielded $\lambda_{\rm int}=1.834$ and diagnostic Allen--Dynes values above 60 K, but direct zone-boundary DFPT revealed $-257.80$ cm$^{-1}$ at M (PBE) and $-31.32$ cm$^{-1}$ at A (PBEsol), demoting the phase to an unstable negative control (Figs. S5 and S6; Table S8).
 
-\section*{Supplementary Note S2: Numerical distinctions and corrected interpretation}
-Three different widths occur in this revision: the SCF Fermi--Dirac occupation width (0.005 Ry), the EPC double-delta broadening (six values from 0.005 to 0.030 Ry), and the plotted projected-DOS Gaussian width (0.12 eV). The ordered/mixed comparison separately uses a Fermi--Dirac derivative width of 0.015 Ry for both structures. Quantities computed with these different kernels must not be silently interchanged.
+\section*{Supplementary Note S2: Electronic topology, Kohn-anomaly reconciliation, $2k_F$ phase space and modal norms}
+\textbf{Broadening kernels and orbital projections.} Distinct broadening widths serve distinct numerical roles and are never silently mixed: $0.005$ Ry Fermi--Dirac SCF occupations ($0.015$ Ry Fermi--Dirac derivative width in the matched $6\times12\times4$ ordered/mixed supercell DOS check), six double-Gaussian EPC broadenings ($\sigma=0.005$--$0.030$ Ry, reference $0.015$ Ry), and $0.12$ eV Gaussian smoothing for L\"owdin orbital-projected DOS (\texttt{projwfc.x}; Table S1). Because the $\sigma$--interlayer avoided crossing sits right at $E_F$, per-spin $N(E_F)$ of $\mathrm{LiMgAlO_2B_2}$--S2 varies strongly with $k$-mesh density and kernel: $0.1452$ states eV$^{-1}$ spin$^{-1}$ per $\mathrm{B_2}$ on the coarse $2\times2\times1$ defect mesh ($3\times3\times2$, missing $k_F$), $0.2580$ ($0.12$ eV Gaussian) and $0.2602$ ($0.015$ Ry Fermi--Dirac) on the converged $18\times18\times8$ mesh, $0.3257$ on the $2\times1\times1$ supercell ($6\times12\times4$, $0.015$ Ry Fermi--Dirac), and $0.4466$ under $12\times12\times4$ Marzari--Vanderbilt cold smearing (Fig. S1a). In polar $P3m1$ ($C_{3v}$), absence of a horizontal mirror plane allows the interlayer/B-$p_z$ band ($0.754$ eV dispersion along $\Gamma$--A, crossing $E_F$ at $|k_z|\approx0.256\,c^*$) to hybridize with the B $\sigma$ doublet near $E_F$ ($0.094$ eV avoided-crossing gap along $\Gamma$--M and $0.082$ eV along K--$\Gamma$), gapping one $\sigma$ cylinder near $k_z=0$ into closed three-dimensional $A$-centered pockets ($16.10\%$ of $N(E_F)$ in Band 12, alongside $41.85\%$ in the Band 13 $\Gamma$--A $\sigma$ cylinder and $42.04\%$ in Band 14 $K$--$H$ $\pi$ sheets; main Fig. 4a--c).
 
-The B $p_x+p_y$ projection fractions in Table S1 are 55.9\% (LiMg), 66.4\% (Li$_2$) and 38.8\% (MgB$_2$) of the respective total DOS at $E_F$. They are basis- and broadening-dependent orbital weights. The legacy 83.9\% selected-band fraction is a different quantity. Neither is a superconducting gap weight. Finite-deformation eigenvalue shifts are not orbital PDOS.
+\textbf{Eigenvector-matched $\Gamma/A$ Kohn-anomaly reconciliation and non-adiabatic regime.} In Quantum ESPRESSO's \texttt{interpolated} EPC workflow, $\Phi(\mathbf q)$ and $\Delta V_{\rm SCF}(\mathbf q)$ are determined on the coarse Sternheimer SCF mesh ($9\times9\times4$ in PBE $3\times3\times2$; $9\times9\times3$ in PBEsol $3\times3\times1$), whereas the standalone $\Gamma$ optical run (\texttt{simple} EPC) used $12\times12\times4$ and direct M/A checks used $8\times8\times4$. Projecting mass-weighted polarization eigenvectors $\mathbf e_{\nu}$ between the $12\times12\times4$ and $9\times9\times4$ PBE $\Gamma$ dynamical matrices establishes one-to-one subspace overlaps of $0.9916$--$1.0000$ across all 18 optical modes (Table S4). Sixteen optical modes shift by $\le10.6$ cm$^{-1}$, whereas the in-plane B--B bond-stretching $E$ doublet shifts from $830.00$ cm$^{-1}$ ($\lambda_{\Gamma\nu}=1.834/1.887$ on $9\times9\times4$) to $489.78$ cm$^{-1}$ ($\lambda_{\Gamma\nu}=4.240$ on $12\times12\times4$; $0.9964$ overlap), and from $830.11$ to $631.52$ cm$^{-1}$ at A on $8\times8\times4$ ($595.83$ cm$^{-1}$ in PBEsol; Table S8). Because the $\sigma$ cylinder has $k_F\approx0.096\,b_1$ along $\Gamma$--M ($0.078\,b_1$ along $\Gamma$--K), $1/12=0.083\,b_1$ samples inside the thermal Fermi window ($0.005$ Ry) whereas $1/9=0.111\,b_1$ straddles it. Dynamically, with $\hslash v_F\approx1.39$ eV \AA\ along $\Gamma$--M, optical probes at $\mathbf q=\mathbf 0$ satisfy $|\mathbf v_F\cdot\mathbf q|<\hslash\omega_E$ below $q_{\rm NA}\approx0.018$--$0.031\,b_1$, suppressing intraband screening relative to static ($\omega=0$) adiabatic DFPT while preserving physical Kohn softening across $q_{\rm NA}\lesssim|\mathbf q_\parallel|\le2k_F$ ($\sim13.3\%$ of the planar Brillouin-zone area). On the $3\times3\times2$ star sum at $\sigma=0.015$ Ry, substituting the $12\times12\times4$ $\Gamma$ mode ($\lambda_{\Gamma\nu}=4.240$; direct $8\times8\times4$ A-point checks supplied $\omega_E(A)$ without EPC matrix elements, whereas pure $\omega^{-2}$ scaling at both $\Gamma$ and A gives $\lambda=1.332$) raises $\lambda$ from $0.8021$ to $1.0665$ ($\omega_{\log}=739.1$ K), while lowering $\omega_E(\Gamma,A)$ to $489.78/631.52$ cm$^{-1}$ at fixed $\lambda=0.8021$ reduces $\omega_{\log}$ to $702.2$ K ($T_c^{\rm AD}=34.4/27.7$ K at $\mu^*=0.10/0.13$).
 
-The direct-star PBE coupling 0.8021 and the native 500-bin tetrahedron integral 0.7644 differ by 4.7\%. Using 300 bins in the earlier postprocessing gave about 0.7766, exposing frequency-bin sensitivity as well as interpolation sensitivity. The published curve retains its native normalization. The independent PBEsol planar-grid spectrum gives 0.7055, compared with its direct sum 0.7642. Neither a particular broadening choice nor agreement between two related grids establishes full numerical convergence. Figure S7 displays the larger electronic-broadening sensitivity explicitly.
+\textbf{Kinematic $2k_F$ cutoff and $\mathbf q=\mathbf 0$ broadening scaling.} Because $2k_F\approx0.192\,b_1<|q_3|=\frac{1}{3}b_1$, all 21 modes at $q=(1/3,0,0)$ and $(1/3,0,1/2)$ ($12/18$ of the $3\times3\times2$ star weight) yield $\lambda_{q\nu}=0.0000$ at $\sigma=0.015$ Ry, leaving $\lambda_{\rm BZ}$ concentrated at $\Gamma+A$ ($65.3\%$) and inter-pocket K+H ($34.7\%$). At $\mathbf q=\mathbf 0$ and along $\Gamma$--A for quasi-two-dimensional states, identical initial and final energies cause the double-Gaussian factor $[\delta_\sigma(\varepsilon_{n\mathbf k}-E_F)]^2$ to diverge as $1/\sigma$ when weighted at discrete $q$ stars, explaining the steep $\sigma$ dependence in Fig. S7. Native 500-bin tetrahedron integration gives $\lambda_{\rm int}=0.7644$ ($4.7\%$ below $0.8021$; $0.7055$ versus $0.7642$ in PBEsol, Fig. S8).
 
-For a mode with printed displacement vector $\mathbf u_{a,q\nu}$, the illustrative atomic participation is
+\textbf{Displacement versus mass-weighted polarization norms and two-band bounds.} For printed Cartesian mode displacements $\mathbf u_{a,q\nu}$ and atomic masses $M_a$, we compare both unweighted displacement participation and orthonormal dynamical-matrix polarization participation (matching \texttt{matdyn.x} phonon PDOS in main Fig. 5b):
 \begin{equation}
-p_{a,q\nu}=\frac{|\mathbf u_{a,q\nu}|^2}{\sum_b|\mathbf u_{b,q\nu}|^2},\qquad
-L_a(W)=\sum_{q\nu\in W}w_q\lambda_{q\nu}p_{a,q\nu}.
+p_{a,q\nu}^{\rm disp}=\frac{|\mathbf u_{a,q\nu}|^2}{\sum_b|\mathbf u_{b,q\nu}|^2},\qquad
+p_{a,q\nu}^{\rm mass}=\frac{M_a|\mathbf u_{a,q\nu}|^2}{\sum_bM_b|\mathbf u_{b,q\nu}|^2},\qquad
+L_a^{\alpha}(W)=\sum_{q\nu\in W}w_q\lambda_{q\nu}p_{a,q\nu}^{\alpha}.
 \end{equation}
-This is the displacement normalization of the archived QE mode output; it is not an independent decomposition of electronic matrix elements and should not be replaced by a different mass weighting without relabeling the quantity. Figure S9 shows that approximately 91.4\% of the Li-weighted value lies in 400--600 cm$^{-1}$. The true partial isotope exponent is $\alpha_i=-\partial\ln T_c/\partial\ln M_i$. That derivative has not been calculated here. Artificially stiffening selected modes is a sensitivity scenario, not an anharmonic or isotope calculation; the earlier precise isotope-shift claim is not retained as a prediction.
+Removing the $1/M_a$ light-atom weighting shifts total element shares from $67.3\%$ B / $20.1\%$ Li ($|\mathbf u|^2$) to $68.7\%$ B / $15.0\%$ Li ($|\mathbf e|^2$), while keeping $91.4\%$ ($|\mathbf u|^2$) and $92.9\%$ ($|\mathbf e|^2$) of the Li-coupled weight in 400--600 cm$^{-1}$ (Fig. S9). True mass derivatives $\alpha_i=-\partial\ln T_c/\partial\ln M_i$ are not claimed without isotopic DFPT runs. Similarly, the $2\times2$ sensitivity matrix in Fig. S10 uses the genuine Band-13 $\sigma$-cylinder weight $f=0.4185$ (compared against $f=0.5796$ for Bands 12+13, replacing the mis-indexed legacy $0.8389$ Band 13+14 sum) while enforcing nonnegativity, detailed balance and a fixed DOS-weighted row sum without solving anisotropic Eliashberg or impurity-scattering equations.
 
-The two-band exercise obeys nonnegativity, reciprocity and a fixed DOS-weighted row sum. Clipping a negative diagonal term while retaining the other matrix elements violates that sum and can spuriously inflate the effective coupling. Figure S10 avoids this operation. Its parameter $t$ describes pairing-matrix redistribution, not impurity scattering; a decreasing anisotropy parameter $r$ is an assumed scenario, not a computed response to a polar field. No Coulomb pseudopotential matrix or anisotropic Eliashberg equation is solved.
+\section*{Supplementary Note S3: Defect supercells, competing-phase bounds and reproducibility}
+Point-defect and antisite relaxations in main Fig. 7c and Table S6 used fixed-cell $2\times2\times1$ supercells (28 pristine atoms, 27 atoms for single vacancies, $3\times3\times2$ $k$ mesh equivalent to $6\times6\times2$ primitive, Fermi--Dirac $0.005$ Ry, PBE-SSSP $60/480$ Ry; reference input \nolinkurl{scripts/qe_reference_inputs/LiMgAlO2B2_S2_sc221_defect_reference.in}). The static pristine $2\times2\times1$ SCF reference converged cleanly (\texttt{JOB DONE}, $-736.78746233$ Ry $= -368.39373117$ Ha, DOS $0.1452$ states eV$^{-1}$ spin$^{-1}$ per $\mathrm{B_2}$; its status string in the automated 765-job CSV reflected only a batch parser checking for a BFGS banner on an SCF reference job). Neutral $12.5\%$ oxygen vacancies collapse $N(E_F)$ to $0.0026$--$0.0032$, whereas isovalent $\mathrm{Li\leftrightarrow Al}$ ($0.1209$, $-16.7\%$) and $\mathrm{Li\leftrightarrow Mg}$ ($0.1724$, $+18.7\%$) antisites remain metallic on this coarse supercell mesh. Oxygen chemical potentials span $\mu_{\mathrm O}^{\rm O\text{-}rich}=\frac{1}{2}E(\mathrm O_2)=-20.761508$ Ha and $\mu_{\mathrm O}^{\rm O\text{-}poor}=E(\mathrm{Li_2O})-2E(\mathrm{Li})=-20.964397$ Ha ($\Delta\mu_{\mathrm O}=-5.521$ eV; at the host-oxide $\mathrm{Al/Al_2O_3}$ reduction boundary $\Delta\mu_{\mathrm O}=-4.966$ eV, $E_f(V_{\mathrm O1},V_{\mathrm O2})=+1.143/+1.556$ eV, while Li-rich $V_{\mathrm{Li}}$ is $+1.706$ eV and decreases under Li-poor/oxidizing conditions). Stripe-antiferromagnetic $2\times1\times1$ initialization relaxes to zero moment ($0.00\,\mu_{\rm B}$), and biaxial strain scans ($\pm4\%$) place $\mathrm{TiB_2}(0001)$ and $4\mathrm H\text{-SiC}(0001)$ at $+1.57\%$ and $+3.01\%$ tensile mismatch. The relaxed $\mathrm{Li_3BO_3}$ static control has maximum force $0.0124$ eV \AA$^{-1}$ ($-0.47$ kbar), and the $2\times1\times1$ 50/50 $\mathrm{Li/Mg}$ exchange cell has maximum force $0.01099$ eV \AA$^{-1}$ ($-0.06$ kbar); its incomplete 42-perturbation $\Gamma$ phonon job is excluded from stability claims. Linear programming over the 27 Li--Mg--Al--O--B entries in Table S5 establishes $E_{\rm hull}^{\rm true}\ge134.13$ meV atom$^{-1}$ ($131.06$ to $200.24$ meV atom$^{-1}$ across $0$--$30$ GPa on the internally matched 22-phase variable-cell compression subset in main Fig. 7b).
 
-\section*{Supplementary Note S3: Completion status and reproducibility}
-The Li$_3$BO$_3$ static result has a maximum force of approximately 0.0124 eV \AA$^{-1}$ and pressure $-0.47$ kbar. The exchanged Li/Mg cell has maximum force 0.01099 eV \AA$^{-1}$ and pressure $-0.06$ kbar. These endpoint force checks do not make the incomplete mixed-cell phonon job complete. That job stopped at its configured wall-time limit before all 42 perturbations were available. Its unfinished dynamical matrix is excluded from spectra and stability claims.
-
-The exported energy pool contains 38 entries, with 27 compatible with the Li--Mg--Al--O--B composition space. Table S5 and the machine-readable candidate energies allow independent linear programming. Missing competitors remain a physical limitation even when the existing numerical entries can be reproduced. The separate pressure-series values use their own internally matched references.
-
-Reproduction uses Python with NumPy, SciPy, ASE, spglib, Matplotlib and scikit-image; QE 7.5 is required only for rebuilding phonon interpolation from dynamical matrices. The commands \nolinkurl{scripts/reproduce_electronic_v11.py}, \nolinkurl{scripts/reproduce_pairing_v11.py}, \nolinkurl{scripts/reproduce_hull_v11.py}, \nolinkurl{scripts/generate_tables_v11.py} and \nolinkurl{scripts/generate_figures_v11.py} regenerate the analyses and presentation. The spectrum script accepts \texttt{QE\_BIN} or binaries on \texttt{PATH}. Figures use vector PDF/SVG, editable text, a color-vision-accessible palette and redundant line styles where appropriate. Raster previews are 450 dpi. All numerical plots derive from calculation data; none are image-model renderings.
+{\sloppy Deterministic reproduction uses Python (NumPy, SciPy, ASE, spglib, Matplotlib, scikit-image, Pillow and CairoSVG; QE 7.5 \texttt{q2r.x}/\texttt{matdyn.x} is required only to rebuild interpolated phonon grids from raw dynamical matrices). In \texttt{scripts/}, running \nolinkurl{reproduce_electronic_v11.py}, \nolinkurl{reproduce_pairing_v11.py}, \nolinkurl{reproduce_hull_v11.py}, \nolinkurl{reproduce_kohn_and_defects_v11.py}, \nolinkurl{generate_tables_v11.py}, \nolinkurl{generate_figures_v11.py}, \nolinkurl{verify_v11.py} and \nolinkurl{verify_frozen_data.py} regenerates and verifies all analyses, tables and figures.\par}
 \clearpage
 \input{tables_v11/S1_electronic.tex}
 \input{tables_v11/S2_structure.tex}
@@ -117,51 +121,51 @@ Reproduction uses Python with NumPy, SciPy, ASE, spglib, Matplotlib and scikit-i
 \clearpage
 \begin{figure}[!ht]\centering
 \includegraphics[width=\linewidth]{figures_v11/FigS1_controls.pdf}
-\caption{Al/Ga substitution controls and S2 relaxation energies. \textbf{a}, Archived PBE DOS values for relaxed Al/Ga counterparts using their original matched protocol. They must not be numerically mixed with the new 0.12 eV projected-DOS curves. \textbf{b}, S2 energy change from the corresponding O1 prototype. The LiMg and Li$_2$ DOS responses have opposite signs, preventing a universal spacer-enhancement claim.}
+\caption{Isovalent Al/Ga substitution controls and S2 relaxation energies. \textbf{a}, Matched PBE $N(E_F)$ values for relaxed Al and Ga spacer counterparts (original protocol; not mixed numerically with $0.12$ eV Gaussian PDOS). \textbf{b}, Energy lowering from the O1 prototype to the relaxed $P3m1$ S2 structure. Opposite Al/Ga DOS signs in $\mathrm{LiMgAlO_2B_2}$--S2 and $\mathrm{Li_2AlO_2B_2}$--S2 rule out a composition-independent spacer boost.}
 \end{figure}
 \begin{figure}[!ht]\centering
 \includegraphics[width=\linewidth]{figures_v11/FigS2_compute_audit.pdf}
-\caption{Historical calculation workload by research stage. \textbf{a}, Archived QE run counts. \textbf{b}, Sum of job wall-hours. These data describe Phase II of the frozen ledger, exclude the present revision and do not measure isolated LLM capability. Partial or unsuccessful runs remain part of the workload accounting.}
+\caption{Phase II calculation workload across research stages. \textbf{a}, Archived QE job counts. \textbf{b}, Sum of job wall-hours. \textbf{c}, Estimated CPU core-hours (four-MPI harness). Post-freeze revision runs are excluded, and totals reflect combined model, harness and search-state evolution rather than isolated LLM capability.}
 \end{figure}
 \clearpage
 \begin{figure}[!ht]\centering
 \includegraphics[width=\linewidth]{figures_v11/FigS3_mgb2_electronic.pdf}
-\caption{MgB$_2$ electronic benchmark. \textbf{a}, PBE-SSSP bands on the full hexagonal path, aligned to the $24\times24\times16$ SCF Fermi energy. \textbf{b}, Total and actual atomic-orbital projected DOS, both spins, Gaussian width 0.12 eV. The same projection convention is used for the LiMg candidate; energy axes and colors match main Fig. 3.}
+\caption{Electronic benchmark for $\mathrm{MgB_2}$. \textbf{a}, Full-path PBE-SSSP bands referenced to the $24\times24\times16$ SCF Fermi level, preserving two $\sigma_h$-protected $\sigma$ branches along $\Gamma$--A. \textbf{b}, Total and L\"owdin orbital-projected DOS ($0.12$ eV Gaussian width, both spins), using the same projection convention as main Fig. 3.}
 \end{figure}
 \begin{figure}[!ht]\centering
 \includegraphics[width=\linewidth]{figures_v11/FigS4_mgb2_phonon.pdf}
-\caption{MgB$_2$ phonon/EPC benchmark. \textbf{a}, Dispersion from PBE $4\times4\times2$ dynamical matrices with crystal ASR. \textbf{b}, Total and elemental phonon DOS. \textbf{c}, Native $\alpha^2F$ and cumulative $\lambda$, with separate lower/upper horizontal scales. The tetrahedron mesh is $24\times24\times12$ with 500 bins and electronic broadening 0.015 Ry. The native integral is 0.6543, compared with the direct mode sum 0.6600.}
+\caption{Phonon and electron--phonon benchmark for $\mathrm{MgB_2}$. \textbf{a}, Harmonic dispersion from PBE $4\times4\times2$ dynamical matrices ($12\times12\times8$ Sternheimer SCF, crystal ASR). \textbf{b}, Total and elemental phonon DOS. \textbf{c}, Native $24\times24\times12$ tetrahedron $\alpha^2F(\omega)$ and cumulative $\lambda(\omega)$ (500 bins, $\sigma=0.015$ Ry; native integral $0.6543$ versus direct star sum $0.6600$).}
 \end{figure}
 \clearpage
 \begin{figure}[!ht]\centering
 \includegraphics[width=\linewidth]{figures_v11/FigS5_li2_electronic.pdf}
-\caption{Electronic structure of the unstable Li$_2$AlO$_2$B$_2$--S2 comparison. \textbf{a}, Full-path bands relative to its $18\times18\times6$ SCF Fermi energy. \textbf{b}, Actual orbital projections with 0.12 eV Gaussian width, both spins. Metallic electronic structure alone does not establish structural stability or a viable superconducting transition.}
+\caption{Electronic structure of the unstable $\mathrm{Li_2AlO_2B_2}$--S2 negative control. \textbf{a}, Full-path PBE-SSSP bands referenced to its $18\times18\times6$ SCF Fermi level. \textbf{b}, Total and L\"owdin orbital-projected DOS ($0.12$ eV Gaussian width, both spins), with an upper-right inset magnifying $E-E_F\in[-1.5,+1.5]$ eV. High B $p_x+p_y$ DOS ($66.4\%$) does not prevent zone-boundary lattice instability.}
 \end{figure}
 \begin{figure}[!ht]\centering
 \includegraphics[width=\linewidth]{figures_v11/FigS6_li2_phonon.pdf}
-\caption{Coarse-grid phonon/EPC diagnostic for Li$_2$AlO$_2$B$_2$--S2. \textbf{a}, Dispersion interpolated from a planar PBE $3\times3\times1$ grid; the separate direct M-point result $-257.8$ cm$^{-1}$ is marked explicitly. The interpolation misses the size of this instability. \textbf{b,c}, Phonon DOS, positive-frequency spectral diagnostic and cumulative coupling. Because the structure is unstable and the grid lacks $q_z$ sampling, this spectrum is not a validated equilibrium pairing spectrum; its large integral must not be promoted to a physical $T_c$ prediction.}
+\caption{Coarse-grid phonon/EPC diagnostic versus direct zone-boundary falsification for $\mathrm{Li_2AlO_2B_2}$--S2. \textbf{a}, Planar PBE $3\times3\times1$ interpolation alongside the directly calculated M-point soft mode ($-257.8$ cm$^{-1}$), which planar coarse interpolation misses (the minor $\sim-10$ cm$^{-1}$ dip near $\Gamma$ is a standard planar Fourier acoustic-interpolation wiggle, distinct from the physical zone-boundary instability). \textbf{b,c}, Diagnostic positive-frequency phonon DOS, $\alpha^2F(\omega)$ and cumulative $\lambda(\omega)$ ($\lambda_{\rm int}=1.834$); because the lattice is dynamically unstable, this spectrum does not represent a physical superconducting state.}
 \end{figure}
 \clearpage
 \begin{figure}[!ht]\centering
 \includegraphics[width=\linewidth]{figures_v11/FigS7_broadening.pdf}
-\caption{Electronic-broadening sensitivity. \textbf{a}, Direct-star electron--phonon coupling. \textbf{b}, Allen--Dynes $T_c$ at $\mu^*=0.10$, using the corresponding computed frequency moments. The vertical line identifies the reporting convention $\sigma=0.015$ Ry, not a demonstrated convergence threshold. Strong changes across the scan remain an uncertainty requiring denser joint $k/q$ tests.}
+\caption{Electronic-broadening sensitivity on coarse $q$ grids. \textbf{a}, Direct star-summed $\lambda$ versus double-Gaussian width $\sigma$. \textbf{b}, Corresponding isotropic Allen--Dynes $T_c$ at $\mu^*=0.10$. The vertical dashed line marks the $\sigma=0.015$ Ry reporting convention; steep growth at small $\sigma$ reflects the $1/\sigma$ scaling of overlapping intraband double Gaussians at $\mathbf q=\mathbf 0$ and A on coarse $q$ stars.}
 \end{figure}
 \begin{figure}[!ht]\centering
 \includegraphics[width=\linewidth]{figures_v11/FigS8_independent_phonon.pdf}
-\caption{Independent PBEsol-ONCVPSP phonon/EPC calculation for LiMgAlO$_2$B$_2$--S2. \textbf{a}, Interpolation from a $3\times3\times1$ grid. \textbf{b}, Phonon DOS. \textbf{c}, Native Eliashberg spectrum and cumulative coupling at electronic broadening 0.015 Ry. The $24\times24\times12$ interpolation mesh does not create additional first-principles $q_z$ information. The direct A-point result in Table S8 provides a separate check. Native $\lambda_{\rm int}=0.7055$ differs from direct $\lambda=0.7642$.}
+\caption{Independent PBEsol-ONCVPSP phonon and EPC check for $\mathrm{LiMgAlO_2B_2}$--S2. \textbf{a}, Dispersion interpolated from a $3\times3\times1$ grid ($9\times9\times3$ Sternheimer SCF), with open squares marking the direct $8\times8\times4$ A-point Kohn-softened B--B $E$ doublet ($595.8$ cm$^{-1}$; Table S8). \textbf{b}, Phonon DOS. \textbf{c}, Native $\alpha^2F(\omega)$ and cumulative $\lambda(\omega)$ at $\sigma=0.015$ Ry ($\lambda_{\rm int}=0.7055$ versus direct sum $0.7642$).}
 \end{figure}
 \clearpage
 \begin{figure}[!ht]\centering
 \includegraphics[width=\linewidth]{figures_v11/FigS9_mode_participation.pdf}
-\caption{Displacement-participation-weighted modal coupling on the PBE $3\times3\times2$ grid. \textbf{a}, Frequency-window contributions, partitioned by printed mode displacement norms. \textbf{b}, Li-weighted contributions. The approximately 91.4\% fraction in 400--600 cm$^{-1}$ identifies coupled motions; it is not an elemental electron--phonon matrix-element decomposition or a calculated partial isotope exponent. Translational $\Gamma$ modes are excluded.}
+\caption{Comparison of Cartesian displacement and mass-weighted polarization modal participation on the PBE $3\times3\times2$ grid ($\sigma=0.015$ Ry). \textbf{a}, Element-weighted $\lambda$ contributions by frequency window using printed displacement norms $|\mathbf u|^2$. \textbf{b}, Same partitioning using orthonormal mass-weighted polarization norms $|\mathbf e|^2\propto M_a|\mathbf u_a|^2$, matching the \texttt{matdyn.x} phonon PDOS convention in main Fig. 5b. \textbf{c}, Li-weighted window comparison showing that $91.4\%$ ($|\mathbf u|^2$) and $92.9\%$ ($|\mathbf e|^2$) of Li-coupled motion resides in 400--600 cm$^{-1}$.}
 \end{figure}
 \begin{figure}[!ht]\centering
 \includegraphics[width=\linewidth]{figures_v11/FigS10_two_band_sensitivity.pdf}
-\caption{Constrained phenomenological two-band sensitivity. \textbf{a}, Variation with normalized interband pairing fraction $t$ at fixed row anisotropy $r$ and $\mu^*=0.12$. \textbf{b}, Variation with $r$ at $t=0.5$ for selected scalar Coulomb parameters. The assumed sheet fraction is $f=0.8389$, distinct from the measured orbital projections. The matrix preserves total coupling and detailed balance. Substitution of its largest eigenvalue into Allen--Dynes is not an Eliashberg solution or an impurity-scattering calculation.}
+\caption{Constrained phenomenological two-band sensitivity exercise. \textbf{a}, Model $T_c$ versus normalized interband pairing parameter $t$ at $\mu^*=0.12$ for selected row-anisotropy ratios $r$ using the Band-13 $\sigma$-cylinder DOS share $f=0.4185$ (solid; dashed purple compares $f=0.5796$ combining Bands 12+13 at $r=2.72$). \textbf{b}, Variation with $r$ at $t=0.5$ across $\mu^*=0.10,0.13,0.15$ (preserving total $\lambda=0.8021$ and detailed balance without diagonal clipping).}
 \end{figure}
 \clearpage
 \begin{figure}[!ht]\centering
 \includegraphics[width=\linewidth]{figures_v11/FigS11_fingerprints.pdf}
-\caption{Structural discrimination against an MgB$_2$ reference. \textbf{a}, Archived simulated powder XRD peak sticks with Cu K$\alpha$ radiation; each displayed phase is separately normalized and vertically offset. Only the selected archived peaks are shown. The candidate (001) reflection is near $10.36^\circ$. \textbf{b}, Symmetry-allowed $\Gamma$ optical-mode frequency markers from the original $12\times12\times4$ PBE calculation. Marker heights do not represent Raman or IR intensities. Screening, orientation, strain and impurities can affect experimental observability; no direct inference of superconductivity follows from these structural signatures.}
+\caption{Calculated structural discriminants against parasitic $\mathrm{MgB_2}$. \textbf{a}, Simulated Cu K$\alpha$ powder XRD stick patterns (each phase normalized to 100 and offset vertically), highlighting the basal (001) peak at $2\theta=10.36^\circ$. \textbf{b}, Symmetry-permitted $\Gamma$ optical-mode frequency markers ($A_1$ and $E$ irreps), highlighting both the $12\times12\times4$ static-adiabatic ($489.8$ cm$^{-1}$, solid purple with diamond) and $9\times9\times4$ ($830.0$ cm$^{-1}$, dashed purple with diamond) B--B $E$-doublet positions (Table S4; dynamical $\mathbf q=\mathbf 0$ non-adiabatic screening and anharmonicity place physical Raman/IR frequencies above the static adiabatic limit); marker heights do not represent Raman/IR intensities.}
 \end{figure}
 \end{document}

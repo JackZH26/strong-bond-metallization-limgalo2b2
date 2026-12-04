@@ -1,11 +1,11 @@
 \begin{table}[htbp]\centering
-\caption{LLM and harness provenance: observational history, not model benchmarking.}
-\small\renewcommand{\arraystretch}{1.18}\setlength{\tabcolsep}{4pt}
-\begin{tabularx}{\linewidth}{@{}cL{4.2cm}Y@{}}\toprule
-Phase & Recorded identifier & Harness and interpretation \\ \midrule
-I & \texttt{GPT-Astra6} & Early Codex harness; 344 archived jobs, 92.650 job-hours. \\
-II & \texttt{Gemini 4 Carbon} / \texttt{Gemini 4 Neon} & Cindy and strategy v6, four-MPI k-pools; 421 jobs, 39.961 job-hours. \\
-Revision & Session-recorded GPT execution & Supplementary SCF, path and actual atomic projection calculations; no model-ranking experiment. \\
+\caption{LLM and harness provenance: observational workload history, not controlled model benchmarking.}
+\small\renewcommand{\arraystretch}{1.16}\setlength{\tabcolsep}{4pt}
+\begin{tabularx}{\linewidth}{@{}cL{4.0cm}Y@{}}\toprule
+Phase & Recorded identifier & Harness, parallelism and workload \\ \midrule
+I & \texttt{GPT-Astra6} & Early Codex single-MPI harness; 344 archived jobs, 92.650 wall-h (92.651 core-h). \\
+II & \texttt{Gemini 4 Carbon} / \texttt{Gemini 4 Neon} & Cindy + strategy v6, four-MPI $k$-pools; 421 jobs, 39.961 wall-h (159.799 core-h). \\
+Revision & Session-recorded GPT / Gemini execution & Supplementary SCF, full-path bands, L\"owdin projections, figure/audit scripts and manuscript revision; excluded from the frozen 765-job ledger. \\
 \bottomrule\end{tabularx}
-\par\smallskip\raggedright\footnotesize Names reproduce environment identifiers and do not establish immutable provider model versions. Provider snapshot IDs, deterministic sampling settings and a complete verbatim prompt--response corpus are unavailable in the public archive. The contract and card schema are public; narrative decisions are not presented as verbatim LLM reasoning.
+\par\smallskip\raggedright\footnotesize Phase II reduced wall-clock time via four-MPI parallelism while consuming 72.5\% more estimated CPU core-hours than Phase I. Names reproduce environment labels rather than immutable provider model snapshots. A complete verbatim prompt--response corpus is unavailable; all scientific claims rest on deterministic DFT/DFPT outputs.
 \end{table}

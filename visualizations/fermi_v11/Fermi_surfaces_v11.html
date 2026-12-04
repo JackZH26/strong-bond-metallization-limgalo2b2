@@ -176,8 +176,7 @@ const FermiScene = (() => {
     }
     // A single unbroken text run avoids CairoSVG anchoring each tspan separately.
     // E = E_F is defined in the manuscript caption and the interactive header.
-    body+=text(640,810,'First Brillouin zone · Cartesian reciprocal units: 2π/a',18,'text-anchor="middle"');
-    body+=text(640,837,'Band colors are categorical. Lighting does not encode energy, orbital character or superconducting gap.',15,'text-anchor="middle"');
+    body+=text(640,818,'First Brillouin zone · Cartesian reciprocal units: 2π/a',18,'text-anchor="middle"');
     body+=axesSVG(cam,1215,795,27,false,17);
     return `<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="180mm" height="${180*H/W}mm" viewBox="0 0 ${W} ${H}">${body}</svg>`;
   }

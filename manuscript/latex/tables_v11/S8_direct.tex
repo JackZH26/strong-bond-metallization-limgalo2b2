@@ -1,15 +1,17 @@
 \begin{table}[htbp]\centering
-\caption{Selected direct phonon minima (cm$^{-1}$) and scope of independent checks.}
-\small\renewcommand{\arraystretch}{1.18}\setlength{\tabcolsep}{4pt}
+\caption{Selected direct DFPT phonon minima and $\Gamma/A$ B--B $E$-mode Kohn-anomaly frequencies (cm$^{-1}$).}
+\small\renewcommand{\arraystretch}{1.16}\setlength{\tabcolsep}{4pt}
 \begin{tabularx}{\linewidth}{@{}Ycccc@{}}\toprule
-Point & LiMg PBE & LiMg PBEsol & Li$_2$ PBE & Li$_2$ PBEsol \\ \midrule
-$\Gamma$ optical & 115.11 & 94.79 & 103.36 / 101.75 & 67.26 \\
-$q=(1/3,0,0)$ & 156.95 & 165.01 & 132.80 & 106.03 \\
-K & 236.36 & 251.31 & 275.48 & 284.00 \\
-M (direct) & 180.74 & 190.42 & -257.80 & Not run \\
-A (direct / grid) & 62.97 & 47.97 & 81.76 & -31.32 \\
-$(1/3,0,1/2)$ & 156.21 & Not run & Not run & Not run \\
-H & 235.09 & Not run & Not run & Not run \\
+Point / branch & LiMg PBE & LiMg PBEsol & $\mathrm{Li_2}$ PBE & $\mathrm{Li_2}$ PBEsol \\ \midrule
+$\Gamma$ lowest optical & 115.11 (113.66) & 94.79 & 103.36 / 101.75 & 67.26 \\
+$q=(1/3,0,0)$ min & 156.95 & 165.01 & 132.80 & 106.03 \\
+$K$ min & 236.36 & 251.31 & 275.48 & 284.00 \\
+$M$ min (direct) & 180.74 & 190.42 & $-257.80$ & Not run \\
+$A$ min (direct / grid) & 62.58 / 62.97 & 47.97 & 81.76 & $-31.32$ \\
+$(1/3,0,1/2)$ min & 156.21 & Not run & Not run & Not run \\
+$H$ min & 235.09 & Not run & Not run & Not run \\
+$\Gamma$ B--B $E$ doublet & 830.00 [$9\times9\times4$] / 489.78 [$12\times12\times4$] & 840.78 [$9\times9\times3$] & 840.46 & Not run \\
+$A$ B--B $E$ doublet & 830.11 [$9\times9\times4$] / 631.52 [$8\times8\times4$] & 595.83 [$8\times8\times4$] & 550.42 [direct] & 680.58 [direct] \\
 \bottomrule\end{tabularx}
-\par\smallskip\raggedright\footnotesize At $\Gamma$, values exclude the three translational modes. LiMg PBE $\Gamma=115.11$ belongs to the 3D-grid calculation; $113.66$ in Table S4 belongs to the separate $12\times12\times4$ simple-EPC run. The archived $112.91$ mode-participation analysis is a further calculation and is not substituted for either. The two Li$_2$ PBE $\Gamma$ values retain separate archived grid settings. Direct M/A tests must not be replaced by interpolation from a $3\times3\times1$ grid. Sources: the archived zone-boundary, independent-verification and 3D-grid JSON datasets.
+\par\smallskip\raggedright\footnotesize At $\Gamma$, acoustic translational modes are excluded. Bracketed meshes in the last two rows denote the Sternheimer linear-response $k$ grids: all non-bond-stretching optical branches stay within $\le11$ cm$^{-1}$ across grids, whereas the in-plane B--B $E$ doublet softens strongly when the coarse $k$ mesh samples near $k_F\approx0.096\,b_1$ (Table S4). Direct $M/A$ checks must not be replaced by $3\times3\times1$ interpolation.
 \end{table}

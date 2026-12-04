@@ -1,15 +1,18 @@
 \begin{table}[htbp]\centering
-\caption{Periodic 50/50 Li/Mg exchange configuration and matched ordered control.}
-\small\renewcommand{\arraystretch}{1.18}\setlength{\tabcolsep}{4pt}
+\caption{Cation-exchange and $2\times2\times1$ defect-supercell energetics for $\mathrm{LiMgAlO_2B_2}$--S2.}
+\small\renewcommand{\arraystretch}{1.16}\setlength{\tabcolsep}{4pt}
 \begin{tabularx}{\linewidth}{@{}Ycc@{}}\toprule
-Quantity & Value & Unit / status \\ \midrule
-Maximum atomic force & 0.01099 & eV \AA$^{-1}$ \\
-Hydrostatic pressure & -0.06 & kbar \\
-Mixed minus ordered energy & -4.357 & meV atom$^{-1}$ \\
-Ordered DOS per B$_2$ & 0.32570 & states eV$^{-1}$ spin$^{-1}$ \\
-Mixed DOS per B$_2$ & 0.29465 & states eV$^{-1}$ spin$^{-1}$ \\
-Mixed / ordered DOS & 0.90467 & dimensionless \\
-Mixed-cell $\Gamma$ phonons & Incomplete & No stability conclusion \\
+Quantity & Value & Unit / note \\ \midrule
+50/50 Li/Mg exchange minus ordered ($2\times1\times1$) & $-4.357$ & meV atom$^{-1}$ \\
+Ordered / mixed matched DOS per $\mathrm{B_2}$ ($6\times12\times4$) & 0.32570 / 0.29465 & states eV$^{-1}$ spin$^{-1}$ \\
+Mixed / ordered matched DOS ratio & 0.90467 & dimensionless \\
+50/50 mixed-cell max force / pressure / $\Gamma$ phonons & 0.01099 / $-0.06$ & eV \AA$^{-1}$ / kbar; $\Gamma$ ph incomplete \\
+Pristine $2\times2\times1$ defect reference ($3\times3\times2$ $k$) & $-368.39373117$ & Ha (28 atoms; DOS 0.1452) \\
+Neutral $V_{\mathrm O1}$ formation energy (O-poor / O-rich) & $+0.588$ / $+6.109$ & eV (12.5\% O site; DOS 0.0032) \\
+Neutral $V_{\mathrm O2}$ formation energy (O-poor / O-rich) & $+1.001$ / $+6.522$ & eV (12.5\% O site; DOS 0.0026) \\
+Neutral $V_{\mathrm{Li}}$ vacancy (Li-rich metallic Li limit) & $+1.706$ & eV (27 atoms; DOS 0.6703) \\
+$\mathrm{Li\leftrightarrow Al}$ antisite pair ($2\times2\times1$) & $-0.121$ & eV (DOS 0.1209, $-16.7\%$ vs. pristine) \\
+$\mathrm{Li\leftrightarrow Mg}$ antisite pair ($2\times2\times1$) & $-0.133$ & eV (DOS 0.1724, $+18.7\%$ vs. pristine) \\
 \bottomrule\end{tabularx}
-\par\smallskip\raggedright\footnotesize Both DOS values use the same $6\times12\times4$ mesh and Fermi--Dirac derivative width $0.015$ Ry (0.204085 eV). Cells are separately relaxed. This single periodic arrangement does not sample configurational thermodynamics or random-alloy scattering. The incomplete 42-perturbation phonon calculation is retained as unresolved, not promoted to a completed stability test.
+\par\smallskip\raggedright\footnotesize The periodic 50/50 exchange comparison uses separately relaxed $2\times1\times1$ cells and identical $6\times12\times4$ Fermi--Dirac ($0.015$ Ry) DOS evaluation; its 42-perturbation $\Gamma$ phonon run stopped at the wall-time limit and remains unresolved. Point-defect and antisite relaxations use fixed-cell $2\times2\times1$ supercells (28 atoms pristine, $3\times3\times2$ $k$ mesh equivalent to $6\times6\times2$ primitive, Fermi--Dirac $0.005$ Ry, PBE-SSSP 60/480 Ry; DOS per $\mathrm{B_2}$ spin$^{-1}$ eV$^{-1}$ reflects this coarse supercell mesh, which misses the $k_F\approx0.096\,b_1$ $\sigma$ cylinder). Oxygen chemical potentials span $\mu_{\mathrm O}^{\rm O\text{-}rich}=\frac{1}{2}E(\mathrm O_2)=-20.761508$ Ha and $\mu_{\mathrm O}^{\rm O\text{-}poor}=E(\mathrm{Li_2O})-2E(\mathrm{Li})=-20.964397$ Ha ($\Delta\mu_{\mathrm O}=-5.521$ eV; at the $\mathrm{Al/Al_2O_3}$ reduction boundary $\Delta\mu_{\mathrm O}=-4.966$ eV, $E_f(V_{\mathrm O1},V_{\mathrm O2})=+1.143/+1.556$ eV). $V_{\mathrm{Li}}$ is referenced to bcc Li and decreases under Li-poor/oxidizing conditions.
 \end{table}

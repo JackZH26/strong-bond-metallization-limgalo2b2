@@ -1,3 +1,5 @@
+> **Archival Notice (Historical v1.0 Snapshot):** This Markdown file preserves the v1.0 Supplementary Information archived at Zenodo (`10.5281/zenodo.24770794`). It is superseded by the current **v1.1 revised Supplementary Information** (`manuscript/supplementary_v11_scientific_reports.pdf` and `manuscript/latex/supplementary_v11.tex`).
+
 # Supplementary Information
 
 **Title:** From Strong-Bond Metallization to $\mathrm{LiMgAlO_2B_2}$: Mechanistic Large Language Model and Lightweight DFT Co-Design of Polar Aluminum-Oxyboride Superconductor Candidates  

@@ -1,3 +1,5 @@
+> **Archival Notice (Historical v1.0 Snapshot):** This Markdown document preserves the initial v1.0 draft archived at Zenodo (`10.5281/zenodo.24770794`). Several interpretations in v1.0 are superseded by the current **v1.1 revised manuscript** (`manuscript/manuscript_v11_scientific_reports.pdf`, `manuscript/latex/main_v11.tex`, and `manuscript/FIGURE_AUDIT_v11.md`). Use the v1.1 LaTeX/PDF package for current scientific results.
+
 # From Strong-Bond Metallization to $\mathrm{LiMgAlO_2B_2}$: Mechanistic Large Language Model and Lightweight DFT Co-Design of Polar Aluminum-Oxyboride Superconductor Candidates
 
 **Jian Zhou$^{1,*}$**
